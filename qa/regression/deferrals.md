@@ -6,7 +6,7 @@ Each item records what would resolve the open assertion. Provide the missing pre
 
 [Coverage map](coverage.json) · [Local and CI commands](plan.md) · [Manual procedures](manual.md) · [Verification checkpoint](progress.md)
 
-Hosted CI also needs paired frontend and backend revisions that include the suite and authorization for the workflow to read the backend repository. A hosted run is still required by the completion criteria.
+The [hosted pull request pilot](https://github.com/app-video-platform/video-platform-ui/actions/runs/46855687987) passed against the pinned backend revision. The full hosted matrix remains to be verified once the workflow is on the frontend default branch.
 
 ## Open assertions by prerequisite
 

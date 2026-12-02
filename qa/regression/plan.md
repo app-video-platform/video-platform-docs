@@ -67,7 +67,8 @@ for the Playwright run, and about one second for teardown. The 40 browser
 checks took 27–28 seconds of summed test time and the seven HTTP checks took
 3.3–3.5 seconds. Setup used installed dependencies and a fresh database.
 A later clean checkout installed frontend dependencies in 6.8 seconds and
-Playwright plus Chromium in 11.1 seconds. Remote CI startup remains unmeasured.
+Playwright plus Chromium in 11.1 seconds. The [first successful hosted pilot](https://github.com/app-video-platform/video-platform-ui/actions/runs/46855687987)
+took 2 minutes 42 seconds including checkout and setup.
 
 The following ranges estimate the runtime of one completed local batch with
 installed dependencies and one worker. They allow for data setup, parameter
@@ -309,9 +310,10 @@ pilot and B1–B9. Pilot-only execution remains the PR default. Each job has
 a 45-minute ceiling and a unique sanitized artifact, including its per-test
 JSONL journal. The default local `--batch all` command runs the same batch
 commands sequentially with a fresh stack for each configuration and returns
-a failure if any batch fails. Remote CI timing remains unverified until
-paired commits and checkout access are available. B5 runs five commerce
-configurations by default. An explicit `--commerce` selects one.
+a failure if any batch fails. The hosted pilot uses Ubuntu 24.04 with the
+locked Playwright version. Full hosted matrix timing remains unmeasured.
+B5 runs five commerce configurations by default. An explicit `--commerce`
+selects one.
 
 ## Run native Chromium zoom checks
 

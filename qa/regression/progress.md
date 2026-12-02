@@ -1,8 +1,8 @@
 # Regression suite progress
 
-Updated 28 November 2026. Local implementation and batch verification are
-complete. Hosted CI and the open assertions require the decisions recorded
-in the [consolidated deferral review](deferrals.md).
+Updated 2 December 2026. Local batch verification and the hosted pull request
+pilot are complete. The hosted full matrix and the open assertions remain
+tracked in the [consolidated deferral review](deferrals.md).
 
 - The validator accounts for **493 IDs with 399 mapped and 94 partial**.
   Each ID has at least one verified local assertion. Mapped cases can
@@ -32,7 +32,7 @@ in the [consolidated deferral review](deferrals.md).
 | B6 discovery and presentation | The initial attempt exposed eight test failures caused by a shared Creator biography. Independent Creator fixtures and a whole-word matcher resolved them. The full rerun recorded 253 passes and 27 known failures in 462.2 seconds. [Initial attempt](evidence/b6-shared-creator-fixture-first-attempt-nov28.json) · [B6 rerun](evidence/b6-isolated-matrix-nov28-verified.json) |
 | B7 reporting | Two commerce configurations recorded 87 passes and one known failure in 196.0 seconds. The Admin UI failed to show the guarded deletion rejection. The existing-token permission policy remains a separate decision. [B7 evidence](evidence/b7-isolated-matrix-nov28-verified.json) |
 | B8 and B9 | B8 recorded 213 passes and five known failures in 464.1 seconds, including the Marketing overlap at native zoom. B9 passed all 25 local checks in 77.9 seconds. [B8 evidence](evidence/b8-isolated-matrix-nov28-verified.json) · [B9 evidence](evidence/b9-isolated-matrix-nov28-verified.json) |
-| CI | The batch workflow is prepared and locally parsed. Remote verification requires paired revisions and cross-repository checkout access. |
+| CI | The hosted pilot passed on Ubuntu 24.04 in 2 minutes 42 seconds including setup. It recorded 43 passes, five known failures, and zero unexpected failures. [Hosted pilot](https://github.com/app-video-platform/video-platform-ui/actions/runs/46855687987) |
 
 The [26–28 November checkpoint history](history/implementation-checkpoints-2026-11-26-28.md) records earlier focused results and recovery notes.
 
@@ -113,6 +113,6 @@ the final totals and retains the first attempt separately.
 The [consolidated review](deferrals.md) records the 94 open cases, exact
 prerequisites, and available local evidence. It includes native accessibility,
 deployed providers and hosting, unsupported fixtures, and product acceptance.
-Hosted CI requires paired revisions containing the suite and checkout access.
-Completion requires hosted verification or an explicit scope decision, and
+The full hosted matrix can run manually once the workflow is on the default
+branch. Completion requires full hosted verification or an explicit scope decision, and
 approval for each required deferral.
