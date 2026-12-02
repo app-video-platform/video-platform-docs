@@ -1,0 +1,68 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "788adcd91a55",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "SEC-013"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1475,
+          "backendMs": 8548,
+          "frontendMs": 27440,
+          "setupMs": 29106,
+          "testsMs": 4932,
+          "cleanupMs": 796,
+          "wallMs": 34834
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "SEC-013",
+          "variation": "user-local-https-cookie-attributes-and-expired-access-recovery",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1059,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-013"
+        },
+        {
+          "caseId": "SEC-013",
+          "variation": "creator-local-https-cookie-attributes-and-expired-access-recovery",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 913,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-013"
+        },
+        {
+          "caseId": "SEC-013",
+          "variation": "admin-local-https-cookie-attributes-and-expired-access-recovery",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 898,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-013"
+        }
+      ]
+    }
+  ]
+}

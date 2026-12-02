@@ -1,0 +1,130 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "df8ea63e09f7",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "batch": "B9"
+        },
+        "commerce": "fake-auto-success",
+        "uiMode": "production",
+        "stages": {
+          "databaseMs": 1044,
+          "storageMs": 1749,
+          "backendMs": 5695,
+          "frontendMs": 18991,
+          "setupMs": 21911,
+          "testsMs": 14135,
+          "cleanupMs": 800,
+          "wallMs": 36846
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "ENV-003",
+          "variation": "swagger-and-openapi-disabled-on-local-runtime",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 218,
+          "path": "e2e/specs/environment-journeys.spec.ts",
+          "rerun": "npm run qa:local -- --case ENV-003"
+        },
+        {
+          "caseId": "ENV-012",
+          "variation": "public-diagnostic-and-authenticated-api-root",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 88,
+          "path": "e2e/specs/environment-journeys.spec.ts",
+          "rerun": "npm run qa:local -- --case ENV-012"
+        },
+        {
+          "caseId": "JOURNEY-001",
+          "variation": "browser-enrollment-unlocks-private-article",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1540,
+          "path": "e2e/specs/environment-journeys.spec.ts",
+          "rerun": "npm run qa:local -- --case JOURNEY-001"
+        },
+        {
+          "caseId": "JOURNEY-002",
+          "variation": "paid-download-delivery-refund-and-reporting",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2258,
+          "path": "e2e/specs/environment-journeys.spec.ts",
+          "rerun": "npm run qa:local -- --case JOURNEY-002"
+        },
+        {
+          "caseId": "JOURNEY-003",
+          "variation": "hide-preserves-purchase-but-removes-public-access",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 247,
+          "path": "e2e/specs/environment-journeys.spec.ts",
+          "rerun": "npm run qa:local -- --case JOURNEY-003"
+        },
+        {
+          "caseId": "JOURNEY-004",
+          "variation": "edited-product-preserves-order-snapshot",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 700,
+          "path": "e2e/specs/environment-journeys.spec.ts",
+          "rerun": "npm run qa:local -- --case JOURNEY-004"
+        },
+        {
+          "caseId": "JOURNEY-005",
+          "variation": "fresh-session-reflects-role-change-without-transferring-product",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1927,
+          "path": "e2e/specs/environment-journeys.spec.ts",
+          "rerun": "npm run qa:local -- --case JOURNEY-005"
+        },
+        {
+          "caseId": "JOURNEY-006",
+          "variation": "same-tab-user-switch-isolates-library-and-content",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1335,
+          "path": "e2e/specs/environment-journeys.spec.ts",
+          "rerun": "npm run qa:local -- --case JOURNEY-006"
+        },
+        {
+          "caseId": "JOURNEY-006",
+          "variation": "same-tab-creator-switch-isolates-sales-drawer",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2003,
+          "path": "e2e/specs/environment-journeys.spec.ts",
+          "rerun": "npm run qa:local -- --case JOURNEY-006"
+        },
+        {
+          "caseId": "JOURNEY-007",
+          "variation": "checkout-lost-response-retries-committed-order",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1406,
+          "path": "e2e/specs/environment-journeys.spec.ts",
+          "rerun": "npm run qa:local -- --case JOURNEY-007"
+        }
+      ]
+    }
+  ]
+}

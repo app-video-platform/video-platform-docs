@@ -1,0 +1,190 @@
+{
+  "tool": "Jest",
+  "frontendSha": "4c381a86bfa1353dda131c80346736df31074d78",
+  "dirty": true,
+  "command": "npm test -- --runInBand",
+  "suiteCount": 134,
+  "testCount": 927,
+  "results": [
+    {
+      "path": "src/domains/app/pages/creator-specific/sales-page/sales-page.component.test.tsx",
+      "name": "Creator Sales renders Sales with period-aligned metrics and result count",
+      "outcome": "passed",
+      "environment": "local-frontend-simulation"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/sales-page/sales-page.component.test.tsx",
+      "name": "Creator Sales searches customer, email, or order ID",
+      "outcome": "passed",
+      "environment": "local-frontend-simulation"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/sales-page/sales-page.component.test.tsx",
+      "name": "Creator Sales filters by status and product",
+      "outcome": "passed",
+      "environment": "local-frontend-simulation"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/sales-page/sales-page.component.test.tsx",
+      "name": "Creator Sales filters by a product that appears as a later item in a multi-product order",
+      "outcome": "passed",
+      "environment": "local-frontend-simulation"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/sales-page/sales-page.component.test.tsx",
+      "name": "Creator Sales filters by period and sorts by amount",
+      "outcome": "passed",
+      "environment": "local-frontend-simulation"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/sales-page/sales-page.component.test.tsx",
+      "name": "Creator Sales opens order detail and reflects selection in URL state",
+      "outcome": "passed",
+      "environment": "local-frontend-simulation"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/sales-page/sales-page.component.test.tsx",
+      "name": "Creator Sales restores an order detail drawer from a deep link",
+      "outcome": "passed",
+      "environment": "local-frontend-simulation"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/sales-page/sales-page.component.test.tsx",
+      "name": "Creator Sales renders every multi-product order item in the ledger without using disagreeing compatibility fields",
+      "outcome": "passed",
+      "environment": "local-frontend-simulation"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/sales-page/sales-page.component.test.tsx",
+      "name": "Creator Sales renders singular compatibility product and access fields when items are unavailable",
+      "outcome": "passed",
+      "environment": "local-frontend-simulation"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/sales-page/sales-page.component.test.tsx",
+      "name": "Creator Sales renders search-empty and filter-empty states from API queries",
+      "outcome": "passed",
+      "environment": "local-frontend-simulation"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/sales-page/sales-page.component.test.tsx",
+      "name": "Creator Sales renders honest unavailable state when the backend contract is missing",
+      "outcome": "passed",
+      "environment": "local-frontend-simulation"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/customers/customers.component.test.tsx",
+      "name": "Creator Customers searches by name or email and updates the result count",
+      "outcome": "passed",
+      "environment": "local-frontend-simulation"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/customers/customers.component.test.tsx",
+      "name": "Creator Customers sorts customers by total spend",
+      "outcome": "passed",
+      "environment": "local-frontend-simulation"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/customers/customers.component.test.tsx",
+      "name": "Creator Customers renders search-empty and filter-empty states from API queries",
+      "outcome": "passed",
+      "environment": "local-frontend-simulation"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/customers/customers.component.test.tsx",
+      "name": "Creator Customers renders honest unavailable state when the backend contract is missing",
+      "outcome": "passed",
+      "environment": "local-frontend-simulation"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/customers/customers.component.test.tsx",
+      "name": "Creator Customers loads the correct customer detail header and tabs",
+      "outcome": "passed",
+      "environment": "local-frontend-simulation"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/customers/customers.component.test.tsx",
+      "name": "Creator Customers renders Purchases, Access, and Notes tab states",
+      "outcome": "passed",
+      "environment": "local-frontend-simulation"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/creator-analytics/creator-analytics.component.test.tsx",
+      "name": "Creator Analytics updates visible data when the period changes",
+      "outcome": "passed",
+      "environment": "local-frontend-simulation"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/creator-analytics/creator-analytics.component.test.tsx",
+      "name": "Creator Analytics supports Revenue and Orders performance modes with keyboard-accessible buttons",
+      "outcome": "passed",
+      "environment": "local-frontend-simulation"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/creator-analytics/creator-analytics.component.test.tsx",
+      "name": "Creator Analytics renders product ranking with accessible numeric values and links",
+      "outcome": "passed",
+      "environment": "local-frontend-simulation"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/creator-analytics/creator-analytics.component.test.tsx",
+      "name": "Creator Analytics keeps chart text summaries available outside the SVG visual",
+      "outcome": "passed",
+      "environment": "local-frontend-simulation"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/creator-analytics/creator-analytics.component.test.tsx",
+      "name": "Creator Analytics renders honest unavailable state when the backend contract is missing",
+      "outcome": "passed",
+      "environment": "local-frontend-simulation"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/creator-analytics/creator-analytics.component.test.tsx",
+      "name": "Creator Analytics renders product empty state without a broken ranking",
+      "outcome": "passed",
+      "environment": "local-frontend-simulation"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/creator-dashboard/creator-dashboard.component.test.tsx",
+      "name": "<CreatorDashboard /> renders business overview sections from the dashboard summary endpoint",
+      "outcome": "passed",
+      "environment": "local-frontend-simulation"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/creator-dashboard/creator-dashboard.component.test.tsx",
+      "name": "<CreatorDashboard /> links only metrics with meaningful destinations",
+      "outcome": "passed",
+      "environment": "local-frontend-simulation"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/creator-dashboard/creator-dashboard.component.test.tsx",
+      "name": "<CreatorDashboard /> links top products to Product Overview routes",
+      "outcome": "passed",
+      "environment": "local-frontend-simulation"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/creator-dashboard/creator-dashboard.component.test.tsx",
+      "name": "<CreatorDashboard /> keeps activity navigation specific to meaningful existing destinations",
+      "outcome": "passed",
+      "environment": "local-frontend-simulation"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/creator-dashboard/creator-dashboard.component.test.tsx",
+      "name": "<CreatorDashboard /> navigates from deterministic attention actions and preserves disabled actions",
+      "outcome": "passed",
+      "environment": "local-frontend-simulation"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/creator-dashboard/creator-dashboard.component.test.tsx",
+      "name": "<CreatorDashboard /> uses honest unavailable states when the backend contract is missing",
+      "outcome": "passed",
+      "environment": "local-frontend-simulation"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/creator-dashboard/creator-dashboard.component.test.tsx",
+      "name": "<CreatorDashboard /> renders the shared dashboard boundary for non-creators",
+      "outcome": "passed",
+      "environment": "local-frontend-simulation"
+    }
+  ]
+}

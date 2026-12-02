@@ -1,0 +1,33 @@
+{
+  "tool": "Jest",
+  "results": [
+    {
+      "path": "src/shared/ui/drawer/drawer.component.test.tsx",
+      "name": "<Drawer /> closes on Escape",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed",
+      "durationMs": 59
+    },
+    {
+      "path": "src/shared/ui/drawer/drawer.component.test.tsx",
+      "name": "<Drawer /> restores focus to the trigger after close",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed",
+      "durationMs": 27
+    },
+    {
+      "path": "src/shared/ui/drawer/drawer.component.test.tsx",
+      "name": "<Drawer /> keeps keyboard focus on Close when the Drawer body has no controls",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed",
+      "durationMs": 58
+    },
+    {
+      "path": "src/shared/ui/drawer/drawer.component.test.tsx",
+      "name": "<Drawer /> owns focus, Escape and scroll in stack order",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed",
+      "durationMs": 97
+    }
+  ]
+}

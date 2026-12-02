@@ -1,0 +1,224 @@
+{
+  "note": "Browser-local collection data is seeded explicitly. Price and lifecycle changes, entitlements and orders use the real APIs and migrated PostgreSQL.",
+  "runs": [
+    {
+      "run": {
+        "runId": "4fafa8e8e53e",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "CART-004"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1462,
+          "backendMs": 8509,
+          "frontendMs": 27915,
+          "setupMs": 29522,
+          "testsMs": 7300,
+          "cleanupMs": 800,
+          "wallMs": 37623
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "CART-004",
+          "variation": "user-wishlist-move-persists-and-existing-cart-item-cannot-be-added-twice",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1899,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-004"
+        },
+        {
+          "caseId": "CART-004",
+          "variation": "creator-wishlist-move-persists-and-existing-cart-item-cannot-be-added-twice",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1703,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-004"
+        },
+        {
+          "caseId": "CART-004",
+          "variation": "admin-wishlist-move-persists-and-existing-cart-item-cannot-be-added-twice",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1703,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-004"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "0f08a24dd456",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "CART-026"
+        },
+        "commerce": "fake-auto-success",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1459,
+          "backendMs": 7296,
+          "frontendMs": 25889,
+          "setupMs": 27499,
+          "testsMs": 7474,
+          "cleanupMs": 793,
+          "wallMs": 35766
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "CART-026",
+          "variation": "user-price-rise-server-revalidates-stale-browser-snapshot",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1701,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-026 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "CART-026",
+          "variation": "user-free-to-paid-server-revalidates-stale-browser-snapshot",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1254,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-026 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "CART-026",
+          "variation": "user-hidden-server-revalidates-stale-browser-snapshot",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1262,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-026 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "CART-026",
+          "variation": "user-deleted-server-revalidates-stale-browser-snapshot",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1245,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-026 --commerce fake-auto-success"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "24987acc68e0",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "CART-026"
+        },
+        "commerce": "fake-auto-success",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1442,
+          "backendMs": 8712,
+          "frontendMs": 27649,
+          "setupMs": 29251,
+          "testsMs": 9274,
+          "cleanupMs": 794,
+          "wallMs": 39320
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "CART-026",
+          "variation": "user-price-rise-server-revalidates-stale-browser-snapshot",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1712,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-026 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "CART-026",
+          "variation": "user-free-to-paid-server-revalidates-stale-browser-snapshot",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1644,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-026 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "CART-026",
+          "variation": "user-paid-to-free-server-revalidates-stale-browser-snapshot",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1614,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-026 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "CART-026",
+          "variation": "user-hidden-server-revalidates-stale-browser-snapshot",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1237,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-026 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "CART-026",
+          "variation": "user-deleted-server-revalidates-stale-browser-snapshot",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1244,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-026 --commerce fake-auto-success"
+        }
+      ]
+    }
+  ]
+}

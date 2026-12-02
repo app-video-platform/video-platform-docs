@@ -1,0 +1,59 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "29c8dac4f3a7",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "LOCAL-009"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1489,
+          "backendMs": 9317,
+          "frontendMs": 28437,
+          "setupMs": 30079,
+          "testsMs": 6243,
+          "cleanupMs": 800,
+          "wallMs": 37123
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "LOCAL-009",
+          "variation": "course-remote-picker-panels-and-generic-upload-boundary",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 2770,
+          "path": "e2e/specs/uploader-importers.spec.ts",
+          "rerun": "npm run qa:local -- --case LOCAL-009"
+        },
+        {
+          "caseId": "LOCAL-009",
+          "variation": "download-remote-picker-panels-and-generic-upload-boundary",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1309,
+          "path": "e2e/specs/uploader-importers.spec.ts",
+          "rerun": "npm run qa:local -- --case LOCAL-009"
+        }
+      ]
+    }
+  ]
+}

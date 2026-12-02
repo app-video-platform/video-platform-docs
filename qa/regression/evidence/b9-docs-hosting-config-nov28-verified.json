@@ -1,0 +1,14 @@
+{
+  "tool": "Jest",
+  "revision": "4c381a86bfa1353dda131c80346736df31074d78",
+  "dirty": true,
+  "results": [
+    {
+      "path": "src/devtools/hosting-routes.test.ts",
+      "name": "ENV-002 identifies the checked-in docs rewrite and its SPA fallback precedence",
+      "environment": "local-frontend-hosting-config",
+      "outcome": "passed",
+      "durationMs": 2
+    }
+  ]
+}

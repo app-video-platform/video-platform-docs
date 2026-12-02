@@ -1,0 +1,409 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "a2e53defea88",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "batch": "B7",
+          "commerce": "fake-auto-success"
+        },
+        "commerce": "fake-auto-success",
+        "uiMode": "production",
+        "stages": {
+          "databaseMs": 1076,
+          "backendMs": 6086,
+          "frontendMs": 20064,
+          "setupMs": 21249,
+          "testsMs": 5613,
+          "cleanupMs": 781,
+          "wallMs": 27643
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "ADMIN-002",
+          "variation": "user-search-and-role-filter-paginate",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 361,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-002"
+        },
+        {
+          "caseId": "ADMIN-003",
+          "variation": "role-replacement-persists-and-audits-each-transition",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 524,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-003"
+        },
+        {
+          "caseId": "ADMIN-005",
+          "variation": "role-change-revokes-refresh-and-new-login-uses-new-role",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 266,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-005"
+        },
+        {
+          "caseId": "ADMIN-006",
+          "variation": "invalid-role-targets-and-payloads-do-not-mutate-users",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 258,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-006"
+        },
+        {
+          "caseId": "ADMIN-007",
+          "variation": "product-search-and-combined-filters-paginate",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 394,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-007"
+        },
+        {
+          "caseId": "ADMIN-011",
+          "variation": "audit-distinguishes-creator-and-admin-edits",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 200,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-011"
+        },
+        {
+          "caseId": "ADMIN-014",
+          "variation": "audit-distinguishes-creator-and-admin-edits",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 195,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-014"
+        },
+        {
+          "caseId": "ADMIN-004",
+          "variation": "final-admin-role-cannot-be-removed",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 84,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-004"
+        },
+        {
+          "caseId": "ADMIN-013",
+          "variation": "admin-read-routes-require-admin-role",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 241,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-013"
+        },
+        {
+          "caseId": "SALES-011",
+          "variation": "order-list-and-detail-are-creator-scoped",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 292,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case SALES-011"
+        },
+        {
+          "caseId": "CUSTOM-012",
+          "variation": "customer-relationship-and-reporting-role-scope",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 412,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case CUSTOM-012"
+        },
+        {
+          "caseId": "SALES-012",
+          "variation": "reporting-creator-role-gate",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 225,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case SALES-012"
+        },
+        {
+          "caseId": "ANALYTICS-008",
+          "variation": "reporting-creator-role-gate",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 234,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ANALYTICS-008"
+        },
+        {
+          "caseId": "ANALYTICS-013",
+          "variation": "reporting-creator-role-gate",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 224,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ANALYTICS-013"
+        },
+        {
+          "caseId": "ANALYTICS-014",
+          "variation": "paid-then-refunded-order-reconciles-reporting",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 271,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ANALYTICS-014"
+        },
+        {
+          "caseId": "SALES-010",
+          "variation": "rejects-invalid-filters-and-page-bounds",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 104,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case SALES-010"
+        },
+        {
+          "caseId": "CUSTOM-011",
+          "variation": "rejects-invalid-filters-and-page-bounds",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 113,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case CUSTOM-011"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "1417af6cb046",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "batch": "B7",
+          "commerce": "fake-pending"
+        },
+        "commerce": "fake-pending",
+        "uiMode": "production",
+        "stages": {
+          "databaseMs": 1165,
+          "backendMs": 6283,
+          "frontendMs": 23249,
+          "setupMs": 24540,
+          "testsMs": 29407,
+          "cleanupMs": 781,
+          "wallMs": 54729
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "SALES-001",
+          "variation": "four-periods-match-persisted-utc-events-and-summary",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1020,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case SALES-001 --commerce fake-pending"
+        },
+        {
+          "caseId": "SALES-002",
+          "variation": "ledger-paginates-and-refinements-keep-summary-independent",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 976,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case SALES-002 --commerce fake-pending"
+        },
+        {
+          "caseId": "SALES-003",
+          "variation": "expired-and-overdue-orders-are-omitted-with-live-pending-control",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 898,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case SALES-003 --commerce fake-pending"
+        },
+        {
+          "caseId": "SALES-004",
+          "variation": "ledger-sort-controls-match-persisted-values-and-ties",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1200,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case SALES-004 --commerce fake-pending"
+        },
+        {
+          "caseId": "SALES-005",
+          "variation": "drawer-selection-reload-close-and-history-preserve-query",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1036,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case SALES-005 --commerce fake-pending"
+        },
+        {
+          "caseId": "SALES-006",
+          "variation": "paid-refunded-and-failed-drawers-show-authoritative-item-access",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 986,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case SALES-006 --commerce fake-pending"
+        },
+        {
+          "caseId": "CUSTOM-001",
+          "variation": "customer-list-includes-real-relationships-only",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 740,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CUSTOM-001 --commerce fake-pending"
+        },
+        {
+          "caseId": "CUSTOM-003",
+          "variation": "unsupported-member-filters-are-empty-on-real-data",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 848,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CUSTOM-003 --commerce fake-pending"
+        },
+        {
+          "caseId": "CUSTOM-005",
+          "variation": "customer-detail-reconciles-spend-orders-access-and-identity",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 741,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CUSTOM-005 --commerce fake-pending"
+        },
+        {
+          "caseId": "CUSTOM-006",
+          "variation": "detail-tabs-are-read-only-and-reload-overview",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1025,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CUSTOM-006 --commerce fake-pending"
+        },
+        {
+          "caseId": "CUSTOM-007",
+          "variation": "multi-item-purchases-and-failed-history-render-snapshots",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 673,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CUSTOM-007 --commerce fake-pending"
+        },
+        {
+          "caseId": "CUSTOM-008",
+          "variation": "access-tab-maps-purchase-free-manual-and-revoked-grants",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 799,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CUSTOM-008 --commerce fake-pending"
+        },
+        {
+          "caseId": "ANALYTICS-001",
+          "variation": "real-period-data-and-revenue-orders-toggle",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 855,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case ANALYTICS-001 --commerce fake-pending"
+        },
+        {
+          "caseId": "ANALYTICS-002",
+          "variation": "database-events-reconcile-every-bucket-and-series",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1372,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case ANALYTICS-002 --commerce fake-pending"
+        },
+        {
+          "caseId": "ANALYTICS-003",
+          "variation": "lifetime-customers-and-current-growth-match-real-history",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 698,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case ANALYTICS-003 --commerce fake-pending"
+        },
+        {
+          "caseId": "ANALYTICS-004",
+          "variation": "ranking-sums-item-revenue-and-excludes-refunds",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 705,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case ANALYTICS-004 --commerce fake-pending"
+        },
+        {
+          "caseId": "ANALYTICS-005",
+          "variation": "payment-health-denominator-and-failed-events-match-orders",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 702,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case ANALYTICS-005 --commerce fake-pending"
+        },
+        {
+          "caseId": "ANALYTICS-006",
+          "variation": "memberships-remain-unavailable-with-real-commerce",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 699,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case ANALYTICS-006 --commerce fake-pending"
+        },
+        {
+          "caseId": "SALES-009",
+          "variation": "late-order-detail-cannot-replace-the-selected-drawer",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1864,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case SALES-009 --commerce fake-pending"
+        },
+        {
+          "caseId": "CUSTOM-010",
+          "variation": "late-customer-detail-cannot-replace-the-requested-profile",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1017,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CUSTOM-010 --commerce fake-pending"
+        }
+      ]
+    }
+  ]
+}

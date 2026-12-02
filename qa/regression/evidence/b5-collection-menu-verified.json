@@ -1,0 +1,501 @@
+{
+  "note": "The exact high-count pointer failure was reproduced on both real menus before classifying it. Six final controls passed, including lower-count destination links, both computed contrast checks and management role boundaries.",
+  "runs": [
+    {
+      "run": {
+        "runId": "9791b546d2a1",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "CART-017"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1535,
+          "backendMs": 8506,
+          "frontendMs": 28445,
+          "setupMs": 30125,
+          "testsMs": 26126,
+          "cleanupMs": 797,
+          "wallMs": 57049
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 1
+      },
+      "results": [
+        {
+          "caseId": "CART-017",
+          "variation": "user-collection-menus-display-0-and-link-to-destinations",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1218,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-017"
+        },
+        {
+          "caseId": "CART-017",
+          "variation": "user-collection-menus-display-1-and-link-to-destinations",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1125,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-017"
+        },
+        {
+          "caseId": "CART-017",
+          "variation": "user-collection-menus-display-99-and-link-to-destinations",
+          "environment": "local-controlled-browser",
+          "outcome": "FAILED",
+          "durationMs": 8919,
+          "failedStep": "Assertion at line 115",
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "assertionLine": 115,
+          "rerun": "npm run qa:local -- --case CART-017"
+        },
+        {
+          "caseId": "CART-017",
+          "variation": "user-collection-menus-display-100-and-link-to-destinations",
+          "environment": "local-controlled-browser",
+          "outcome": "FAILED",
+          "durationMs": 9055,
+          "failedStep": "Assertion at line 115",
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "assertionLine": 115,
+          "rerun": "npm run qa:local -- --case CART-017"
+        },
+        {
+          "caseId": "CART-017",
+          "variation": "creator-no-collection-shortcuts-with-cart-route-access",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 922,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-017"
+        },
+        {
+          "caseId": "CART-017",
+          "variation": "admin-no-collection-shortcuts-with-cart-route-access",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 840,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-017"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "ae1ef7a1ff64",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "CART-017"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1451,
+          "backendMs": 7297,
+          "frontendMs": 25502,
+          "setupMs": 27135,
+          "testsMs": 16421,
+          "cleanupMs": 799,
+          "wallMs": 44356
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 1
+      },
+      "results": [
+        {
+          "caseId": "CART-017",
+          "variation": "user-collection-menus-display-0-and-link-to-destinations",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1254,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-017"
+        },
+        {
+          "caseId": "CART-017",
+          "variation": "user-collection-menus-display-1-and-link-to-destinations",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1142,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-017"
+        },
+        {
+          "caseId": "CART-017",
+          "variation": "user-collection-menus-display-99-and-link-to-destinations",
+          "environment": "local-controlled-browser",
+          "outcome": "FAILED",
+          "durationMs": 3977,
+          "failedStep": "Activate Go to checkout through the open menu",
+          "observations": {
+            "collection-menu-action": "0,99,1,1,0,1,0"
+          },
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "assertionLine": 118,
+          "rerun": "npm run qa:local -- --case CART-017"
+        },
+        {
+          "caseId": "CART-017",
+          "variation": "user-collection-menus-display-100-and-link-to-destinations",
+          "environment": "local-controlled-browser",
+          "outcome": "FAILED",
+          "durationMs": 4088,
+          "failedStep": "Activate Go to checkout through the open menu",
+          "observations": {
+            "collection-menu-action": "0,100,1,1,0,1,0"
+          },
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "assertionLine": 118,
+          "rerun": "npm run qa:local -- --case CART-017"
+        },
+        {
+          "caseId": "CART-017",
+          "variation": "creator-no-collection-shortcuts-with-cart-route-access",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 939,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-017"
+        },
+        {
+          "caseId": "CART-017",
+          "variation": "admin-no-collection-shortcuts-with-cart-route-access",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 870,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-017"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "22a30f136b93",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "CART-017"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1475,
+          "backendMs": 7497,
+          "frontendMs": 27416,
+          "setupMs": 29050,
+          "testsMs": 28810,
+          "cleanupMs": 805,
+          "wallMs": 58667
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 1
+      },
+      "results": [
+        {
+          "caseId": "CART-017",
+          "variation": "user-cart-menu-99-badge-list-and-destination",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 4441,
+          "failedStep": "Activate Go to checkout through the open menu",
+          "observations": {
+            "collection-menu-action": "0,99,1,1,0,1,0"
+          },
+          "issue": "QA-006",
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "assertionLine": 120,
+          "rerun": "npm run qa:local -- --case CART-017"
+        },
+        {
+          "caseId": "CART-017",
+          "variation": "user-cart-menu-100-badge-list-and-destination",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 4106,
+          "failedStep": "Activate Go to checkout through the open menu",
+          "observations": {
+            "collection-menu-action": "0,100,1,1,0,1,0"
+          },
+          "issue": "QA-006",
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "assertionLine": 120,
+          "rerun": "npm run qa:local -- --case CART-017"
+        },
+        {
+          "caseId": "CART-017",
+          "variation": "user-cart-menu-0-badge-list-and-destination",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1063,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-017"
+        },
+        {
+          "caseId": "CART-017",
+          "variation": "user-cart-menu-1-badge-list-and-destination",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1108,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-017"
+        },
+        {
+          "caseId": "CART-017",
+          "variation": "user-wishlist-menu-0-badge-list-and-destination",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1010,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-017"
+        },
+        {
+          "caseId": "CART-017",
+          "variation": "user-wishlist-menu-1-badge-list-and-destination",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1099,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-017"
+        },
+        {
+          "caseId": "CART-017",
+          "variation": "user-wishlist-menu-99-badge-list-and-destination",
+          "environment": "local-controlled-browser",
+          "outcome": "FAILED",
+          "durationMs": 4121,
+          "failedStep": "Activate Go to wishlist through the open menu",
+          "observations": {
+            "collection-menu-action": "1,99,1,1,0,1,0"
+          },
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "assertionLine": 120,
+          "rerun": "npm run qa:local -- --case CART-017"
+        },
+        {
+          "caseId": "CART-017",
+          "variation": "user-wishlist-menu-100-badge-list-and-destination",
+          "environment": "local-controlled-browser",
+          "outcome": "FAILED",
+          "durationMs": 4215,
+          "failedStep": "Activate Go to wishlist through the open menu",
+          "observations": {
+            "collection-menu-action": "1,100,1,1,0,1,0"
+          },
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "assertionLine": 120,
+          "rerun": "npm run qa:local -- --case CART-017"
+        },
+        {
+          "caseId": "CART-017",
+          "variation": "creator-no-collection-shortcuts-with-cart-route-access",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1121,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-017"
+        },
+        {
+          "caseId": "CART-017",
+          "variation": "admin-no-collection-shortcuts-with-cart-route-access",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1083,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-017"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "b90c2aa5df12",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "CART-017"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1372,
+          "backendMs": 7914,
+          "frontendMs": 26465,
+          "setupMs": 27981,
+          "testsMs": 26052,
+          "cleanupMs": 802,
+          "wallMs": 54837
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "CART-017",
+          "variation": "user-cart-menu-99-badge-list-and-destination",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 4298,
+          "failedStep": "Activate Go to checkout through the open menu",
+          "observations": {
+            "collection-menu-action": "0,99,1,1,0,1,0"
+          },
+          "issue": "QA-006",
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "assertionLine": 138,
+          "rerun": "npm run qa:local -- --case CART-017"
+        },
+        {
+          "caseId": "CART-017",
+          "variation": "user-cart-menu-100-badge-list-and-destination",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 4107,
+          "failedStep": "Activate Go to checkout through the open menu",
+          "observations": {
+            "collection-menu-action": "0,100,1,1,0,1,0"
+          },
+          "issue": "QA-006",
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "assertionLine": 138,
+          "rerun": "npm run qa:local -- --case CART-017"
+        },
+        {
+          "caseId": "CART-017",
+          "variation": "user-wishlist-menu-99-badge-list-and-destination",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 4153,
+          "failedStep": "Activate Go to wishlist through the open menu",
+          "observations": {
+            "collection-menu-action": "1,99,1,1,0,1,0"
+          },
+          "issue": "QA-006",
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "assertionLine": 138,
+          "rerun": "npm run qa:local -- --case CART-017"
+        },
+        {
+          "caseId": "CART-017",
+          "variation": "user-wishlist-menu-100-badge-list-and-destination",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 4120,
+          "failedStep": "Activate Go to wishlist through the open menu",
+          "observations": {
+            "collection-menu-action": "1,100,1,1,0,1,0"
+          },
+          "issue": "QA-006",
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "assertionLine": 138,
+          "rerun": "npm run qa:local -- --case CART-017"
+        },
+        {
+          "caseId": "CART-017",
+          "variation": "user-cart-menu-0-badge-list-and-destination",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1122,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-017"
+        },
+        {
+          "caseId": "CART-017",
+          "variation": "user-cart-menu-1-badge-list-and-destination",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1119,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-017"
+        },
+        {
+          "caseId": "CART-017",
+          "variation": "user-wishlist-menu-0-badge-list-and-destination",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1010,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-017"
+        },
+        {
+          "caseId": "CART-017",
+          "variation": "user-wishlist-menu-1-badge-list-and-destination",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1140,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-017"
+        },
+        {
+          "caseId": "CART-017",
+          "variation": "creator-no-collection-shortcuts-with-cart-route-access",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 865,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-017"
+        },
+        {
+          "caseId": "CART-017",
+          "variation": "admin-no-collection-shortcuts-with-cart-route-access",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 851,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-017"
+        }
+      ]
+    }
+  ]
+}

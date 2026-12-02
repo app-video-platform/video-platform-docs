@@ -1,0 +1,192 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "4add1bcce7c8",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "batch": "B7"
+        },
+        "commerce": "fake-auto-success",
+        "uiMode": "production",
+        "stages": {
+          "databaseMs": 1151,
+          "backendMs": 5897,
+          "frontendMs": 21302,
+          "setupMs": 22568,
+          "testsMs": 6023,
+          "cleanupMs": 779,
+          "wallMs": 29371
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "ADMIN-002",
+          "variation": "user-search-and-role-filter-paginate",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 387,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-002"
+        },
+        {
+          "caseId": "ADMIN-003",
+          "variation": "role-replacement-persists-and-audits-each-transition",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 568,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-003"
+        },
+        {
+          "caseId": "ADMIN-005",
+          "variation": "role-change-revokes-refresh-and-new-login-uses-new-role",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 293,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-005"
+        },
+        {
+          "caseId": "ADMIN-006",
+          "variation": "invalid-role-targets-and-payloads-do-not-mutate-users",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 290,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-006"
+        },
+        {
+          "caseId": "ADMIN-007",
+          "variation": "product-search-and-combined-filters-paginate",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 442,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-007"
+        },
+        {
+          "caseId": "ADMIN-011",
+          "variation": "audit-distinguishes-creator-and-admin-edits",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 232,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-011"
+        },
+        {
+          "caseId": "ADMIN-014",
+          "variation": "audit-distinguishes-creator-and-admin-edits",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 219,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-014"
+        },
+        {
+          "caseId": "ADMIN-004",
+          "variation": "final-admin-role-cannot-be-removed",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 95,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-004"
+        },
+        {
+          "caseId": "ADMIN-013",
+          "variation": "admin-read-routes-require-admin-role",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 275,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-013"
+        },
+        {
+          "caseId": "SALES-011",
+          "variation": "order-list-and-detail-are-creator-scoped",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 330,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case SALES-011"
+        },
+        {
+          "caseId": "CUSTOM-012",
+          "variation": "customer-relationship-and-reporting-role-scope",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 465,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case CUSTOM-012"
+        },
+        {
+          "caseId": "SALES-012",
+          "variation": "reporting-creator-role-gate",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 242,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case SALES-012"
+        },
+        {
+          "caseId": "ANALYTICS-008",
+          "variation": "reporting-creator-role-gate",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 263,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ANALYTICS-008"
+        },
+        {
+          "caseId": "ANALYTICS-013",
+          "variation": "reporting-creator-role-gate",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 251,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ANALYTICS-013"
+        },
+        {
+          "caseId": "ANALYTICS-014",
+          "variation": "paid-then-refunded-order-reconciles-reporting",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 309,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ANALYTICS-014"
+        },
+        {
+          "caseId": "SALES-010",
+          "variation": "rejects-invalid-filters-and-page-bounds",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 116,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case SALES-010"
+        },
+        {
+          "caseId": "CUSTOM-011",
+          "variation": "rejects-invalid-filters-and-page-bounds",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 131,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case CUSTOM-011"
+        }
+      ]
+    }
+  ]
+}

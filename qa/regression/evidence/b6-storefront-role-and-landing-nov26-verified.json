@@ -1,0 +1,496 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "848c28a0e677",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "STORE-014"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1172,
+          "backendMs": 5889,
+          "frontendMs": 20327,
+          "setupMs": 21644,
+          "testsMs": 7309,
+          "cleanupMs": 777,
+          "wallMs": 29731
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "STORE-014",
+          "variation": "storefront-config-is-creator-only-and-caller-scoped",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 1078,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-014"
+        },
+        {
+          "caseId": "STORE-014",
+          "variation": "guest-builder-access-and-public-storefront",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 616,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-014"
+        },
+        {
+          "caseId": "STORE-014",
+          "variation": "user-builder-access-and-public-storefront",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 907,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-014"
+        },
+        {
+          "caseId": "STORE-014",
+          "variation": "admin-builder-access-and-public-storefront",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 913,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-014"
+        },
+        {
+          "caseId": "STORE-014",
+          "variation": "owner-builder-access-and-public-storefront",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1010,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-014"
+        },
+        {
+          "caseId": "STORE-014",
+          "variation": "other-creator-builder-access-and-public-storefront",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 951,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-014"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "8c600e35ff33",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "LAND-004"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1101,
+          "backendMs": 5675,
+          "frontendMs": 20447,
+          "setupMs": 21661,
+          "testsMs": 11257,
+          "cleanupMs": 778,
+          "wallMs": 33697
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "LAND-004",
+          "variation": "course-description-limit-preserves-saved-value",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 299,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-004"
+        },
+        {
+          "caseId": "LAND-004",
+          "variation": "download-description-limit-preserves-saved-value",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 126,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-004"
+        },
+        {
+          "caseId": "LAND-004",
+          "variation": "consultation-description-limit-preserves-saved-value",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 114,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-004"
+        },
+        {
+          "caseId": "LAND-004",
+          "variation": "membership-description-limit-preserves-saved-value",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 109,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-004"
+        },
+        {
+          "caseId": "LAND-004",
+          "variation": "owner-course-browser-description-boundary",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1160,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-004"
+        },
+        {
+          "caseId": "LAND-004",
+          "variation": "owner-download-browser-description-boundary",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1107,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-004"
+        },
+        {
+          "caseId": "LAND-004",
+          "variation": "owner-consultation-browser-description-boundary",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1078,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-004"
+        },
+        {
+          "caseId": "LAND-004",
+          "variation": "owner-membership-browser-description-boundary",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1086,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-004"
+        },
+        {
+          "caseId": "LAND-004",
+          "variation": "admin-course-browser-description-boundary",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1132,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-004"
+        },
+        {
+          "caseId": "LAND-004",
+          "variation": "admin-download-browser-description-boundary",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1099,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-004"
+        },
+        {
+          "caseId": "LAND-004",
+          "variation": "admin-consultation-browser-description-boundary",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1067,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-004"
+        },
+        {
+          "caseId": "LAND-004",
+          "variation": "admin-membership-browser-description-boundary",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1102,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-004"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "05678f4f061d",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "LAND-006",
+          "http-only": true
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": false,
+        "stages": {
+          "databaseMs": 1171,
+          "storageMs": 1879,
+          "frontendMs": 0,
+          "backendMs": 5682,
+          "setupMs": 8863,
+          "testsMs": 2703,
+          "cleanupMs": 814,
+          "wallMs": 12381
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "LAND-006",
+          "variation": "course-public-and-private-config-follow-product-lifecycle",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 522,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-006 --http-only"
+        },
+        {
+          "caseId": "LAND-006",
+          "variation": "download-public-and-private-config-follow-product-lifecycle",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 489,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-006 --http-only"
+        },
+        {
+          "caseId": "LAND-006",
+          "variation": "consultation-public-and-private-config-follow-product-lifecycle",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 258,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-006 --http-only"
+        },
+        {
+          "caseId": "LAND-006",
+          "variation": "membership-public-and-private-config-follow-product-lifecycle",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 222,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-006 --http-only"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "dd324878e4e0",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "LAND-012"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1092,
+          "backendMs": 5672,
+          "frontendMs": 19806,
+          "setupMs": 21014,
+          "testsMs": 14756,
+          "cleanupMs": 787,
+          "wallMs": 36558
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "LAND-012",
+          "variation": "owner-course-creator-profile-and-theme",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 923,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-012"
+        },
+        {
+          "caseId": "LAND-012",
+          "variation": "admin-course-creator-profile-and-theme",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 713,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-012"
+        },
+        {
+          "caseId": "LAND-012",
+          "variation": "owner-download-creator-profile-and-theme",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 734,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-012"
+        },
+        {
+          "caseId": "LAND-012",
+          "variation": "admin-download-creator-profile-and-theme",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 712,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-012"
+        },
+        {
+          "caseId": "LAND-012",
+          "variation": "owner-consultation-creator-profile-and-theme",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 709,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-012"
+        },
+        {
+          "caseId": "LAND-012",
+          "variation": "admin-consultation-creator-profile-and-theme",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 680,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-012"
+        },
+        {
+          "caseId": "LAND-012",
+          "variation": "owner-membership-creator-profile-and-theme",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 679,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-012"
+        },
+        {
+          "caseId": "LAND-012",
+          "variation": "admin-membership-creator-profile-and-theme",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 714,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-012"
+        },
+        {
+          "caseId": "LAND-012",
+          "variation": "owner-course-dependency-failure-and-recovery",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 866,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-012"
+        },
+        {
+          "caseId": "LAND-012",
+          "variation": "admin-course-dependency-failure-and-recovery",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 771,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-012"
+        },
+        {
+          "caseId": "LAND-012",
+          "variation": "owner-download-dependency-failure-and-recovery",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 764,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-012"
+        },
+        {
+          "caseId": "LAND-012",
+          "variation": "admin-download-dependency-failure-and-recovery",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 815,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-012"
+        },
+        {
+          "caseId": "LAND-012",
+          "variation": "owner-consultation-dependency-failure-and-recovery",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 810,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-012"
+        },
+        {
+          "caseId": "LAND-012",
+          "variation": "admin-consultation-dependency-failure-and-recovery",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 764,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-012"
+        },
+        {
+          "caseId": "LAND-012",
+          "variation": "owner-membership-dependency-failure-and-recovery",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 778,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-012"
+        },
+        {
+          "caseId": "LAND-012",
+          "variation": "admin-membership-dependency-failure-and-recovery",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 756,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-012"
+        }
+      ]
+    }
+  ]
+}

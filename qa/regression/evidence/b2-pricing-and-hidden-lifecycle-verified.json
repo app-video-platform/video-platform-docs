@@ -1,0 +1,263 @@
+{
+  "note": "Normal browser form saves verify one-time and recurring prices and reload. The lifecycle checks use normal API login, real grants and migrated PostgreSQL.",
+  "runs": [
+    {
+      "run": {
+        "runId": "31d72f5dc156",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "PROD-017"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1359,
+          "backendMs": 7300,
+          "frontendMs": 26558,
+          "setupMs": 28109,
+          "testsMs": 9774,
+          "cleanupMs": 802,
+          "wallMs": 38686
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "PROD-017",
+          "variation": "course-free-one-time-and-free-again-persist-across-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3772,
+          "path": "e2e/specs/product-pricing.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-017"
+        },
+        {
+          "caseId": "PROD-017",
+          "variation": "download-free-one-time-and-free-again-persist-across-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 4048,
+          "path": "e2e/specs/product-pricing.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-017"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "396dc42ed1bb",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "PROD-018"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1500,
+          "backendMs": 8710,
+          "frontendMs": 30362,
+          "setupMs": 32028,
+          "testsMs": 3435,
+          "cleanupMs": 796,
+          "wallMs": 36261
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "PROD-018",
+          "variation": "consultation-only-one-time-and-positive-price-clears-readiness-blocker",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1570,
+          "path": "e2e/specs/product-pricing.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-018"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "737ede6a91a6",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "PROD-019"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1430,
+          "backendMs": 7699,
+          "frontendMs": 26526,
+          "setupMs": 28115,
+          "testsMs": 5469,
+          "cleanupMs": 797,
+          "wallMs": 34381
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "PROD-019",
+          "variation": "membership-monthly-and-yearly-price-persist-without-commerce",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3533,
+          "path": "e2e/specs/product-pricing.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-019"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "a1183ebb7135",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "PROD-029",
+          "http-only": true
+        },
+        "commerce": "fake-auto-success",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": false,
+        "stages": {
+          "databaseMs": 1470,
+          "storageMs": 2451,
+          "frontendMs": 0,
+          "backendMs": 7307,
+          "setupMs": 11376,
+          "testsMs": 5791,
+          "cleanupMs": 843,
+          "wallMs": 18011
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "PROD-029",
+          "variation": "owner-course-hide-keeps-management-and-existing-grants",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 815,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-029 --http-only"
+        },
+        {
+          "caseId": "PROD-029",
+          "variation": "owner-download-hide-keeps-management-and-existing-grants",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 770,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-029 --http-only"
+        },
+        {
+          "caseId": "PROD-029",
+          "variation": "owner-consultation-hide-keeps-management-and-existing-grants",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 507,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-029 --http-only"
+        },
+        {
+          "caseId": "PROD-029",
+          "variation": "owner-membership-hide-keeps-management-and-existing-grants",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 398,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-029 --http-only"
+        },
+        {
+          "caseId": "PROD-029",
+          "variation": "admin-course-hide-keeps-management-and-existing-grants",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 454,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-029 --http-only"
+        },
+        {
+          "caseId": "PROD-029",
+          "variation": "admin-download-hide-keeps-management-and-existing-grants",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 469,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-029 --http-only"
+        },
+        {
+          "caseId": "PROD-029",
+          "variation": "admin-consultation-hide-keeps-management-and-existing-grants",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 422,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-029 --http-only"
+        },
+        {
+          "caseId": "PROD-029",
+          "variation": "admin-membership-hide-keeps-management-and-existing-grants",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 373,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-029 --http-only"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "tool": "Maven Surefire",
+  "backendSha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+  "dirty": true,
+  "command": "./mvnw -Dtest=CreatorReportingServicesTest test",
+  "testCount": 16,
+  "results": [
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/creator/CreatorReportingServicesTest.java",
+      "name": "revokedOnlyAccessRemainsACustomerWithNoSpendOrActiveProducts",
+      "environment": "local-service-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/creator/CreatorReportingServicesTest.java",
+      "name": "customerActivityKeepsLatestTwentyAndTheEarliestRelationship",
+      "environment": "local-service-simulation",
+      "outcome": "passed"
+    }
+  ]
+}

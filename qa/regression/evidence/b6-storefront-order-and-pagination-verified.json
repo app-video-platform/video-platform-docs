@@ -1,0 +1,265 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "a23ba8138c73",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "STORE-001"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1448,
+          "backendMs": 9135,
+          "frontendMs": 28571,
+          "setupMs": 30195,
+          "testsMs": 14522,
+          "cleanupMs": 875,
+          "wallMs": 45594
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "STORE-001",
+          "variation": "public-storefront-only-published-product-and-public-profile",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 807,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-001"
+        },
+        {
+          "caseId": "STORE-001",
+          "variation": "guest-public-view-exposes-only-published-products-and-explicit-public-contact",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2293,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-001"
+        },
+        {
+          "caseId": "STORE-001",
+          "variation": "user-public-view-exposes-only-published-products-and-explicit-public-contact",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2655,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-001"
+        },
+        {
+          "caseId": "STORE-001",
+          "variation": "creator-public-view-exposes-only-published-products-and-explicit-public-contact",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2521,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-001"
+        },
+        {
+          "caseId": "STORE-001",
+          "variation": "admin-public-view-exposes-only-published-products-and-explicit-public-contact",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2926,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-001"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "d1cb3584dddb",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "STORE-002"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1475,
+          "backendMs": 10991,
+          "frontendMs": 35958,
+          "setupMs": 37613,
+          "testsMs": 10722,
+          "cleanupMs": 802,
+          "wallMs": 49137
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "STORE-002",
+          "variation": "public-catalog-uses-configured-then-newest-order",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 1269,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-002"
+        },
+        {
+          "caseId": "STORE-002",
+          "variation": "guest-public-catalog-respects-configured-order-newest-and-id-ties",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1538,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-002"
+        },
+        {
+          "caseId": "STORE-002",
+          "variation": "user-public-catalog-respects-configured-order-newest-and-id-ties",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1753,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-002"
+        },
+        {
+          "caseId": "STORE-002",
+          "variation": "creator-public-catalog-respects-configured-order-newest-and-id-ties",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1618,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-002"
+        },
+        {
+          "caseId": "STORE-002",
+          "variation": "admin-public-catalog-respects-configured-order-newest-and-id-ties",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1684,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-002"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "341e20b5a77d",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "DISC-009"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 2266,
+          "backendMs": 11174,
+          "frontendMs": 35338,
+          "setupMs": 37789,
+          "testsMs": 8891,
+          "cleanupMs": 801,
+          "wallMs": 47482
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "DISC-009",
+          "variation": "guest-match-and-pagination",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 915,
+          "failedStep": "Verify pagination metadata and Next on the first page",
+          "observations": {
+            "pagination-metadata": "[[20,1,1],[40,2,1],[43,3,1]]"
+          },
+          "issue": "BUG-013",
+          "path": "e2e/specs/pagination.spec.ts",
+          "assertionLine": 70,
+          "rerun": "npm run qa:local -- --case DISC-009"
+        },
+        {
+          "caseId": "DISC-009",
+          "variation": "user-match-and-pagination",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1282,
+          "failedStep": "Verify pagination metadata and Next on the first page",
+          "observations": {
+            "pagination-metadata": "[[20,1,1],[40,2,1],[43,3,1]]"
+          },
+          "issue": "BUG-013",
+          "path": "e2e/specs/pagination.spec.ts",
+          "assertionLine": 70,
+          "rerun": "npm run qa:local -- --case DISC-009"
+        },
+        {
+          "caseId": "DISC-009",
+          "variation": "creator-match-and-pagination",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1236,
+          "failedStep": "Verify pagination metadata and Next on the first page",
+          "observations": {
+            "pagination-metadata": "[[20,1,1],[40,2,1],[43,3,1]]"
+          },
+          "issue": "BUG-013",
+          "path": "e2e/specs/pagination.spec.ts",
+          "assertionLine": 70,
+          "rerun": "npm run qa:local -- --case DISC-009"
+        },
+        {
+          "caseId": "DISC-009",
+          "variation": "admin-match-and-pagination",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1251,
+          "failedStep": "Verify pagination metadata and Next on the first page",
+          "observations": {
+            "pagination-metadata": "[[20,1,1],[40,2,1],[43,3,1]]"
+          },
+          "issue": "BUG-013",
+          "path": "e2e/specs/pagination.spec.ts",
+          "assertionLine": 70,
+          "rerun": "npm run qa:local -- --case DISC-009"
+        }
+      ]
+    }
+  ]
+}

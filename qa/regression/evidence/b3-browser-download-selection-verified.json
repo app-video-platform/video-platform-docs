@@ -1,0 +1,60 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "68a63b628376",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "FILE-002"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1477,
+          "storageMs": 4214,
+          "backendMs": 11602,
+          "frontendMs": 33195,
+          "setupMs": 39114,
+          "testsMs": 6477,
+          "cleanupMs": 944,
+          "wallMs": 46536
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "FILE-002",
+          "variation": "owner-native-file-selection-deduplicates-until-editor-remount",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 2319,
+          "path": "e2e/specs/download-upload-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case FILE-002"
+        },
+        {
+          "caseId": "FILE-002",
+          "variation": "admin-native-file-selection-deduplicates-until-editor-remount",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 2015,
+          "path": "e2e/specs/download-upload-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case FILE-002"
+        }
+      ]
+    }
+  ]
+}

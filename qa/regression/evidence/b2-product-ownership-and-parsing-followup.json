@@ -1,0 +1,408 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "2d1d36731e40",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "PAPI-001",
+          "http-only": true
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": false,
+        "stages": {
+          "databaseMs": 1389,
+          "frontendMs": 0,
+          "backendMs": 7099,
+          "setupMs": 8646,
+          "testsMs": 2223,
+          "cleanupMs": 807,
+          "wallMs": 11677
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "PAPI-001",
+          "variation": "creator-cannot-assign-foreign-owner",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 576,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-001 --http-only"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "1a4ca6250c04",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "PAPI-002",
+          "http-only": true
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": false,
+        "stages": {
+          "databaseMs": 1365,
+          "frontendMs": 0,
+          "backendMs": 7294,
+          "setupMs": 8802,
+          "testsMs": 2163,
+          "cleanupMs": 807,
+          "wallMs": 11773
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "PAPI-002",
+          "variation": "admin-creates-for-creator-and-audits",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 654,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-002 --http-only"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "15c4b5d08274",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "PAPI-003",
+          "http-only": true
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": false,
+        "stages": {
+          "databaseMs": 1394,
+          "frontendMs": 0,
+          "backendMs": 7099,
+          "setupMs": 8656,
+          "testsMs": 2638,
+          "cleanupMs": 833,
+          "wallMs": 12129
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "PAPI-003",
+          "variation": "invalid-admin-owners-create-no-product",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 645,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-003 --http-only"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "fb000ce3906d",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "PAPI-004",
+          "http-only": true
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": false,
+        "stages": {
+          "databaseMs": 1850,
+          "frontendMs": 0,
+          "backendMs": 8507,
+          "setupMs": 10585,
+          "testsMs": 2163,
+          "cleanupMs": 799,
+          "wallMs": 13548
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "PAPI-004",
+          "variation": "user-role-denial",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 582,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-004 --http-only"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "01e540412cce",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "PAPI-005",
+          "http-only": true
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": false,
+        "stages": {
+          "databaseMs": 1479,
+          "frontendMs": 0,
+          "backendMs": 7301,
+          "setupMs": 8955,
+          "testsMs": 2281,
+          "cleanupMs": 795,
+          "wallMs": 12032
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "PAPI-005",
+          "variation": "unrelated-creator-ownership-denial",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 591,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-005 --http-only"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "7bc2d87ee6cc",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "PAPI-007",
+          "http-only": true
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": false,
+        "stages": {
+          "databaseMs": 1380,
+          "storageMs": 2498,
+          "frontendMs": 0,
+          "backendMs": 7096,
+          "setupMs": 11143,
+          "testsMs": 3456,
+          "cleanupMs": 844,
+          "wallMs": 15444
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "PAPI-007",
+          "variation": "patch-keeps-path-identity-and-course-children",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 452,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-007 --http-only"
+        },
+        {
+          "caseId": "PAPI-007",
+          "variation": "owner-shared-patch-preserves-canonical-course-and-download-content",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 775,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-007 --http-only"
+        },
+        {
+          "caseId": "PAPI-007",
+          "variation": "admin-shared-patch-preserves-canonical-course-and-download-content",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 518,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-007 --http-only"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "59e4926bd305",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "PAPI-010",
+          "http-only": true
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": false,
+        "stages": {
+          "databaseMs": 1387,
+          "frontendMs": 0,
+          "backendMs": 7096,
+          "setupMs": 8635,
+          "testsMs": 2821,
+          "cleanupMs": 810,
+          "wallMs": 12268
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "PAPI-010",
+          "variation": "owner-full-list-filters-visibility-and-content",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 1309,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-010 --http-only"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "97122ee3dbdd",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "PAPI-011",
+          "http-only": true
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": false,
+        "stages": {
+          "databaseMs": 1458,
+          "frontendMs": 0,
+          "backendMs": 6897,
+          "setupMs": 8500,
+          "testsMs": 2515,
+          "cleanupMs": 807,
+          "wallMs": 11823
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "PAPI-011",
+          "variation": "owner-invalid-discriminators-and-identifiers-leave-products-unchanged",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 628,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-011 --http-only"
+        },
+        {
+          "caseId": "PAPI-011",
+          "variation": "admin-invalid-discriminators-and-identifiers-leave-products-unchanged",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 340,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-011 --http-only"
+        }
+      ]
+    }
+  ]
+}

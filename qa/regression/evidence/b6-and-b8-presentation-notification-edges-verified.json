@@ -1,0 +1,436 @@
+{
+  "note": "Focused late browser and HTTP runs. Confirmed repeated results after fixing test fixture scope and duplicate controls.",
+  "runs": [
+    {
+      "run": {
+        "runId": "42c0df8ae0dd",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "LOCAL-003"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1609,
+          "backendMs": 6079,
+          "frontendMs": 21119,
+          "setupMs": 22847,
+          "testsMs": 8089,
+          "cleanupMs": 790,
+          "wallMs": 31727
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "LOCAL-003",
+          "variation": "creator-rejected-thumbnail-does-not-append-a-success",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 3195,
+          "path": "e2e/specs/notification-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LOCAL-003"
+        },
+        {
+          "caseId": "LOCAL-003",
+          "variation": "admin-rejected-thumbnail-does-not-append-a-success",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 3017,
+          "path": "e2e/specs/notification-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LOCAL-003"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "a708e9452cbc",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "LOCAL-001"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1069,
+          "storageMs": 1896,
+          "backendMs": 5674,
+          "frontendMs": 19656,
+          "setupMs": 22757,
+          "testsMs": 22243,
+          "cleanupMs": 801,
+          "wallMs": 45802
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "LOCAL-001",
+          "variation": "creator-real-authoring-notifications-are-unread-and-clear-on-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3262,
+          "path": "e2e/specs/notification-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LOCAL-001"
+        },
+        {
+          "caseId": "LOCAL-001",
+          "variation": "admin-real-authoring-notifications-are-unread-and-clear-on-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2961,
+          "path": "e2e/specs/notification-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LOCAL-001"
+        },
+        {
+          "caseId": "LOCAL-001",
+          "variation": "creator-section-and-lesson-notifications-follow-confirmed-saves",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 7454,
+          "path": "e2e/specs/notification-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LOCAL-001"
+        },
+        {
+          "caseId": "LOCAL-001",
+          "variation": "admin-section-and-lesson-notifications-follow-confirmed-saves",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 7085,
+          "path": "e2e/specs/notification-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LOCAL-001"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "c63c86fb70f0",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "STORE-021"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1186,
+          "backendMs": 5873,
+          "frontendMs": 19845,
+          "setupMs": 21173,
+          "testsMs": 3401,
+          "cleanupMs": 788,
+          "wallMs": 25363
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "STORE-021",
+          "variation": "guest-landing-omits-visible-about-and-creator-when-data-is-empty",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 838,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-021"
+        },
+        {
+          "caseId": "STORE-021",
+          "variation": "admin-private-preview-omits-empty-about-and-unavailable-creator",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 776,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-021"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "e0280d731d59",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "LAND-003"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1212,
+          "backendMs": 6079,
+          "frontendMs": 20721,
+          "setupMs": 22054,
+          "testsMs": 4321,
+          "cleanupMs": 777,
+          "wallMs": 27152
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "LAND-003",
+          "variation": "owner-reset-and-unsaved-navigation-restore-the-server-config",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1502,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-003"
+        },
+        {
+          "caseId": "LAND-003",
+          "variation": "admin-reset-and-unsaved-navigation-restore-the-server-config",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1198,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-003"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "f287e8dcabf7",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "STORE-005"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1110,
+          "backendMs": 5874,
+          "frontendMs": 21005,
+          "setupMs": 22232,
+          "testsMs": 7954,
+          "cleanupMs": 837,
+          "wallMs": 31024
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "STORE-005",
+          "variation": "guest-second-store-loading-failure-and-reload",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1489,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-005"
+        },
+        {
+          "caseId": "STORE-005",
+          "variation": "user-second-store-loading-failure-and-reload",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1500,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-005"
+        },
+        {
+          "caseId": "STORE-005",
+          "variation": "creator-second-store-loading-failure-and-reload",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1356,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-005"
+        },
+        {
+          "caseId": "STORE-005",
+          "variation": "admin-second-store-loading-failure-and-reload",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1444,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-005"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "5b0607abddd9",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "CART-019"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1298,
+          "backendMs": 7492,
+          "frontendMs": 22655,
+          "setupMs": 24087,
+          "testsMs": 3669,
+          "cleanupMs": 781,
+          "wallMs": 28538
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "CART-019",
+          "variation": "user-cart-and-wishlist-ratings-are-static-presentation-without-review-transport",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1994,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-019"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "a8e27efbb482",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "LOCAL-008"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1182,
+          "backendMs": 6290,
+          "frontendMs": 21027,
+          "setupMs": 22352,
+          "testsMs": 3369,
+          "cleanupMs": 777,
+          "wallMs": 26499
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "LOCAL-008",
+          "variation": "creator-legacy-review-client-actions-have-no-server-handler-or-persistence",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 515,
+          "path": "e2e/specs/local-reviews.spec.ts",
+          "rerun": "npm run qa:local -- --case LOCAL-008"
+        },
+        {
+          "caseId": "LOCAL-008",
+          "variation": "user-legacy-review-client-actions-have-no-server-handler-or-persistence",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 292,
+          "path": "e2e/specs/local-reviews.spec.ts",
+          "rerun": "npm run qa:local -- --case LOCAL-008"
+        },
+        {
+          "caseId": "LOCAL-008",
+          "variation": "admin-legacy-review-client-actions-have-no-server-handler-or-persistence",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 283,
+          "path": "e2e/specs/local-reviews.spec.ts",
+          "rerun": "npm run qa:local -- --case LOCAL-008"
+        },
+        {
+          "caseId": "LOCAL-008",
+          "variation": "creator-review-management-paths-fall-back-with-no-reviews-link",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 777,
+          "path": "e2e/specs/local-reviews.spec.ts",
+          "rerun": "npm run qa:local -- --case LOCAL-008"
+        }
+      ]
+    }
+  ]
+}

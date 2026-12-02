@@ -1,0 +1,68 @@
+{
+  "note": "The real autocomplete receives keyboard events. Only Nominatim search and reverse responses are controlled locally; profile writes, CSRF, cookies and PostgreSQL persist normally. No real geocoder access or unsupported native geolocation claim is made.",
+  "runs": [
+    {
+      "run": {
+        "runId": "29013662196c",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "PROF-017"
+        },
+        "commerce": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 4964,
+          "backendMs": 31507,
+          "frontendMs": 111518,
+          "setupMs": 117008,
+          "testsMs": 25207,
+          "cleanupMs": 1031,
+          "wallMs": 143249
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "PROF-017",
+          "variation": "controlled-location-none-lookup-and-profile-city-country-persistence",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 6070,
+          "path": "e2e/specs/onboarding-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-017"
+        },
+        {
+          "caseId": "PROF-017",
+          "variation": "controlled-location-http-lookup-and-profile-city-country-persistence",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 5394,
+          "path": "e2e/specs/onboarding-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-017"
+        },
+        {
+          "caseId": "PROF-017",
+          "variation": "controlled-location-network-lookup-and-profile-city-country-persistence",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 5523,
+          "path": "e2e/specs/onboarding-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-017"
+        }
+      ]
+    }
+  ]
+}

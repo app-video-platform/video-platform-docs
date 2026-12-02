@@ -1,0 +1,290 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "00b9d904d16a",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "MEDIA-001"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1250,
+          "storageMs": 2148,
+          "backendMs": 6478,
+          "frontendMs": 21877,
+          "setupMs": 25472,
+          "testsMs": 14179,
+          "cleanupMs": 812,
+          "wallMs": 40464
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "MEDIA-001",
+          "variation": "owner-course-thumbnail-replacement-updates-workspace-and-available-views",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2097,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-001"
+        },
+        {
+          "caseId": "MEDIA-001",
+          "variation": "owner-download-thumbnail-replacement-updates-workspace-and-available-views",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1626,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-001"
+        },
+        {
+          "caseId": "MEDIA-001",
+          "variation": "owner-consultation-thumbnail-replacement-updates-workspace-and-available-views",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1494,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-001"
+        },
+        {
+          "caseId": "MEDIA-001",
+          "variation": "owner-membership-thumbnail-replacement-updates-workspace-and-available-views",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1129,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-001"
+        },
+        {
+          "caseId": "MEDIA-001",
+          "variation": "admin-course-thumbnail-replacement-updates-workspace-and-available-views",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1493,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-001"
+        },
+        {
+          "caseId": "MEDIA-001",
+          "variation": "admin-download-thumbnail-replacement-updates-workspace-and-available-views",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1488,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-001"
+        },
+        {
+          "caseId": "MEDIA-001",
+          "variation": "admin-consultation-thumbnail-replacement-updates-workspace-and-available-views",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1493,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-001"
+        },
+        {
+          "caseId": "MEDIA-001",
+          "variation": "admin-membership-thumbnail-replacement-updates-workspace-and-available-views",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1172,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-001"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "b88f6614bf7e",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "MEDIA-008"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1273,
+          "storageMs": 2218,
+          "backendMs": 6482,
+          "frontendMs": 22428,
+          "setupMs": 26055,
+          "testsMs": 19777,
+          "cleanupMs": 831,
+          "wallMs": 46664
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "MEDIA-008",
+          "variation": "promo-replacement-and-removal-persist-and-clean-up-bytes",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 634,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-008"
+        },
+        {
+          "caseId": "MEDIA-008",
+          "variation": "owner-course-promo-replacement-reloads-plays-and-removes-stored-bytes",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2252,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-008"
+        },
+        {
+          "caseId": "MEDIA-008",
+          "variation": "owner-download-promo-replacement-reloads-plays-and-removes-stored-bytes",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2163,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-008"
+        },
+        {
+          "caseId": "MEDIA-008",
+          "variation": "owner-consultation-promo-replacement-reloads-plays-and-removes-stored-bytes",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2095,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-008"
+        },
+        {
+          "caseId": "MEDIA-008",
+          "variation": "owner-membership-promo-replacement-reloads-plays-and-removes-stored-bytes",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2094,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-008"
+        },
+        {
+          "caseId": "MEDIA-008",
+          "variation": "admin-course-promo-replacement-reloads-plays-and-removes-stored-bytes",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2040,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-008"
+        },
+        {
+          "caseId": "MEDIA-008",
+          "variation": "admin-download-promo-replacement-reloads-plays-and-removes-stored-bytes",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2183,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-008"
+        },
+        {
+          "caseId": "MEDIA-008",
+          "variation": "admin-consultation-promo-replacement-reloads-plays-and-removes-stored-bytes",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2032,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-008"
+        },
+        {
+          "caseId": "MEDIA-008",
+          "variation": "admin-membership-promo-replacement-reloads-plays-and-removes-stored-bytes",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2068,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-008"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "28cb01ee3cc7",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "FILE-012",
+          "http-only": true
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": false,
+        "stages": {
+          "databaseMs": 1212,
+          "storageMs": 1951,
+          "frontendMs": 0,
+          "backendMs": 5880,
+          "setupMs": 9207,
+          "testsMs": 2445,
+          "cleanupMs": 828,
+          "wallMs": 12481
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "FILE-012",
+          "variation": "owner-expired-receipt-rejects-confirmation-and-new-presign-requires-new-bytes",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 761,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case FILE-012 --http-only"
+        },
+        {
+          "caseId": "FILE-012",
+          "variation": "admin-expired-receipt-rejects-confirmation-and-new-presign-requires-new-bytes",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 339,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case FILE-012 --http-only"
+        }
+      ]
+    }
+  ]
+}

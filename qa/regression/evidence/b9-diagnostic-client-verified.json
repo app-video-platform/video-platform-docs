@@ -1,0 +1,17 @@
+{
+  "tool": "Jest",
+  "results": [
+    {
+      "path": "src/core/api/services/auth/auth-api.test.ts",
+      "name": "Auth API getNewAPI returns data when GET resolves",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/auth/auth-api.test.ts",
+      "name": "Auth API getNewAPI rethrows when GET rejects and logs the error",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    }
+  ]
+}

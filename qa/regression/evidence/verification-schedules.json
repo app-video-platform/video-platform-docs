@@ -1,0 +1,62 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "d2ab788fd65f",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "batch": "all",
+          "commerce": "fake-auto-success"
+        },
+        "commerce": "fake-auto-success",
+        "uiMode": "production",
+        "stages": {
+          "databaseMs": 1106,
+          "storageMs": 1886,
+          "backendMs": 5693,
+          "frontendMs": 19558,
+          "setupMs": 22699,
+          "testsMs": 62436,
+          "cleanupMs": 802,
+          "wallMs": 85939
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "AUTH-006",
+          "variation": "guest-bootstrap-invalidates-successful-verification",
+          "environment": "local-frontend-simulation",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 12,
+          "failedStep": "Assertion at line 42",
+          "issue": "QA-001",
+          "path": "e2e/specs/verification-transport.spec.ts",
+          "assertionLine": 42,
+          "rerun": "npm run qa:local -- --case AUTH-006"
+        },
+        {
+          "caseId": "AUTH-006",
+          "variation": "captured-verification-link-and-replay",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 835,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-006"
+        }
+      ]
+    }
+  ]
+}

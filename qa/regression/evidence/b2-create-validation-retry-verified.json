@@ -1,0 +1,187 @@
+{
+  "note": "Fresh stacks verify all four product types. Duplicate protection uses held real responses; whitespace contracts and network/422 recovery preserve supported current behavior.",
+  "runs": [
+    {
+      "run": {
+        "runId": "b007921f6073",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "PROD-009"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1029,
+          "backendMs": 5499,
+          "frontendMs": 18265,
+          "setupMs": 19399,
+          "testsMs": 4859,
+          "cleanupMs": 776,
+          "wallMs": 25035
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "PROD-009",
+          "variation": "course-empty-name-and-pending-button-keyboard-duplicates-do-not-create-extra-drafts",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 953,
+          "path": "e2e/specs/product-create.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-009"
+        },
+        {
+          "caseId": "PROD-009",
+          "variation": "download-empty-name-and-pending-button-keyboard-duplicates-do-not-create-extra-drafts",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 826,
+          "path": "e2e/specs/product-create.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-009"
+        },
+        {
+          "caseId": "PROD-009",
+          "variation": "consultation-empty-name-and-pending-button-keyboard-duplicates-do-not-create-extra-drafts",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 828,
+          "path": "e2e/specs/product-create.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-009"
+        },
+        {
+          "caseId": "PROD-009",
+          "variation": "membership-empty-name-and-pending-button-keyboard-duplicates-do-not-create-extra-drafts",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 821,
+          "path": "e2e/specs/product-create.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-009"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "8e5fc52186d8",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "PROD-010"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1042,
+          "backendMs": 5497,
+          "frontendMs": 18686,
+          "setupMs": 19848,
+          "testsMs": 9723,
+          "cleanupMs": 777,
+          "wallMs": 30348
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "PROD-010",
+          "variation": "course-whitespace-draft-contract-and-explicit-name-correction",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 942,
+          "path": "e2e/specs/product-create.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-010"
+        },
+        {
+          "caseId": "PROD-010",
+          "variation": "download-whitespace-draft-contract-and-explicit-name-correction",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 790,
+          "path": "e2e/specs/product-create.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-010"
+        },
+        {
+          "caseId": "PROD-010",
+          "variation": "consultation-whitespace-draft-contract-and-explicit-name-correction",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 803,
+          "path": "e2e/specs/product-create.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-010"
+        },
+        {
+          "caseId": "PROD-010",
+          "variation": "membership-whitespace-draft-contract-and-explicit-name-correction",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 810,
+          "path": "e2e/specs/product-create.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-010"
+        },
+        {
+          "caseId": "PROD-010",
+          "variation": "course-network-server-errors-retain-form-and-retry-creates-real-draft",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1087,
+          "path": "e2e/specs/product-create.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-010"
+        },
+        {
+          "caseId": "PROD-010",
+          "variation": "download-network-server-errors-retain-form-and-retry-creates-real-draft",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 987,
+          "path": "e2e/specs/product-create.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-010"
+        },
+        {
+          "caseId": "PROD-010",
+          "variation": "consultation-network-server-errors-retain-form-and-retry-creates-real-draft",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1005,
+          "path": "e2e/specs/product-create.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-010"
+        },
+        {
+          "caseId": "PROD-010",
+          "variation": "membership-network-server-errors-retain-form-and-retry-creates-real-draft",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 986,
+          "path": "e2e/specs/product-create.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-010"
+        }
+      ]
+    }
+  ]
+}

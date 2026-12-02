@@ -1,0 +1,69 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "a088550c2081",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "SEC-001",
+          "http-only": true
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": false,
+        "stages": {
+          "databaseMs": 1488,
+          "frontendMs": 0,
+          "backendMs": 10352,
+          "setupMs": 11991,
+          "testsMs": 2188,
+          "cleanupMs": 799,
+          "wallMs": 14979
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "SEC-001",
+          "variation": "missing-cookie-denies-private-reads-and-valid-role-readbacks-succeed",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 458,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-001 --http-only"
+        },
+        {
+          "caseId": "SEC-001",
+          "variation": "malformed-access-cookie-denies-private-reads-over-http",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 20,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-001 --http-only"
+        },
+        {
+          "caseId": "SEC-001",
+          "variation": "expired-access-cookie-denies-private-reads-over-http",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 20,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-001 --http-only"
+        }
+      ]
+    }
+  ]
+}

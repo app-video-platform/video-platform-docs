@@ -1,0 +1,490 @@
+{
+  "revision": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+  "dirty": true,
+  "tool": "Maven Surefire",
+  "passed": 78,
+  "failed": 0,
+  "suitesRun": [
+    "ProductControllerIntegrationTest",
+    "ProductAuthorizationIntegrationTest",
+    "ProductEntitlementIntegrationTest",
+    "ProductMediaServiceTest",
+    "ProductMediaOrderPersistenceTest",
+    "ProductContentDeletionConcurrencyTest",
+    "LessonQuizControllerIntegrationTest",
+    "LessonQuizIntegrationTest",
+    "MembershipControllerIntegrationTest",
+    "MicrosoftCalendarConnectIntegrationTest",
+    "MicrosoftCalendarCallbackIntegrationTest"
+  ],
+  "results": [
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "consultationAvailability_persistsReloadsPreservesAndExplicitlyClears",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "createDownloadProduct_withSections_persistsAndReturnsDetails",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "publishedDownloadCannotLoseItsLastFileOrFileGroup",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "getProduct_courseIncludesLessonDescriptionInDetails",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "exploreSearch_findsByProductName",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "patchProductById_updatesMetadataWithoutWipingDownloadSections",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "canonicalSectionEndpoint_rejectsSectionFromDifferentDownloadProduct",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "updateConsultationProduct_withoutDetails_doesNotWipeExistingDetails",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "getAllProductsMin_withoutUserId_returnsAllProducts",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "publishedCourseCannotLoseItsLastLessonOrRequiredSection",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "missingCalendarExpiryDoesNotBreakOwnerListOrConsultationReads",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "updateDownloadProduct_withEmptySections_clearsSections",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "canonicalSectionCrud_supportsDownloadProducts",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "deleteProduct_removesEntity",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "canonicalDownloadFileEndpoints_rejectSectionFromDifferentProduct",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "consultationProductResponse_includesConnectedCalendarsUnderDetails",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "getProduct_invalidTypeParam_returnsBadRequest",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "downloadConfirmationSupportsUnknownBrowserMimeTypeAndStorageParameters",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "canonicalDownloadFileEndpoints_supportDownloadProductsAndRejectCourseProducts",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "createCourseProduct_returnsDraftSectionInDetails",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "getAllProductsForUser_returnsFullDetails_includingNewSectionsAndLessons",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "getProductsSummary_withOwnerId_returnsSummaryCards",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "updateDownloadProduct_withoutDetails_doesNotWipeSections",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "getAllProductsForUser_courseUpdatedAt_changesWhenSectionChanges",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "canonicalLessonEndpoint_onDownloadProduct_returnsConflict",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "deleteProductById_removesConsultationEntity",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "canonicalCourseLessonCrud_supportsCourseProducts",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "patchProductById_updatesCourseMetadataWithoutWipingSectionsAndLessons",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "canonicalSectionEndpoint_onConsultationProduct_returnsConflict",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "canonicalLessonEndpoint_rejectsSectionFromDifferentCourse",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "getProductById_withoutType_returnsTypedDetails",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "updateConsultationProduct_withConsultationDetailsAlias_persistsDetails",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "nonOwnerDeleteCannotReachStorageCleanupButOwnerDeleteCan",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "confirmationRejectsForeignUnissuedMissingAndMismatchedUploads",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "createProduct_userNotFound_returnsNotFound",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "librarySearch_findsOnlyProductsOwnedByUser",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "getAllProductsMin_withUserId_returnsOnlyThatUsersProducts",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductAuthorizationIntegrationTest.java",
+      "name": "userInfoReturnsCanonicalUppercaseRoles",
+      "environment": "local-filtered-mockmvc-h2",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductAuthorizationIntegrationTest.java",
+      "name": "publicProductReadEndpointWorksWithoutAuthentication",
+      "environment": "local-filtered-mockmvc-h2",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductAuthorizationIntegrationTest.java",
+      "name": "presignedUploadEndpointRequiresCreatorOrAdminRole",
+      "environment": "local-filtered-mockmvc-h2",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductAuthorizationIntegrationTest.java",
+      "name": "productWriteRequiresAuthenticatedCreatorOrAdminRole",
+      "environment": "local-filtered-mockmvc-h2",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductEntitlementIntegrationTest.java",
+      "name": "publicCourseResponseShowsOutlineButNotLessonBodyUntilEnrolled",
+      "environment": "local-filtered-mockmvc-h2",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductEntitlementIntegrationTest.java",
+      "name": "freePublishedProductCanBeEnrolledAndAppearsInLibrary",
+      "environment": "local-filtered-mockmvc-h2",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductEntitlementIntegrationTest.java",
+      "name": "draftProductIsNotPubliclyReadable",
+      "environment": "local-filtered-mockmvc-h2",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductEntitlementIntegrationTest.java",
+      "name": "paidProductRequiresPaymentAndDoesNotCreateEntitlement",
+      "environment": "local-filtered-mockmvc-h2",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/ProductMediaServiceTest.java",
+      "name": "storagePermissionFailureCannotCreateReadyMetadataOrReplaceThumbnail",
+      "environment": "local-service-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/ProductMediaServiceTest.java",
+      "name": "galleryUploadStreamsToOwnerScopedKeyAndReturnsReadyMetadata",
+      "environment": "local-service-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/ProductMediaServiceTest.java",
+      "name": "reorderRequiresCompleteDuplicateFreeSet",
+      "environment": "local-service-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/ProductMediaServiceTest.java",
+      "name": "thumbnailsAndPromoVideosUseThePublicPresentationUploadPath",
+      "environment": "local-service-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/ProductMediaServiceTest.java",
+      "name": "invalidTypeSizeAndGalleryLimitAreRejectedBeforeUpload",
+      "environment": "local-service-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/ProductMediaServiceTest.java",
+      "name": "cleanupRemovesDatabaseReferencesEvenWhenObjectDeletionFails",
+      "environment": "local-service-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/ProductMediaServiceTest.java",
+      "name": "bulkCleanupRequiresOwnershipBeforeReadingMediaOrDeletingObjects",
+      "environment": "local-service-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/ProductMediaOrderPersistenceTest.java",
+      "name": "overlappingEquivalentSwapsBothCommit",
+      "environment": "local-h2-controlled-storage",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/ProductMediaOrderPersistenceTest.java",
+      "name": "rolledBackCleanupPreservesObjectsAndCommitDeletesThem",
+      "environment": "local-h2-controlled-storage",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/ProductMediaOrderPersistenceTest.java",
+      "name": "swapsAndPostRemovalPermutationsPreserveMediaAndConstraints",
+      "environment": "local-h2-controlled-storage",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/ProductContentDeletionConcurrencyTest.java",
+      "name": "simultaneousRemovalsRetainOneLessonInPublishedCourse",
+      "environment": "local-h2-controlled-authorization",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/LessonQuizControllerIntegrationTest.java",
+      "name": "deleteQuiz_removesQuizDefinition",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/LessonQuizControllerIntegrationTest.java",
+      "name": "ownerCanUpsertAndFetchQuizForAuthoring",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/LessonQuizControllerIntegrationTest.java",
+      "name": "learnerCanPlayAndSubmitQuiz",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/LessonQuizControllerIntegrationTest.java",
+      "name": "upsertQuiz_onNonQuizLesson_returnsBadRequest",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/course/quiz/LessonQuizIntegrationTest.java",
+      "name": "teacherCanAuthorQuizAndLearnerCanSubmit",
+      "environment": "local-h2-controlled-identity",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/MembershipControllerIntegrationTest.java",
+      "name": "nativeContentPersistsMetadataAndFeedOrdering",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/MembershipControllerIntegrationTest.java",
+      "name": "includedProductsAreValidatedAndReferencesAreRemovedOnDeletion",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/MembershipControllerIntegrationTest.java",
+      "name": "membershipProductDefaultsPersistAndPublishingIsBlocked",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/MembershipControllerIntegrationTest.java",
+      "name": "adminCanReadAnotherCreatorsMembership",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/MembershipControllerIntegrationTest.java",
+      "name": "ownerAdminAndWrongTypeBoundariesAreEnforced",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/MembershipControllerIntegrationTest.java",
+      "name": "anonymousCannotReadMembershipAuthoringAggregate",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/consultation/MicrosoftCalendarConnectIntegrationTest.java",
+      "name": "adminCanStartMicrosoftConsentWithBoundState",
+      "environment": "local-mockmvc-h2-controlled-provider",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/consultation/MicrosoftCalendarConnectIntegrationTest.java",
+      "name": "creatorCanStartMicrosoftConsentWithBoundState",
+      "environment": "local-mockmvc-h2-controlled-provider",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/consultation/MicrosoftCalendarConnectIntegrationTest.java",
+      "name": "userStillCannotStartCalendarConsent",
+      "environment": "local-mockmvc-h2-controlled-provider",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/consultation/MicrosoftCalendarCallbackIntegrationTest.java",
+      "name": "malformedResponsesCannotCreateConnection(String)[1]",
+      "environment": "local-mockmvc-h2-controlled-provider",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/consultation/MicrosoftCalendarCallbackIntegrationTest.java",
+      "name": "malformedResponsesCannotCreateConnection(String)[2]",
+      "environment": "local-mockmvc-h2-controlled-provider",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/consultation/MicrosoftCalendarCallbackIntegrationTest.java",
+      "name": "malformedResponsesCannotCreateConnection(String)[3]",
+      "environment": "local-mockmvc-h2-controlled-provider",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/consultation/MicrosoftCalendarCallbackIntegrationTest.java",
+      "name": "malformedResponsesCannotCreateConnection(String)[4]",
+      "environment": "local-mockmvc-h2-controlled-provider",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/consultation/MicrosoftCalendarCallbackIntegrationTest.java",
+      "name": "blankAccessTokenCannotCreateConnection",
+      "environment": "local-mockmvc-h2-controlled-provider",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/consultation/MicrosoftCalendarCallbackIntegrationTest.java",
+      "name": "creatorValidTokenResponsePersistsEncryptedConnection",
+      "environment": "local-mockmvc-h2-controlled-provider",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/consultation/MicrosoftCalendarCallbackIntegrationTest.java",
+      "name": "adminAlsoCannotPersistBlankAccessToken",
+      "environment": "local-mockmvc-h2-controlled-provider",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/consultation/MicrosoftCalendarCallbackIntegrationTest.java",
+      "name": "adminValidTokenResponseCanHaveUnknownExpiry",
+      "environment": "local-mockmvc-h2-controlled-provider",
+      "outcome": "passed"
+    }
+  ]
+}

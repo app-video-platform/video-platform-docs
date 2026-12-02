@@ -1,0 +1,131 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "c9ec6408afc7",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "CAL-004"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1509,
+          "backendMs": 12554,
+          "frontendMs": 33466,
+          "setupMs": 35149,
+          "testsMs": 65856,
+          "cleanupMs": 896,
+          "wallMs": 101903
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "CAL-004",
+          "variation": "creator-google-native-popup-opens-isolated-without-consent",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 1279,
+          "path": "e2e/specs/calendar-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-004"
+        },
+        {
+          "caseId": "CAL-004",
+          "variation": "creator-microsoft-native-popup-opens-isolated-without-consent",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 958,
+          "path": "e2e/specs/calendar-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-004"
+        },
+        {
+          "caseId": "CAL-004",
+          "variation": "admin-google-native-popup-opens-isolated-without-consent",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 1006,
+          "path": "e2e/specs/calendar-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-004"
+        },
+        {
+          "caseId": "CAL-004",
+          "variation": "admin-microsoft-native-popup-opens-isolated-without-consent",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 1494,
+          "path": "e2e/specs/calendar-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-004"
+        },
+        {
+          "caseId": "CAL-004",
+          "variation": "creator-google-native-site-popup-denial-and-retry",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 14721,
+          "path": "e2e/specs/calendar-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-004"
+        },
+        {
+          "caseId": "CAL-004",
+          "variation": "creator-microsoft-native-site-popup-denial-and-retry",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 13521,
+          "path": "e2e/specs/calendar-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-004"
+        },
+        {
+          "caseId": "CAL-004",
+          "variation": "admin-google-native-site-popup-denial-and-retry",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 13475,
+          "path": "e2e/specs/calendar-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-004"
+        },
+        {
+          "caseId": "CAL-004",
+          "variation": "admin-microsoft-native-site-popup-denial-and-retry",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 13498,
+          "path": "e2e/specs/calendar-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-004"
+        },
+        {
+          "caseId": "CAL-004",
+          "variation": "creator-selection-inflight-popup-block-and-retry",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1206,
+          "path": "e2e/specs/calendar-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-004"
+        },
+        {
+          "caseId": "CAL-004",
+          "variation": "admin-selection-inflight-popup-block-and-retry",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1129,
+          "path": "e2e/specs/calendar-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-004"
+        }
+      ]
+    }
+  ]
+}

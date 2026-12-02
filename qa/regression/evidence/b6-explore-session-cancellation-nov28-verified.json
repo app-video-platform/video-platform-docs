@@ -1,0 +1,173 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "1d2c00128066",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "DISC-002"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1475,
+          "backendMs": 11996,
+          "frontendMs": 35907,
+          "setupMs": 37572,
+          "testsMs": 17204,
+          "cleanupMs": 815,
+          "wallMs": 55593
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "DISC-002",
+          "variation": "guest-successful-public-catalogue-must-survive-session-bootstrap",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 858,
+          "failedStep": "Successful public catalogue remains visible after ordinary session bootstrap",
+          "observations": {
+            "explore-bootstrap-statuses": "200,1,1,0"
+          },
+          "issue": "QA-005",
+          "path": "e2e/specs/explore-bootstrap.spec.ts",
+          "assertionLine": 55,
+          "rerun": "npm run qa:local -- --case DISC-002"
+        },
+        {
+          "caseId": "DISC-002",
+          "variation": "user-successful-public-catalogue-must-survive-session-bootstrap",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1037,
+          "failedStep": "Successful public catalogue remains visible after ordinary session bootstrap",
+          "observations": {
+            "explore-bootstrap-statuses": "200,1,1,0"
+          },
+          "issue": "QA-005",
+          "path": "e2e/specs/explore-bootstrap.spec.ts",
+          "assertionLine": 55,
+          "rerun": "npm run qa:local -- --case DISC-002"
+        },
+        {
+          "caseId": "DISC-002",
+          "variation": "creator-successful-public-catalogue-must-survive-session-bootstrap",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1063,
+          "failedStep": "Successful public catalogue remains visible after ordinary session bootstrap",
+          "observations": {
+            "explore-bootstrap-statuses": "200,1,1,0"
+          },
+          "issue": "QA-005",
+          "path": "e2e/specs/explore-bootstrap.spec.ts",
+          "assertionLine": 55,
+          "rerun": "npm run qa:local -- --case DISC-002"
+        },
+        {
+          "caseId": "DISC-002",
+          "variation": "admin-successful-public-catalogue-must-survive-session-bootstrap",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1012,
+          "failedStep": "Successful public catalogue remains visible after ordinary session bootstrap",
+          "observations": {
+            "explore-bootstrap-statuses": "200,1,1,0"
+          },
+          "issue": "QA-005",
+          "path": "e2e/specs/explore-bootstrap.spec.ts",
+          "assertionLine": 55,
+          "rerun": "npm run qa:local -- --case DISC-002"
+        },
+        {
+          "caseId": "DISC-002",
+          "variation": "guest-http-loading-error-and-reload-recovery-with-catalogue-first-schedule",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 886,
+          "path": "e2e/specs/explore-bootstrap.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-002"
+        },
+        {
+          "caseId": "DISC-002",
+          "variation": "guest-network-loading-error-and-reload-recovery-with-catalogue-first-schedule",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 675,
+          "path": "e2e/specs/explore-bootstrap.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-002"
+        },
+        {
+          "caseId": "DISC-002",
+          "variation": "user-http-loading-error-and-reload-recovery-with-catalogue-first-schedule",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1139,
+          "path": "e2e/specs/explore-bootstrap.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-002"
+        },
+        {
+          "caseId": "DISC-002",
+          "variation": "user-network-loading-error-and-reload-recovery-with-catalogue-first-schedule",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1154,
+          "path": "e2e/specs/explore-bootstrap.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-002"
+        },
+        {
+          "caseId": "DISC-002",
+          "variation": "creator-http-loading-error-and-reload-recovery-with-catalogue-first-schedule",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1124,
+          "path": "e2e/specs/explore-bootstrap.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-002"
+        },
+        {
+          "caseId": "DISC-002",
+          "variation": "creator-network-loading-error-and-reload-recovery-with-catalogue-first-schedule",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1102,
+          "path": "e2e/specs/explore-bootstrap.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-002"
+        },
+        {
+          "caseId": "DISC-002",
+          "variation": "admin-http-loading-error-and-reload-recovery-with-catalogue-first-schedule",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1121,
+          "path": "e2e/specs/explore-bootstrap.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-002"
+        },
+        {
+          "caseId": "DISC-002",
+          "variation": "admin-network-loading-error-and-reload-recovery-with-catalogue-first-schedule",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1117,
+          "path": "e2e/specs/explore-bootstrap.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-002"
+        }
+      ]
+    }
+  ]
+}

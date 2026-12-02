@@ -1,0 +1,3236 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "336e19744fb6",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "batch": "B4",
+          "commerce": "disabled"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1388,
+          "storageMs": 2501,
+          "backendMs": 7530,
+          "frontendMs": 25495,
+          "setupMs": 29544,
+          "testsMs": 628078,
+          "cleanupMs": 978,
+          "wallMs": 658602
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "CAL-001",
+          "variation": "creator-settings-lists-public-provider-options",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1016,
+          "path": "e2e/specs/calendar-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-001"
+        },
+        {
+          "caseId": "CAL-008",
+          "variation": "creator-icloud-missing-flow-shows-retryable-error",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 892,
+          "path": "e2e/specs/calendar-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-008"
+        },
+        {
+          "caseId": "CAL-001",
+          "variation": "admin-settings-lists-public-provider-options",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 841,
+          "path": "e2e/specs/calendar-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-001"
+        },
+        {
+          "caseId": "CAL-008",
+          "variation": "admin-icloud-missing-flow-shows-retryable-error",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 876,
+          "path": "e2e/specs/calendar-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-008"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-30-minutes-zoom-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2217,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-30-minutes-google_meet-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2202,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-30-minutes-phone-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2143,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-30-minutes-other-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1495,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-45-minutes-zoom-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2077,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-45-minutes-google_meet-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2069,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-45-minutes-phone-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2053,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-45-minutes-other-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1480,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-50-minutes-zoom-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2062,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-50-minutes-google_meet-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2053,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-50-minutes-phone-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1421,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-50-minutes-other-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1419,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-60-minutes-zoom-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2070,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-60-minutes-google_meet-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2063,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-60-minutes-phone-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2071,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-60-minutes-other-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1402,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-75-minutes-zoom-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2054,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-75-minutes-google_meet-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2061,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-75-minutes-phone-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2039,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-75-minutes-other-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1410,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-90-minutes-zoom-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2069,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-90-minutes-google_meet-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1428,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-90-minutes-phone-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2037,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-90-minutes-other-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2077,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-120-minutes-zoom-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2053,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-120-minutes-google_meet-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2054,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-120-minutes-phone-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2045,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-120-minutes-other-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2045,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-002",
+          "variation": "owner-weekly-ranges-enable-edit-remove-and-disable-persist",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3692,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-002"
+        },
+        {
+          "caseId": "CONS-003",
+          "variation": "owner-range-feedback-publication-boundaries-and-adjacent-replacement",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2067,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-003"
+        },
+        {
+          "caseId": "CONS-004",
+          "variation": "owner-unset-untouched-normalized-defaults-survive-editor-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1083,
+          "observations": {
+            "consultation-defaults": "1,50,1,1"
+          },
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-004"
+        },
+        {
+          "caseId": "CONS-004",
+          "variation": "owner-zero-untouched-normalized-defaults-survive-editor-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1079,
+          "observations": {
+            "consultation-defaults": "0,30,0,0"
+          },
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-004"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-30-minutes-zoom-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2054,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-30-minutes-google_meet-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2062,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-30-minutes-phone-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2046,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-30-minutes-other-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2037,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-45-minutes-zoom-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2052,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-45-minutes-google_meet-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2044,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-45-minutes-phone-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2055,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-45-minutes-other-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1421,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-50-minutes-zoom-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2043,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-50-minutes-google_meet-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1412,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-50-minutes-phone-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2045,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-50-minutes-other-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1412,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-60-minutes-zoom-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2045,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-60-minutes-google_meet-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2062,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-60-minutes-phone-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2037,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-60-minutes-other-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2062,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-75-minutes-zoom-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2054,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-75-minutes-google_meet-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2045,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-75-minutes-phone-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2037,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-75-minutes-other-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2038,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-90-minutes-zoom-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2053,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-90-minutes-google_meet-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2045,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-90-minutes-phone-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2046,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-90-minutes-other-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1413,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-120-minutes-zoom-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2044,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-120-minutes-google_meet-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2045,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-120-minutes-phone-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2036,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-120-minutes-other-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1414,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-002",
+          "variation": "admin-weekly-ranges-enable-edit-remove-and-disable-persist",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3679,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-002"
+        },
+        {
+          "caseId": "CONS-003",
+          "variation": "admin-range-feedback-publication-boundaries-and-adjacent-replacement",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2032,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-003"
+        },
+        {
+          "caseId": "CONS-004",
+          "variation": "admin-unset-untouched-normalized-defaults-survive-editor-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1065,
+          "observations": {
+            "consultation-defaults": "1,50,1,1"
+          },
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-004"
+        },
+        {
+          "caseId": "CONS-004",
+          "variation": "admin-zero-untouched-normalized-defaults-survive-editor-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1094,
+          "observations": {
+            "consultation-defaults": "0,30,0,0"
+          },
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-004"
+        },
+        {
+          "caseId": "CONS-005",
+          "variation": "owner-partial-details-clear-and-invalid-day-updates-are-atomic",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 317,
+          "path": "e2e/specs/consultation-http.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-005"
+        },
+        {
+          "caseId": "CONS-007",
+          "variation": "owner-calendar-summary-is-derived-from-owner-connections",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 535,
+          "path": "e2e/specs/consultation-http.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-007"
+        },
+        {
+          "caseId": "CONS-005",
+          "variation": "admin-partial-details-clear-and-invalid-day-updates-are-atomic",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 312,
+          "path": "e2e/specs/consultation-http.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-005"
+        },
+        {
+          "caseId": "CONS-007",
+          "variation": "admin-calendar-summary-is-derived-from-owner-connections",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 544,
+          "path": "e2e/specs/consultation-http.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-007"
+        },
+        {
+          "caseId": "CONS-008",
+          "variation": "owner-numeric-metadata-boundaries-and-overflow-rollback",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 350,
+          "path": "e2e/specs/consultation-timezones.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-008"
+        },
+        {
+          "caseId": "CONS-008",
+          "variation": "owner-two-timezones-preserve-authoring-and-public-metadata",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2334,
+          "path": "e2e/specs/consultation-timezones.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-008"
+        },
+        {
+          "caseId": "CONS-008",
+          "variation": "admin-numeric-metadata-boundaries-and-overflow-rollback",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 335,
+          "path": "e2e/specs/consultation-timezones.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-008"
+        },
+        {
+          "caseId": "CONS-008",
+          "variation": "admin-two-timezones-preserve-authoring-and-public-metadata",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2295,
+          "path": "e2e/specs/consultation-timezones.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-008"
+        },
+        {
+          "caseId": "MEM-020",
+          "variation": "owner-video-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2533,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-020"
+        },
+        {
+          "caseId": "MEM-020",
+          "variation": "owner-resource-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2529,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-020"
+        },
+        {
+          "caseId": "MEM-004",
+          "variation": "owner-resource-pdf-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2536,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-004"
+        },
+        {
+          "caseId": "MEM-004",
+          "variation": "owner-resource-zip-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2520,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-004"
+        },
+        {
+          "caseId": "MEM-004",
+          "variation": "owner-resource--xzipzip-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2528,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-004"
+        },
+        {
+          "caseId": "MEM-004",
+          "variation": "owner-resource-doc-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2529,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-004"
+        },
+        {
+          "caseId": "MEM-004",
+          "variation": "owner-resource-docx-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2520,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-004"
+        },
+        {
+          "caseId": "MEM-004",
+          "variation": "owner-resource-xls-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2531,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-004"
+        },
+        {
+          "caseId": "MEM-004",
+          "variation": "owner-resource-xlsx-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2540,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-004"
+        },
+        {
+          "caseId": "MEM-004",
+          "variation": "owner-resource-ppt-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2528,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-004"
+        },
+        {
+          "caseId": "MEM-004",
+          "variation": "owner-resource-pptx-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2512,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-004"
+        },
+        {
+          "caseId": "MEM-004",
+          "variation": "owner-resource-png-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2521,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-004"
+        },
+        {
+          "caseId": "MEM-004",
+          "variation": "owner-resource-mp3-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2402,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-004"
+        },
+        {
+          "caseId": "MEM-020",
+          "variation": "owner-hidden-video-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2529,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-020"
+        },
+        {
+          "caseId": "MEM-020",
+          "variation": "owner-hidden-resource-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2520,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-020"
+        },
+        {
+          "caseId": "MEM-004",
+          "variation": "owner-hidden-resource-pdf-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2537,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-004"
+        },
+        {
+          "caseId": "MEM-004",
+          "variation": "owner-hidden-resource-zip-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2545,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-004"
+        },
+        {
+          "caseId": "MEM-004",
+          "variation": "owner-hidden-resource--xzipzip-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2519,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-004"
+        },
+        {
+          "caseId": "MEM-004",
+          "variation": "owner-hidden-resource-doc-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2413,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-004"
+        },
+        {
+          "caseId": "MEM-004",
+          "variation": "owner-hidden-resource-docx-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2520,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-004"
+        },
+        {
+          "caseId": "MEM-004",
+          "variation": "owner-hidden-resource-xls-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2528,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-004"
+        },
+        {
+          "caseId": "MEM-004",
+          "variation": "owner-hidden-resource-xlsx-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2520,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-004"
+        },
+        {
+          "caseId": "MEM-004",
+          "variation": "owner-hidden-resource-ppt-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2527,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-004"
+        },
+        {
+          "caseId": "MEM-004",
+          "variation": "owner-hidden-resource-pptx-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2538,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-004"
+        },
+        {
+          "caseId": "MEM-004",
+          "variation": "owner-hidden-resource-png-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2529,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-004"
+        },
+        {
+          "caseId": "MEM-004",
+          "variation": "owner-hidden-resource-mp3-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2528,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-004"
+        },
+        {
+          "caseId": "MEM-020",
+          "variation": "admin-video-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2512,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-020"
+        },
+        {
+          "caseId": "MEM-020",
+          "variation": "admin-resource-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2512,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-020"
+        },
+        {
+          "caseId": "MEM-004",
+          "variation": "admin-resource-pdf-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2527,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-004"
+        },
+        {
+          "caseId": "MEM-004",
+          "variation": "admin-resource-zip-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2520,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-004"
+        },
+        {
+          "caseId": "MEM-004",
+          "variation": "admin-resource--xzipzip-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2519,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-004"
+        },
+        {
+          "caseId": "MEM-004",
+          "variation": "admin-resource-doc-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2511,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-004"
+        },
+        {
+          "caseId": "MEM-004",
+          "variation": "admin-resource-docx-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2504,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-004"
+        },
+        {
+          "caseId": "MEM-004",
+          "variation": "admin-resource-xls-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2511,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-004"
+        },
+        {
+          "caseId": "MEM-004",
+          "variation": "admin-resource-xlsx-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2528,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-004"
+        },
+        {
+          "caseId": "MEM-004",
+          "variation": "admin-resource-ppt-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2520,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-004"
+        },
+        {
+          "caseId": "MEM-004",
+          "variation": "admin-resource-pptx-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2529,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-004"
+        },
+        {
+          "caseId": "MEM-004",
+          "variation": "admin-resource-png-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2519,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-004"
+        },
+        {
+          "caseId": "MEM-004",
+          "variation": "admin-resource-mp3-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2504,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-004"
+        },
+        {
+          "caseId": "MEM-020",
+          "variation": "admin-hidden-video-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2512,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-020"
+        },
+        {
+          "caseId": "MEM-020",
+          "variation": "admin-hidden-resource-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2537,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-020"
+        },
+        {
+          "caseId": "MEM-004",
+          "variation": "admin-hidden-resource-pdf-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2520,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-004"
+        },
+        {
+          "caseId": "MEM-004",
+          "variation": "admin-hidden-resource-zip-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2528,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-004"
+        },
+        {
+          "caseId": "MEM-004",
+          "variation": "admin-hidden-resource--xzipzip-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2546,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-004"
+        },
+        {
+          "caseId": "MEM-004",
+          "variation": "admin-hidden-resource-doc-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2529,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-004"
+        },
+        {
+          "caseId": "MEM-004",
+          "variation": "admin-hidden-resource-docx-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2528,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-004"
+        },
+        {
+          "caseId": "MEM-004",
+          "variation": "admin-hidden-resource-xls-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2520,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-004"
+        },
+        {
+          "caseId": "MEM-004",
+          "variation": "admin-hidden-resource-xlsx-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2511,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-004"
+        },
+        {
+          "caseId": "MEM-004",
+          "variation": "admin-hidden-resource-ppt-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2527,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-004"
+        },
+        {
+          "caseId": "MEM-004",
+          "variation": "admin-hidden-resource-pptx-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2422,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-004"
+        },
+        {
+          "caseId": "MEM-004",
+          "variation": "admin-hidden-resource-png-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2528,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-004"
+        },
+        {
+          "caseId": "MEM-004",
+          "variation": "admin-hidden-resource-mp3-local-selection-saves-metadata-without-upload-or-importers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2520,
+          "path": "e2e/specs/membership-assets.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-004"
+        },
+        {
+          "caseId": "MEM-002",
+          "variation": "owner-draft-normal-post-create-edit-and-reload-retain-identity",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3118,
+          "path": "e2e/specs/membership-authoring.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-002"
+        },
+        {
+          "caseId": "MEM-011",
+          "variation": "owner-draft-cancel-then-delete-one-of-three-native-entries-and-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2096,
+          "path": "e2e/specs/membership-authoring.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-011"
+        },
+        {
+          "caseId": "MEM-013",
+          "variation": "owner-draft-normal-inclusion-removal-keeps-source-products-and-no-grants",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 4940,
+          "path": "e2e/specs/membership-authoring.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-013"
+        },
+        {
+          "caseId": "MEM-002",
+          "variation": "owner-hidden-normal-post-create-edit-and-reload-retain-identity",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3280,
+          "path": "e2e/specs/membership-authoring.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-002"
+        },
+        {
+          "caseId": "MEM-011",
+          "variation": "owner-hidden-cancel-then-delete-one-of-three-native-entries-and-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2345,
+          "path": "e2e/specs/membership-authoring.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-011"
+        },
+        {
+          "caseId": "MEM-013",
+          "variation": "owner-hidden-normal-inclusion-removal-keeps-source-products-and-no-grants",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 4658,
+          "path": "e2e/specs/membership-authoring.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-013"
+        },
+        {
+          "caseId": "MEM-002",
+          "variation": "admin-draft-normal-post-create-edit-and-reload-retain-identity",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3122,
+          "path": "e2e/specs/membership-authoring.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-002"
+        },
+        {
+          "caseId": "MEM-011",
+          "variation": "admin-draft-cancel-then-delete-one-of-three-native-entries-and-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2086,
+          "path": "e2e/specs/membership-authoring.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-011"
+        },
+        {
+          "caseId": "MEM-013",
+          "variation": "admin-draft-normal-inclusion-removal-keeps-source-products-and-no-grants",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 4917,
+          "path": "e2e/specs/membership-authoring.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-013"
+        },
+        {
+          "caseId": "MEM-002",
+          "variation": "admin-hidden-normal-post-create-edit-and-reload-retain-identity",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3140,
+          "path": "e2e/specs/membership-authoring.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-002"
+        },
+        {
+          "caseId": "MEM-011",
+          "variation": "admin-hidden-cancel-then-delete-one-of-three-native-entries-and-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2094,
+          "path": "e2e/specs/membership-authoring.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-011"
+        },
+        {
+          "caseId": "MEM-013",
+          "variation": "admin-hidden-normal-inclusion-removal-keeps-source-products-and-no-grants",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 4901,
+          "path": "e2e/specs/membership-authoring.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-013"
+        },
+        {
+          "caseId": "MEM-001",
+          "variation": "owner-draft-empty-then-populated-aggregate-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1093,
+          "path": "e2e/specs/membership-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-001"
+        },
+        {
+          "caseId": "MEM-001",
+          "variation": "owner-hidden-empty-then-populated-aggregate-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1086,
+          "path": "e2e/specs/membership-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-001"
+        },
+        {
+          "caseId": "MEM-001",
+          "variation": "admin-draft-empty-then-populated-aggregate-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1077,
+          "path": "e2e/specs/membership-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-001"
+        },
+        {
+          "caseId": "MEM-001",
+          "variation": "admin-hidden-empty-then-populated-aggregate-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1088,
+          "path": "e2e/specs/membership-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-001"
+        },
+        {
+          "caseId": "MEM-002",
+          "variation": "post-edits-persist-and-invalid-body-is-rejected",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 134,
+          "path": "e2e/specs/membership-calendar.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-002"
+        },
+        {
+          "caseId": "MEM-008",
+          "variation": "post-edits-persist-and-invalid-body-is-rejected",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 132,
+          "path": "e2e/specs/membership-calendar.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-008"
+        },
+        {
+          "caseId": "MEM-003",
+          "variation": "native-asset-metadata-persists-with-server-id",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 116,
+          "path": "e2e/specs/membership-calendar.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-003"
+        },
+        {
+          "caseId": "MEM-009",
+          "variation": "video-server-controls-asset-identity",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 133,
+          "path": "e2e/specs/membership-calendar.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-009"
+        },
+        {
+          "caseId": "MEM-010",
+          "variation": "video-partial-asset-patches-preserve-metadata",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 131,
+          "path": "e2e/specs/membership-calendar.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-010"
+        },
+        {
+          "caseId": "MEM-004",
+          "variation": "native-asset-metadata-persists-with-server-id",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 116,
+          "path": "e2e/specs/membership-calendar.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-004"
+        },
+        {
+          "caseId": "MEM-009",
+          "variation": "resource-server-controls-asset-identity",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 130,
+          "path": "e2e/specs/membership-calendar.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-009"
+        },
+        {
+          "caseId": "MEM-010",
+          "variation": "resource-partial-asset-patches-preserve-metadata",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 130,
+          "path": "e2e/specs/membership-calendar.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-010"
+        },
+        {
+          "caseId": "MEM-006",
+          "variation": "post-metadata-validation-boundaries",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 158,
+          "path": "e2e/specs/membership-calendar.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-006"
+        },
+        {
+          "caseId": "MEM-006",
+          "variation": "video-metadata-validation-boundaries",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 237,
+          "path": "e2e/specs/membership-calendar.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-006"
+        },
+        {
+          "caseId": "MEM-006",
+          "variation": "resource-metadata-validation-boundaries",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 240,
+          "path": "e2e/specs/membership-calendar.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-006"
+        },
+        {
+          "caseId": "MEM-011",
+          "variation": "api-deletion-removes-only-target-and-normalizes-feed",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 137,
+          "path": "e2e/specs/membership-calendar.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-011"
+        },
+        {
+          "caseId": "MEM-013",
+          "variation": "include-and-remove-draft-and-hidden-without-entitlement",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 295,
+          "path": "e2e/specs/membership-calendar.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-013"
+        },
+        {
+          "caseId": "MEM-016",
+          "variation": "newest-first-preserves-server-added-times-and-manual-order",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 140,
+          "path": "e2e/specs/membership-calendar.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-016"
+        },
+        {
+          "caseId": "CAL-001",
+          "variation": "provider-discovery-across-roles",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 316,
+          "path": "e2e/specs/membership-calendar.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-001"
+        },
+        {
+          "caseId": "CAL-005",
+          "variation": "forged-and-cross-boundary-oauth-state",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 227,
+          "path": "e2e/specs/membership-calendar.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-005"
+        },
+        {
+          "caseId": "CAL-008",
+          "variation": "icloud-connect-has-no-provider-flow",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 113,
+          "path": "e2e/specs/membership-calendar.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-008"
+        },
+        {
+          "caseId": "CAL-010",
+          "variation": "private-calendar-role-boundary",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 320,
+          "path": "e2e/specs/membership-calendar.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-010"
+        },
+        {
+          "caseId": "CAL-006",
+          "variation": "signed-state-cannot-authorize-callback-after-session-loss",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 113,
+          "path": "e2e/specs/membership-calendar.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-006"
+        },
+        {
+          "caseId": "CAL-009",
+          "variation": "list-and-delete-are-scoped-even-for-admin",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 536,
+          "path": "e2e/specs/membership-calendar.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-009"
+        },
+        {
+          "caseId": "MEM-014",
+          "variation": "duplicate-and-foreign-feed-entries-preserve-saved-order",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 234,
+          "path": "e2e/specs/membership-calendar.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-014"
+        },
+        {
+          "caseId": "MEM-017",
+          "variation": "wrong-product-type-and-foreign-content-path",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 130,
+          "path": "e2e/specs/membership-calendar.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-017"
+        },
+        {
+          "caseId": "MEM-018",
+          "variation": "membership-authoring-role-and-ownership-boundary",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 534,
+          "path": "e2e/specs/membership-calendar.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-018"
+        },
+        {
+          "caseId": "MEM-022",
+          "variation": "owner-strict-base-field-create-and-patch-validation-preserve-state",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 1236,
+          "path": "e2e/specs/membership-calendar.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-022"
+        },
+        {
+          "caseId": "MEM-022",
+          "variation": "admin-strict-base-field-create-and-patch-validation-preserve-state",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 1228,
+          "path": "e2e/specs/membership-calendar.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-022"
+        },
+        {
+          "caseId": "MEM-008",
+          "variation": "owner-draft-post-status-and-partial-fields-preserve-native-identity",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 268,
+          "path": "e2e/specs/membership-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-008"
+        },
+        {
+          "caseId": "MEM-009",
+          "variation": "owner-draft-post-immutable-type-and-server-owned-asset-identity",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 229,
+          "path": "e2e/specs/membership-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-009"
+        },
+        {
+          "caseId": "MEM-006",
+          "variation": "owner-draft-post-metadata-limits-and-invalid-values-preserve-aggregate",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 261,
+          "path": "e2e/specs/membership-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-006"
+        },
+        {
+          "caseId": "MEM-008",
+          "variation": "owner-draft-video-status-and-partial-fields-preserve-native-identity",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 255,
+          "path": "e2e/specs/membership-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-008"
+        },
+        {
+          "caseId": "MEM-009",
+          "variation": "owner-draft-video-immutable-type-and-server-owned-asset-identity",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 244,
+          "path": "e2e/specs/membership-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-009"
+        },
+        {
+          "caseId": "MEM-010",
+          "variation": "owner-draft-video-partial-asset-rejection-keeps-complete-metadata",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 242,
+          "path": "e2e/specs/membership-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-010"
+        },
+        {
+          "caseId": "MEM-006",
+          "variation": "owner-draft-video-metadata-limits-and-invalid-values-preserve-aggregate",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 362,
+          "path": "e2e/specs/membership-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-006"
+        },
+        {
+          "caseId": "MEM-008",
+          "variation": "owner-draft-resource-status-and-partial-fields-preserve-native-identity",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 246,
+          "path": "e2e/specs/membership-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-008"
+        },
+        {
+          "caseId": "MEM-009",
+          "variation": "owner-draft-resource-immutable-type-and-server-owned-asset-identity",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 242,
+          "path": "e2e/specs/membership-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-009"
+        },
+        {
+          "caseId": "MEM-010",
+          "variation": "owner-draft-resource-partial-asset-rejection-keeps-complete-metadata",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 244,
+          "path": "e2e/specs/membership-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-010"
+        },
+        {
+          "caseId": "MEM-006",
+          "variation": "owner-draft-resource-metadata-limits-and-invalid-values-preserve-aggregate",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 372,
+          "path": "e2e/specs/membership-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-006"
+        },
+        {
+          "caseId": "MEM-008",
+          "variation": "owner-hidden-post-status-and-partial-fields-preserve-native-identity",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 278,
+          "path": "e2e/specs/membership-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-008"
+        },
+        {
+          "caseId": "MEM-009",
+          "variation": "owner-hidden-post-immutable-type-and-server-owned-asset-identity",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 241,
+          "path": "e2e/specs/membership-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-009"
+        },
+        {
+          "caseId": "MEM-006",
+          "variation": "owner-hidden-post-metadata-limits-and-invalid-values-preserve-aggregate",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 271,
+          "path": "e2e/specs/membership-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-006"
+        },
+        {
+          "caseId": "MEM-008",
+          "variation": "owner-hidden-video-status-and-partial-fields-preserve-native-identity",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 256,
+          "path": "e2e/specs/membership-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-008"
+        },
+        {
+          "caseId": "MEM-009",
+          "variation": "owner-hidden-video-immutable-type-and-server-owned-asset-identity",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 250,
+          "path": "e2e/specs/membership-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-009"
+        },
+        {
+          "caseId": "MEM-010",
+          "variation": "owner-hidden-video-partial-asset-rejection-keeps-complete-metadata",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 250,
+          "path": "e2e/specs/membership-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-010"
+        },
+        {
+          "caseId": "MEM-006",
+          "variation": "owner-hidden-video-metadata-limits-and-invalid-values-preserve-aggregate",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 356,
+          "path": "e2e/specs/membership-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-006"
+        },
+        {
+          "caseId": "MEM-008",
+          "variation": "owner-hidden-resource-status-and-partial-fields-preserve-native-identity",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 247,
+          "path": "e2e/specs/membership-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-008"
+        },
+        {
+          "caseId": "MEM-009",
+          "variation": "owner-hidden-resource-immutable-type-and-server-owned-asset-identity",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 251,
+          "path": "e2e/specs/membership-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-009"
+        },
+        {
+          "caseId": "MEM-010",
+          "variation": "owner-hidden-resource-partial-asset-rejection-keeps-complete-metadata",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 250,
+          "path": "e2e/specs/membership-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-010"
+        },
+        {
+          "caseId": "MEM-006",
+          "variation": "owner-hidden-resource-metadata-limits-and-invalid-values-preserve-aggregate",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 350,
+          "path": "e2e/specs/membership-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-006"
+        },
+        {
+          "caseId": "MEM-008",
+          "variation": "admin-draft-post-status-and-partial-fields-preserve-native-identity",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 265,
+          "path": "e2e/specs/membership-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-008"
+        },
+        {
+          "caseId": "MEM-009",
+          "variation": "admin-draft-post-immutable-type-and-server-owned-asset-identity",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 225,
+          "path": "e2e/specs/membership-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-009"
+        },
+        {
+          "caseId": "MEM-006",
+          "variation": "admin-draft-post-metadata-limits-and-invalid-values-preserve-aggregate",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 260,
+          "path": "e2e/specs/membership-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-006"
+        },
+        {
+          "caseId": "MEM-008",
+          "variation": "admin-draft-video-status-and-partial-fields-preserve-native-identity",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 243,
+          "path": "e2e/specs/membership-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-008"
+        },
+        {
+          "caseId": "MEM-009",
+          "variation": "admin-draft-video-immutable-type-and-server-owned-asset-identity",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 239,
+          "path": "e2e/specs/membership-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-009"
+        },
+        {
+          "caseId": "MEM-010",
+          "variation": "admin-draft-video-partial-asset-rejection-keeps-complete-metadata",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 239,
+          "path": "e2e/specs/membership-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-010"
+        },
+        {
+          "caseId": "MEM-006",
+          "variation": "admin-draft-video-metadata-limits-and-invalid-values-preserve-aggregate",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 343,
+          "path": "e2e/specs/membership-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-006"
+        },
+        {
+          "caseId": "MEM-008",
+          "variation": "admin-draft-resource-status-and-partial-fields-preserve-native-identity",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 241,
+          "path": "e2e/specs/membership-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-008"
+        },
+        {
+          "caseId": "MEM-009",
+          "variation": "admin-draft-resource-immutable-type-and-server-owned-asset-identity",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 241,
+          "path": "e2e/specs/membership-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-009"
+        },
+        {
+          "caseId": "MEM-010",
+          "variation": "admin-draft-resource-partial-asset-rejection-keeps-complete-metadata",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 243,
+          "path": "e2e/specs/membership-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-010"
+        },
+        {
+          "caseId": "MEM-006",
+          "variation": "admin-draft-resource-metadata-limits-and-invalid-values-preserve-aggregate",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 337,
+          "path": "e2e/specs/membership-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-006"
+        },
+        {
+          "caseId": "MEM-008",
+          "variation": "admin-hidden-post-status-and-partial-fields-preserve-native-identity",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 273,
+          "path": "e2e/specs/membership-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-008"
+        },
+        {
+          "caseId": "MEM-009",
+          "variation": "admin-hidden-post-immutable-type-and-server-owned-asset-identity",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 239,
+          "path": "e2e/specs/membership-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-009"
+        },
+        {
+          "caseId": "MEM-006",
+          "variation": "admin-hidden-post-metadata-limits-and-invalid-values-preserve-aggregate",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 279,
+          "path": "e2e/specs/membership-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-006"
+        },
+        {
+          "caseId": "MEM-008",
+          "variation": "admin-hidden-video-status-and-partial-fields-preserve-native-identity",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 252,
+          "path": "e2e/specs/membership-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-008"
+        },
+        {
+          "caseId": "MEM-009",
+          "variation": "admin-hidden-video-immutable-type-and-server-owned-asset-identity",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 251,
+          "path": "e2e/specs/membership-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-009"
+        },
+        {
+          "caseId": "MEM-010",
+          "variation": "admin-hidden-video-partial-asset-rejection-keeps-complete-metadata",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 251,
+          "path": "e2e/specs/membership-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-010"
+        },
+        {
+          "caseId": "MEM-006",
+          "variation": "admin-hidden-video-metadata-limits-and-invalid-values-preserve-aggregate",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 351,
+          "path": "e2e/specs/membership-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-006"
+        },
+        {
+          "caseId": "MEM-008",
+          "variation": "admin-hidden-resource-status-and-partial-fields-preserve-native-identity",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 254,
+          "path": "e2e/specs/membership-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-008"
+        },
+        {
+          "caseId": "MEM-009",
+          "variation": "admin-hidden-resource-immutable-type-and-server-owned-asset-identity",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 257,
+          "path": "e2e/specs/membership-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-009"
+        },
+        {
+          "caseId": "MEM-010",
+          "variation": "admin-hidden-resource-partial-asset-rejection-keeps-complete-metadata",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 251,
+          "path": "e2e/specs/membership-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-010"
+        },
+        {
+          "caseId": "MEM-006",
+          "variation": "admin-hidden-resource-metadata-limits-and-invalid-values-preserve-aggregate",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 357,
+          "path": "e2e/specs/membership-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-006"
+        },
+        {
+          "caseId": "MEM-014",
+          "variation": "owner-draft-feed-exact-set-and-owned-types-reject-atomically",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 390,
+          "path": "e2e/specs/membership-feed-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-014"
+        },
+        {
+          "caseId": "MEM-017",
+          "variation": "owner-draft-wrong-product-and-content-parent-never-change-source",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 261,
+          "path": "e2e/specs/membership-feed-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-017"
+        },
+        {
+          "caseId": "MEM-014",
+          "variation": "owner-hidden-feed-exact-set-and-owned-types-reject-atomically",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 403,
+          "path": "e2e/specs/membership-feed-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-014"
+        },
+        {
+          "caseId": "MEM-017",
+          "variation": "owner-hidden-wrong-product-and-content-parent-never-change-source",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 278,
+          "path": "e2e/specs/membership-feed-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-017"
+        },
+        {
+          "caseId": "MEM-014",
+          "variation": "admin-draft-feed-exact-set-and-owned-types-reject-atomically",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 399,
+          "path": "e2e/specs/membership-feed-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-014"
+        },
+        {
+          "caseId": "MEM-017",
+          "variation": "admin-draft-wrong-product-and-content-parent-never-change-source",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 259,
+          "path": "e2e/specs/membership-feed-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-017"
+        },
+        {
+          "caseId": "MEM-014",
+          "variation": "admin-hidden-feed-exact-set-and-owned-types-reject-atomically",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 400,
+          "path": "e2e/specs/membership-feed-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-014"
+        },
+        {
+          "caseId": "MEM-017",
+          "variation": "admin-hidden-wrong-product-and-content-parent-never-change-source",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 284,
+          "path": "e2e/specs/membership-feed-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-017"
+        },
+        {
+          "caseId": "MEM-007",
+          "variation": "owner-draft-generic-api-mime-and-video-picker-boundary",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2036,
+          "path": "e2e/specs/membership-mime.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-007"
+        },
+        {
+          "caseId": "MEM-007",
+          "variation": "owner-hidden-generic-api-mime-and-video-picker-boundary",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2047,
+          "path": "e2e/specs/membership-mime.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-007"
+        },
+        {
+          "caseId": "MEM-007",
+          "variation": "admin-draft-generic-api-mime-and-video-picker-boundary",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2034,
+          "path": "e2e/specs/membership-mime.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-007"
+        },
+        {
+          "caseId": "MEM-007",
+          "variation": "admin-hidden-generic-api-mime-and-video-picker-boundary",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2046,
+          "path": "e2e/specs/membership-mime.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-007"
+        },
+        {
+          "caseId": "MEM-015",
+          "variation": "owner-draft-mixed-manual-feed-reorders-and-new-native-content-prepends",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 6037,
+          "path": "e2e/specs/membership-ordering.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-015"
+        },
+        {
+          "caseId": "MEM-016",
+          "variation": "owner-draft-newest-first-uses-membership-added-time-and-manual-transition",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3204,
+          "path": "e2e/specs/membership-ordering.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-016"
+        },
+        {
+          "caseId": "MEM-015",
+          "variation": "owner-hidden-mixed-manual-feed-reorders-and-new-native-content-prepends",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 6128,
+          "path": "e2e/specs/membership-ordering.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-015"
+        },
+        {
+          "caseId": "MEM-016",
+          "variation": "owner-hidden-newest-first-uses-membership-added-time-and-manual-transition",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3195,
+          "path": "e2e/specs/membership-ordering.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-016"
+        },
+        {
+          "caseId": "MEM-015",
+          "variation": "admin-draft-mixed-manual-feed-reorders-and-new-native-content-prepends",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 5495,
+          "path": "e2e/specs/membership-ordering.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-015"
+        },
+        {
+          "caseId": "MEM-016",
+          "variation": "admin-draft-newest-first-uses-membership-added-time-and-manual-transition",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3186,
+          "path": "e2e/specs/membership-ordering.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-016"
+        },
+        {
+          "caseId": "MEM-015",
+          "variation": "admin-hidden-mixed-manual-feed-reorders-and-new-native-content-prepends",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 6112,
+          "path": "e2e/specs/membership-ordering.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-015"
+        },
+        {
+          "caseId": "MEM-016",
+          "variation": "admin-hidden-newest-first-uses-membership-added-time-and-manual-transition",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3853,
+          "path": "e2e/specs/membership-ordering.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-016"
+        },
+        {
+          "caseId": "MEM-018",
+          "variation": "draft-guest-six-authoring-operations-use-role-and-owner",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 131,
+          "path": "e2e/specs/membership-permissions.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-018"
+        },
+        {
+          "caseId": "MEM-018",
+          "variation": "draft-legacy-user-six-authoring-operations-use-role-and-owner",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 429,
+          "path": "e2e/specs/membership-permissions.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-018"
+        },
+        {
+          "caseId": "MEM-018",
+          "variation": "draft-legacy-creator-six-authoring-operations-use-role-and-owner",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 428,
+          "path": "e2e/specs/membership-permissions.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-018"
+        },
+        {
+          "caseId": "MEM-018",
+          "variation": "draft-owner-six-authoring-operations-use-role-and-owner",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 246,
+          "path": "e2e/specs/membership-permissions.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-018"
+        },
+        {
+          "caseId": "MEM-018",
+          "variation": "draft-admin-six-authoring-operations-use-role-and-owner",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 247,
+          "path": "e2e/specs/membership-permissions.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-018"
+        },
+        {
+          "caseId": "MEM-018",
+          "variation": "hidden-guest-six-authoring-operations-use-role-and-owner",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 139,
+          "path": "e2e/specs/membership-permissions.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-018"
+        },
+        {
+          "caseId": "MEM-018",
+          "variation": "hidden-legacy-user-six-authoring-operations-use-role-and-owner",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 429,
+          "path": "e2e/specs/membership-permissions.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-018"
+        },
+        {
+          "caseId": "MEM-018",
+          "variation": "hidden-legacy-creator-six-authoring-operations-use-role-and-owner",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 449,
+          "path": "e2e/specs/membership-permissions.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-018"
+        },
+        {
+          "caseId": "MEM-018",
+          "variation": "hidden-owner-six-authoring-operations-use-role-and-owner",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 267,
+          "path": "e2e/specs/membership-permissions.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-018"
+        },
+        {
+          "caseId": "MEM-018",
+          "variation": "hidden-admin-six-authoring-operations-use-role-and-owner",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 259,
+          "path": "e2e/specs/membership-permissions.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-018"
+        },
+        {
+          "caseId": "MEM-012",
+          "variation": "owner-draft-eligible-lifecycle-products-cancel-confirm-and-exclusions",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 7194,
+          "path": "e2e/specs/membership-picker.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-012"
+        },
+        {
+          "caseId": "MEM-012",
+          "variation": "owner-hidden-eligible-lifecycle-products-cancel-confirm-and-exclusions",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 6960,
+          "path": "e2e/specs/membership-picker.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-012"
+        },
+        {
+          "caseId": "MEM-012",
+          "variation": "admin-draft-eligible-lifecycle-products-cancel-confirm-and-exclusions",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 6842,
+          "path": "e2e/specs/membership-picker.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-012"
+        },
+        {
+          "caseId": "MEM-012",
+          "variation": "admin-hidden-eligible-lifecycle-products-cancel-confirm-and-exclusions",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 6808,
+          "path": "e2e/specs/membership-picker.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-012"
+        },
+        {
+          "caseId": "MEM-005",
+          "variation": "owner-draft-post-required-data-and-selection-correct-before-persistence",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2507,
+          "path": "e2e/specs/membership-validation.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-005"
+        },
+        {
+          "caseId": "MEM-005",
+          "variation": "owner-draft-video-required-data-and-selection-correct-before-persistence",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2469,
+          "path": "e2e/specs/membership-validation.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-005"
+        },
+        {
+          "caseId": "MEM-005",
+          "variation": "owner-draft-resource-required-data-and-selection-correct-before-persistence",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 7936,
+          "path": "e2e/specs/membership-validation.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-005"
+        },
+        {
+          "caseId": "MEM-005",
+          "variation": "owner-hidden-post-required-data-and-selection-correct-before-persistence",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2509,
+          "path": "e2e/specs/membership-validation.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-005"
+        },
+        {
+          "caseId": "MEM-005",
+          "variation": "owner-hidden-video-required-data-and-selection-correct-before-persistence",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2470,
+          "path": "e2e/specs/membership-validation.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-005"
+        },
+        {
+          "caseId": "MEM-005",
+          "variation": "owner-hidden-resource-required-data-and-selection-correct-before-persistence",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 7914,
+          "path": "e2e/specs/membership-validation.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-005"
+        },
+        {
+          "caseId": "MEM-005",
+          "variation": "admin-draft-post-required-data-and-selection-correct-before-persistence",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2501,
+          "path": "e2e/specs/membership-validation.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-005"
+        },
+        {
+          "caseId": "MEM-005",
+          "variation": "admin-draft-video-required-data-and-selection-correct-before-persistence",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2438,
+          "path": "e2e/specs/membership-validation.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-005"
+        },
+        {
+          "caseId": "MEM-005",
+          "variation": "admin-draft-resource-required-data-and-selection-correct-before-persistence",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 7914,
+          "path": "e2e/specs/membership-validation.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-005"
+        },
+        {
+          "caseId": "MEM-005",
+          "variation": "admin-hidden-post-required-data-and-selection-correct-before-persistence",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2519,
+          "path": "e2e/specs/membership-validation.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-005"
+        },
+        {
+          "caseId": "MEM-005",
+          "variation": "admin-hidden-video-required-data-and-selection-correct-before-persistence",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2479,
+          "path": "e2e/specs/membership-validation.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-005"
+        },
+        {
+          "caseId": "MEM-005",
+          "variation": "admin-hidden-resource-required-data-and-selection-correct-before-persistence",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 7929,
+          "path": "e2e/specs/membership-validation.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-005"
+        },
+        {
+          "caseId": "F2",
+          "variation": "consultation-round-trip",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 115,
+          "path": "e2e/specs/shared-fixtures.spec.ts",
+          "rerun": "npm run qa:local -- --fixture F2"
+        },
+        {
+          "caseId": "F2",
+          "variation": "membership-aggregate-and-publication-guard",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 140,
+          "path": "e2e/specs/shared-fixtures.spec.ts",
+          "rerun": "npm run qa:local -- --fixture F2"
+        },
+        {
+          "caseId": "CAL-004",
+          "variation": "creator-google-native-popup-opens-isolated-without-consent",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 882,
+          "path": "e2e/specs/calendar-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-004"
+        },
+        {
+          "caseId": "CAL-004",
+          "variation": "creator-microsoft-native-popup-opens-isolated-without-consent",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 823,
+          "path": "e2e/specs/calendar-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-004"
+        },
+        {
+          "caseId": "CAL-010",
+          "variation": "creator-user-cannot-init-callback-list-or-delete-foreign-calendar",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 428,
+          "path": "e2e/specs/calendar-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-010"
+        },
+        {
+          "caseId": "CAL-004",
+          "variation": "admin-google-native-popup-opens-isolated-without-consent",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 813,
+          "path": "e2e/specs/calendar-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-004"
+        },
+        {
+          "caseId": "CAL-004",
+          "variation": "admin-microsoft-native-popup-opens-isolated-without-consent",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 819,
+          "path": "e2e/specs/calendar-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-004"
+        },
+        {
+          "caseId": "CAL-010",
+          "variation": "admin-user-cannot-init-callback-list-or-delete-foreign-calendar",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 230,
+          "path": "e2e/specs/calendar-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-010"
+        },
+        {
+          "caseId": "CAL-009",
+          "variation": "callback-list-disconnect-updates-derived-consultation-on-reload",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 1900,
+          "path": "e2e/specs/calendar-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-009"
+        },
+        {
+          "caseId": "CAL-012",
+          "variation": "connected-published-consultation-exposes-metadata-without-scheduler",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 663,
+          "path": "e2e/specs/calendar-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-012"
+        },
+        {
+          "caseId": "CAL-004",
+          "variation": "creator-google-native-site-popup-denial-and-retry",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 13387,
+          "path": "e2e/specs/calendar-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-004"
+        },
+        {
+          "caseId": "CAL-004",
+          "variation": "creator-microsoft-native-site-popup-denial-and-retry",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 13278,
+          "path": "e2e/specs/calendar-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-004"
+        },
+        {
+          "caseId": "CAL-004",
+          "variation": "admin-google-native-site-popup-denial-and-retry",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 13426,
+          "path": "e2e/specs/calendar-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-004"
+        },
+        {
+          "caseId": "CAL-004",
+          "variation": "admin-microsoft-native-site-popup-denial-and-retry",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 13793,
+          "path": "e2e/specs/calendar-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-004"
+        },
+        {
+          "caseId": "CAL-002",
+          "variation": "creator-controlled-google-callback-form-encryption-and-list",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 239,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-002"
+        },
+        {
+          "caseId": "CAL-011",
+          "variation": "creator-google-nullable-expiry-keeps-connection-and-consultation-summary",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 235,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-011"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "creator-google-missing-access-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 122,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "creator-google-blank-access-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 122,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "creator-google-malformed-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 126,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "creator-google-denial-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 126,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "creator-google-server-error-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 126,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "creator-google-text-denial-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 128,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "creator-google-reset-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 128,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007"
+        },
+        {
+          "caseId": "CAL-006",
+          "variation": "creator-google-lost-session-rejects-and-fresh-login-retries",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 329,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-006"
+        },
+        {
+          "caseId": "CAL-003",
+          "variation": "creator-controlled-microsoft-callback-form-encryption-and-list",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 233,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-003"
+        },
+        {
+          "caseId": "CAL-011",
+          "variation": "creator-microsoft-nullable-expiry-keeps-connection-and-consultation-summary",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 235,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-011"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "creator-microsoft-missing-access-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 121,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "creator-microsoft-blank-access-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 121,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "creator-microsoft-malformed-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 120,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "creator-microsoft-denial-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 126,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "creator-microsoft-server-error-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 120,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "creator-microsoft-text-denial-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 121,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "creator-microsoft-reset-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 122,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "creator-microsoft-typed-access-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 123,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007"
+        },
+        {
+          "caseId": "CAL-006",
+          "variation": "creator-microsoft-lost-session-rejects-and-fresh-login-retries",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 331,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-006"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "creator-google-actual-client-deadline-rejects-stalled-local-token-transport",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 10125,
+          "observations": {
+            "google-token-timeout-ms": "10006"
+          },
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007"
+        },
+        {
+          "caseId": "CAL-005",
+          "variation": "creator-signed-state-ttl-expiry-mismatch-and-tampering-before-transport",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 257,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-005"
+        },
+        {
+          "caseId": "CAL-002",
+          "variation": "admin-controlled-google-callback-form-encryption-and-list",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 238,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-002"
+        },
+        {
+          "caseId": "CAL-011",
+          "variation": "admin-google-nullable-expiry-keeps-connection-and-consultation-summary",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 226,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-011"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "admin-google-missing-access-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 119,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "admin-google-blank-access-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 122,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "admin-google-malformed-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 122,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "admin-google-denial-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 120,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "admin-google-server-error-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 120,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "admin-google-text-denial-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 121,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "admin-google-reset-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 122,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007"
+        },
+        {
+          "caseId": "CAL-006",
+          "variation": "admin-google-lost-session-rejects-and-fresh-login-retries",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 330,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-006"
+        },
+        {
+          "caseId": "CAL-003",
+          "variation": "admin-controlled-microsoft-callback-form-encryption-and-list",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 236,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-003"
+        },
+        {
+          "caseId": "CAL-011",
+          "variation": "admin-microsoft-nullable-expiry-keeps-connection-and-consultation-summary",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 225,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-011"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "admin-microsoft-missing-access-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 122,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "admin-microsoft-blank-access-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 122,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "admin-microsoft-malformed-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 123,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "admin-microsoft-denial-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 118,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "admin-microsoft-server-error-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 119,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "admin-microsoft-text-denial-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 119,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "admin-microsoft-reset-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 121,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "admin-microsoft-typed-access-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 123,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007"
+        },
+        {
+          "caseId": "CAL-006",
+          "variation": "admin-microsoft-lost-session-rejects-and-fresh-login-retries",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 323,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-006"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "admin-google-actual-client-deadline-rejects-stalled-local-token-transport",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 10124,
+          "observations": {
+            "google-token-timeout-ms": "10007"
+          },
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007"
+        },
+        {
+          "caseId": "CAL-005",
+          "variation": "admin-signed-state-ttl-expiry-mismatch-and-tampering-before-transport",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 258,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-005"
+        },
+        {
+          "caseId": "CONS-006",
+          "variation": "owner-enabled-empty-day-must-not-display-unsaved-window",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 6286,
+          "failedStep": "Do not show a saved time range when none is persisted",
+          "issue": "QA-004",
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "assertionLine": 239,
+          "numericMismatch": {
+            "expected": 0,
+            "actual": 1
+          },
+          "rerun": "npm run qa:local -- --case CONS-006"
+        },
+        {
+          "caseId": "CONS-006",
+          "variation": "admin-enabled-empty-day-must-not-display-unsaved-window",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 6192,
+          "failedStep": "Do not show a saved time range when none is persisted",
+          "issue": "QA-004",
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "assertionLine": 239,
+          "numericMismatch": {
+            "expected": 0,
+            "actual": 1
+          },
+          "rerun": "npm run qa:local -- --case CONS-006"
+        },
+        {
+          "caseId": "CAL-004",
+          "variation": "creator-selection-inflight-popup-block-and-retry",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1086,
+          "path": "e2e/specs/calendar-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-004"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "creator-settings-http-connect-error-keeps-selection-and-retries",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 892,
+          "path": "e2e/specs/calendar-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "creator-settings-network-connect-error-keeps-selection-and-retries",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 912,
+          "path": "e2e/specs/calendar-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007"
+        },
+        {
+          "caseId": "CAL-004",
+          "variation": "admin-selection-inflight-popup-block-and-retry",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1023,
+          "path": "e2e/specs/calendar-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-004"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "admin-settings-http-connect-error-keeps-selection-and-retries",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 899,
+          "path": "e2e/specs/calendar-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "admin-settings-network-connect-error-keeps-selection-and-retries",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 904,
+          "path": "e2e/specs/calendar-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007"
+        },
+        {
+          "caseId": "MEM-019",
+          "variation": "owner-aggregate-outage-retries-real-load-and-reload",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1903,
+          "path": "e2e/specs/membership-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-019"
+        },
+        {
+          "caseId": "MEM-019",
+          "variation": "owner-native-save-and-delete-failures-retain-draft-and-retry-once",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 3222,
+          "path": "e2e/specs/membership-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-019"
+        },
+        {
+          "caseId": "MEM-019",
+          "variation": "owner-rejected-feed-order-keeps-saved-order-and-retry-persists",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 2252,
+          "path": "e2e/specs/membership-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-019"
+        },
+        {
+          "caseId": "MEM-019",
+          "variation": "owner-hidden-aggregate-outage-retries-real-load-and-reload",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1910,
+          "path": "e2e/specs/membership-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-019"
+        },
+        {
+          "caseId": "MEM-019",
+          "variation": "owner-hidden-native-save-and-delete-failures-retain-draft-and-retry-once",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 3203,
+          "path": "e2e/specs/membership-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-019"
+        },
+        {
+          "caseId": "MEM-019",
+          "variation": "owner-hidden-rejected-feed-order-keeps-saved-order-and-retry-persists",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 2237,
+          "path": "e2e/specs/membership-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-019"
+        },
+        {
+          "caseId": "MEM-019",
+          "variation": "admin-aggregate-outage-retries-real-load-and-reload",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1886,
+          "path": "e2e/specs/membership-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-019"
+        },
+        {
+          "caseId": "MEM-019",
+          "variation": "admin-native-save-and-delete-failures-retain-draft-and-retry-once",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 3103,
+          "path": "e2e/specs/membership-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-019"
+        },
+        {
+          "caseId": "MEM-019",
+          "variation": "admin-rejected-feed-order-keeps-saved-order-and-retry-persists",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 2238,
+          "path": "e2e/specs/membership-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-019"
+        },
+        {
+          "caseId": "MEM-019",
+          "variation": "admin-hidden-aggregate-outage-retries-real-load-and-reload",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 2253,
+          "path": "e2e/specs/membership-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-019"
+        },
+        {
+          "caseId": "MEM-019",
+          "variation": "admin-hidden-native-save-and-delete-failures-retain-draft-and-retry-once",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 3524,
+          "path": "e2e/specs/membership-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-019"
+        },
+        {
+          "caseId": "MEM-019",
+          "variation": "admin-hidden-rejected-feed-order-keeps-saved-order-and-retry-persists",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 2279,
+          "path": "e2e/specs/membership-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-019"
+        },
+        {
+          "caseId": "MEM-023",
+          "variation": "owner-draft-authoring-readiness-changes-with-publish-disabled",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 6483,
+          "path": "e2e/specs/membership-readiness.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-023"
+        },
+        {
+          "caseId": "MEM-023",
+          "variation": "owner-hidden-authoring-readiness-changes-with-publish-disabled",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 6418,
+          "path": "e2e/specs/membership-readiness.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-023"
+        },
+        {
+          "caseId": "MEM-023",
+          "variation": "admin-draft-authoring-readiness-changes-with-publish-disabled",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 6370,
+          "path": "e2e/specs/membership-readiness.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-023"
+        },
+        {
+          "caseId": "MEM-023",
+          "variation": "admin-hidden-authoring-readiness-changes-with-publish-disabled",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 5921,
+          "path": "e2e/specs/membership-readiness.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-023"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "d532fa01115c",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "batch": "B4",
+          "commerce": "fake-auto-success"
+        },
+        "commerce": "fake-auto-success",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1494,
+          "backendMs": 9118,
+          "frontendMs": 28022,
+          "setupMs": 29685,
+          "testsMs": 14385,
+          "cleanupMs": 801,
+          "wallMs": 44872
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "MEM-021",
+          "variation": "owner-draft-authored-membership-has-no-publish-checkout-or-access-runtime",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3470,
+          "path": "e2e/specs/membership-runtime.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-021 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "MEM-021",
+          "variation": "owner-hidden-authored-membership-has-no-publish-checkout-or-access-runtime",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3062,
+          "path": "e2e/specs/membership-runtime.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-021 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "MEM-021",
+          "variation": "admin-draft-authored-membership-has-no-publish-checkout-or-access-runtime",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2923,
+          "path": "e2e/specs/membership-runtime.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-021 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "MEM-021",
+          "variation": "admin-hidden-authored-membership-has-no-publish-checkout-or-access-runtime",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2921,
+          "path": "e2e/specs/membership-runtime.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-021 --commerce fake-auto-success"
+        }
+      ]
+    }
+  ]
+}

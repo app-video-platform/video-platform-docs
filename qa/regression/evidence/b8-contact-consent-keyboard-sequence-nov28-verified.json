@@ -1,0 +1,113 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "9e51704520f2",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "MKT-010"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 2330,
+          "backendMs": 10786,
+          "frontendMs": 29110,
+          "setupMs": 31673,
+          "testsMs": 10468,
+          "cleanupMs": 796,
+          "wallMs": 42938
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "MKT-010",
+          "variation": "guest-contact-consent-keyboard-after-required-validation",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 942,
+          "path": "e2e/specs/form-accessibility.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-010"
+        },
+        {
+          "caseId": "MKT-010",
+          "variation": "user-contact-consent-keyboard-after-required-validation",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1375,
+          "path": "e2e/specs/form-accessibility.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-010"
+        },
+        {
+          "caseId": "MKT-010",
+          "variation": "creator-contact-consent-keyboard-after-required-validation",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1245,
+          "path": "e2e/specs/form-accessibility.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-010"
+        },
+        {
+          "caseId": "MKT-010",
+          "variation": "admin-contact-consent-keyboard-after-required-validation",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1237,
+          "path": "e2e/specs/form-accessibility.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-010"
+        },
+        {
+          "caseId": "MKT-010",
+          "variation": "guest-contact-form-submission-stays-local",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 662,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-010"
+        },
+        {
+          "caseId": "MKT-010",
+          "variation": "user-contact-form-submission-stays-local",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 951,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-010"
+        },
+        {
+          "caseId": "MKT-010",
+          "variation": "creator-contact-form-submission-stays-local",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 955,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-010"
+        },
+        {
+          "caseId": "MKT-010",
+          "variation": "admin-contact-form-submission-stays-local",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1021,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-010"
+        }
+      ]
+    }
+  ]
+}

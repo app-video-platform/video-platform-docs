@@ -1,0 +1,237 @@
+{
+  "note": "Initial hidden-input and relative-label locator failures remain recorded. The final matrix uses native keyboard selection and the visible associated label and passes all four role/lifecycle variations.",
+  "runs": [
+    {
+      "run": {
+        "runId": "6278136155af",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "MEM-012"
+        },
+        "commerce": "disabled",
+        "uiMode": "production",
+        "stages": {
+          "databaseMs": 1021,
+          "storageMs": 1707,
+          "backendMs": 5493,
+          "frontendMs": 18041,
+          "setupMs": 20872,
+          "testsMs": 52249,
+          "cleanupMs": 798,
+          "wallMs": 73919
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 1
+      },
+      "results": [
+        {
+          "caseId": "MEM-012",
+          "variation": "owner-draft-eligible-lifecycle-products-cancel-confirm-and-exclusions",
+          "environment": "local-full-stack-browser",
+          "outcome": "FAILED",
+          "durationMs": 12549,
+          "failedStep": "Assertion at line 60",
+          "path": "e2e/specs/membership-picker.spec.ts",
+          "assertionLine": 60,
+          "rerun": "npm run qa:local -- --case MEM-012"
+        },
+        {
+          "caseId": "MEM-012",
+          "variation": "owner-hidden-eligible-lifecycle-products-cancel-confirm-and-exclusions",
+          "environment": "local-full-stack-browser",
+          "outcome": "FAILED",
+          "durationMs": 12117,
+          "failedStep": "Assertion at line 60",
+          "path": "e2e/specs/membership-picker.spec.ts",
+          "assertionLine": 60,
+          "rerun": "npm run qa:local -- --case MEM-012"
+        },
+        {
+          "caseId": "MEM-012",
+          "variation": "admin-draft-eligible-lifecycle-products-cancel-confirm-and-exclusions",
+          "environment": "local-full-stack-browser",
+          "outcome": "FAILED",
+          "durationMs": 12106,
+          "failedStep": "Assertion at line 60",
+          "path": "e2e/specs/membership-picker.spec.ts",
+          "assertionLine": 60,
+          "rerun": "npm run qa:local -- --case MEM-012"
+        },
+        {
+          "caseId": "MEM-012",
+          "variation": "admin-hidden-eligible-lifecycle-products-cancel-confirm-and-exclusions",
+          "environment": "local-full-stack-browser",
+          "outcome": "FAILED",
+          "durationMs": 11945,
+          "failedStep": "Assertion at line 60",
+          "path": "e2e/specs/membership-picker.spec.ts",
+          "assertionLine": 60,
+          "rerun": "npm run qa:local -- --case MEM-012"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "15a9b06d8464",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "MEM-012"
+        },
+        "commerce": "disabled",
+        "uiMode": "production",
+        "stages": {
+          "databaseMs": 1022,
+          "storageMs": 1710,
+          "backendMs": 5493,
+          "frontendMs": 18034,
+          "setupMs": 20877,
+          "testsMs": 54772,
+          "cleanupMs": 822,
+          "wallMs": 76471
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 1
+      },
+      "results": [
+        {
+          "caseId": "MEM-012",
+          "variation": "owner-draft-eligible-lifecycle-products-cancel-confirm-and-exclusions",
+          "environment": "local-full-stack-browser",
+          "outcome": "FAILED",
+          "durationMs": 13121,
+          "failedStep": "Assertion at line 77",
+          "path": "e2e/specs/membership-picker.spec.ts",
+          "assertionLine": 77,
+          "rerun": "npm run qa:local -- --case MEM-012"
+        },
+        {
+          "caseId": "MEM-012",
+          "variation": "owner-hidden-eligible-lifecycle-products-cancel-confirm-and-exclusions",
+          "environment": "local-full-stack-browser",
+          "outcome": "FAILED",
+          "durationMs": 12707,
+          "failedStep": "Assertion at line 77",
+          "path": "e2e/specs/membership-picker.spec.ts",
+          "assertionLine": 77,
+          "rerun": "npm run qa:local -- --case MEM-012"
+        },
+        {
+          "caseId": "MEM-012",
+          "variation": "admin-draft-eligible-lifecycle-products-cancel-confirm-and-exclusions",
+          "environment": "local-full-stack-browser",
+          "outcome": "FAILED",
+          "durationMs": 12552,
+          "failedStep": "Assertion at line 77",
+          "path": "e2e/specs/membership-picker.spec.ts",
+          "assertionLine": 77,
+          "rerun": "npm run qa:local -- --case MEM-012"
+        },
+        {
+          "caseId": "MEM-012",
+          "variation": "admin-hidden-eligible-lifecycle-products-cancel-confirm-and-exclusions",
+          "environment": "local-full-stack-browser",
+          "outcome": "FAILED",
+          "durationMs": 12658,
+          "failedStep": "Assertion at line 77",
+          "path": "e2e/specs/membership-picker.spec.ts",
+          "assertionLine": 77,
+          "rerun": "npm run qa:local -- --case MEM-012"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "67d218e6a865",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "MEM-012"
+        },
+        "commerce": "disabled",
+        "uiMode": "production",
+        "stages": {
+          "databaseMs": 1033,
+          "storageMs": 1745,
+          "backendMs": 5495,
+          "frontendMs": 18328,
+          "setupMs": 21201,
+          "testsMs": 27781,
+          "cleanupMs": 802,
+          "wallMs": 49784
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "MEM-012",
+          "variation": "owner-draft-eligible-lifecycle-products-cancel-confirm-and-exclusions",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 7083,
+          "path": "e2e/specs/membership-picker.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-012"
+        },
+        {
+          "caseId": "MEM-012",
+          "variation": "owner-hidden-eligible-lifecycle-products-cancel-confirm-and-exclusions",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 6538,
+          "path": "e2e/specs/membership-picker.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-012"
+        },
+        {
+          "caseId": "MEM-012",
+          "variation": "admin-draft-eligible-lifecycle-products-cancel-confirm-and-exclusions",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 6476,
+          "path": "e2e/specs/membership-picker.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-012"
+        },
+        {
+          "caseId": "MEM-012",
+          "variation": "admin-hidden-eligible-lifecycle-products-cancel-confirm-and-exclusions",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 6277,
+          "path": "e2e/specs/membership-picker.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-012"
+        }
+      ]
+    }
+  ]
+}
