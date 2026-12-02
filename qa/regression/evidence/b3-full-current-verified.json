@@ -1,0 +1,537 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "cfdb0269d2cd",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "batch": "B3"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1368,
+          "storageMs": 2488,
+          "backendMs": 7903,
+          "frontendMs": 26686,
+          "setupMs": 30737,
+          "testsMs": 43052,
+          "cleanupMs": 861,
+          "wallMs": 74652
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "FILE-010",
+          "variation": "owner-confirmed-metadata-delete-keeps-sibling-and-independently-stored-bytes",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 852,
+          "path": "e2e/specs/download-file-deletion.spec.ts",
+          "rerun": "npm run qa:local -- --case FILE-010"
+        },
+        {
+          "caseId": "FILE-010",
+          "variation": "owner-browser-cancel-and-confirm-remove-only-the-selected-file",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2181,
+          "path": "e2e/specs/download-file-deletion.spec.ts",
+          "rerun": "npm run qa:local -- --case FILE-010"
+        },
+        {
+          "caseId": "FILE-010",
+          "variation": "admin-confirmed-metadata-delete-keeps-sibling-and-independently-stored-bytes",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 348,
+          "path": "e2e/specs/download-file-deletion.spec.ts",
+          "rerun": "npm run qa:local -- --case FILE-010"
+        },
+        {
+          "caseId": "FILE-010",
+          "variation": "admin-browser-cancel-and-confirm-remove-only-the-selected-file",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2086,
+          "path": "e2e/specs/download-file-deletion.spec.ts",
+          "rerun": "npm run qa:local -- --case FILE-010"
+        },
+        {
+          "caseId": "FILE-004",
+          "variation": "download-upload-owner-and-role-boundary",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 482,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case FILE-004"
+        },
+        {
+          "caseId": "FILE-005",
+          "variation": "course-rejects-download-upload",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 129,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case FILE-005"
+        },
+        {
+          "caseId": "FILE-006",
+          "variation": "upload-receipt-object-metadata-and-retry",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 230,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case FILE-006"
+        },
+        {
+          "caseId": "FILE-007",
+          "variation": "mismatched-body-section-is-rejected",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 151,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case FILE-007"
+        },
+        {
+          "caseId": "FILE-008",
+          "variation": "owner-legacy-prefixes-confirm-and-deliver-bytes",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 344,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case FILE-008"
+        },
+        {
+          "caseId": "FILE-009",
+          "variation": "owner-legacy-invalid-folder-and-section-ids",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 397,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case FILE-009"
+        },
+        {
+          "caseId": "FILE-008",
+          "variation": "admin-legacy-prefixes-confirm-and-deliver-bytes",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 333,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case FILE-008"
+        },
+        {
+          "caseId": "FILE-009",
+          "variation": "admin-legacy-invalid-folder-and-section-ids",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 280,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case FILE-009"
+        },
+        {
+          "caseId": "FILE-011",
+          "variation": "wrong-product-section-or-file-cannot-delete-confirmed-object",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 231,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case FILE-011"
+        },
+        {
+          "caseId": "MEDIA-002",
+          "variation": "owner-thumbnail-deletion",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 281,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-002"
+        },
+        {
+          "caseId": "MEDIA-002",
+          "variation": "admin-thumbnail-deletion",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 252,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-002"
+        },
+        {
+          "caseId": "MEDIA-003",
+          "variation": "raw-mime-controls-and-readback",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 140,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-003"
+        },
+        {
+          "caseId": "MEDIA-004",
+          "variation": "gallery-order-and-association-contract",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 173,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-004"
+        },
+        {
+          "caseId": "MEDIA-006",
+          "variation": "gallery-order-and-association-contract",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 248,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-006"
+        },
+        {
+          "caseId": "MEDIA-007",
+          "variation": "gallery-order-and-association-contract",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 223,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-007"
+        },
+        {
+          "caseId": "MEDIA-014",
+          "variation": "gallery-order-and-association-contract",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 175,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-014"
+        },
+        {
+          "caseId": "MEDIA-005",
+          "variation": "gallery-limit-rejects-extra-image-and-reuses-freed-slot",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 344,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-005"
+        },
+        {
+          "caseId": "MEDIA-008",
+          "variation": "promo-replacement-and-removal-persist-and-clean-up-bytes",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 191,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-008"
+        },
+        {
+          "caseId": "MEDIA-009",
+          "variation": "owner-course-raw-image-limit-and-mime-with-retained-media",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 460,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-009"
+        },
+        {
+          "caseId": "MEDIA-009",
+          "variation": "owner-download-raw-image-limit-and-mime-with-retained-media",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 454,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-009"
+        },
+        {
+          "caseId": "MEDIA-009",
+          "variation": "owner-consultation-raw-image-limit-and-mime-with-retained-media",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 463,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-009"
+        },
+        {
+          "caseId": "MEDIA-009",
+          "variation": "owner-membership-raw-image-limit-and-mime-with-retained-media",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 448,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-009"
+        },
+        {
+          "caseId": "MEDIA-009",
+          "variation": "admin-course-raw-image-limit-and-mime-with-retained-media",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 446,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-009"
+        },
+        {
+          "caseId": "MEDIA-009",
+          "variation": "admin-download-raw-image-limit-and-mime-with-retained-media",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 442,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-009"
+        },
+        {
+          "caseId": "MEDIA-009",
+          "variation": "admin-consultation-raw-image-limit-and-mime-with-retained-media",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 437,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-009"
+        },
+        {
+          "caseId": "MEDIA-009",
+          "variation": "admin-membership-raw-image-limit-and-mime-with-retained-media",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 441,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-009"
+        },
+        {
+          "caseId": "MEDIA-009",
+          "variation": "owner-native-editor-admits-limit-and-rejects-oversized-or-unsupported-images",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1546,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-009"
+        },
+        {
+          "caseId": "MEDIA-009",
+          "variation": "admin-native-editor-admits-limit-and-rejects-oversized-or-unsupported-images",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1602,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-009"
+        },
+        {
+          "caseId": "MEDIA-010",
+          "variation": "owner-raw-promo-checks-the-actual-byte-limit-and-preserves-existing-media",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 1214,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-010"
+        },
+        {
+          "caseId": "MEDIA-010",
+          "variation": "admin-raw-promo-checks-the-actual-byte-limit-and-preserves-existing-media",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 1208,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-010"
+        },
+        {
+          "caseId": "MEDIA-016",
+          "variation": "zero-byte-payloads-do-not-create-media",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 131,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-016"
+        },
+        {
+          "caseId": "MEDIA-016",
+          "variation": "owner-zero-byte-browser-selection-preserves-existing-media",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1211,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-016"
+        },
+        {
+          "caseId": "MEDIA-016",
+          "variation": "admin-zero-byte-browser-selection-preserves-existing-media",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1205,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-016"
+        },
+        {
+          "caseId": "MEDIA-011",
+          "variation": "course-media-methods-enforce-role-and-owner",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 574,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-011"
+        },
+        {
+          "caseId": "MEDIA-013",
+          "variation": "course-foreign-delete-preserves-stored-media",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 414,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-013"
+        },
+        {
+          "caseId": "MEDIA-011",
+          "variation": "download-media-methods-enforce-role-and-owner",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 593,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-011"
+        },
+        {
+          "caseId": "MEDIA-013",
+          "variation": "download-foreign-delete-preserves-stored-media",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 378,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-013"
+        },
+        {
+          "caseId": "MEDIA-011",
+          "variation": "consultation-media-methods-enforce-role-and-owner",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 582,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-011"
+        },
+        {
+          "caseId": "MEDIA-013",
+          "variation": "consultation-foreign-delete-preserves-stored-media",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 372,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-013"
+        },
+        {
+          "caseId": "MEDIA-011",
+          "variation": "membership-media-methods-enforce-role-and-owner",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 572,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-011"
+        },
+        {
+          "caseId": "MEDIA-013",
+          "variation": "membership-foreign-delete-preserves-stored-media",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 374,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-013"
+        },
+        {
+          "caseId": "F1",
+          "variation": "confirmed-download-and-authorized-bytes",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 278,
+          "path": "e2e/specs/storage-fixture.spec.ts",
+          "rerun": "npm run qa:local -- --fixture F1"
+        },
+        {
+          "caseId": "F1",
+          "variation": "raw-thumbnail-and-readback",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 126,
+          "path": "e2e/specs/storage-fixture.spec.ts",
+          "rerun": "npm run qa:local -- --fixture F1"
+        },
+        {
+          "caseId": "FILE-002",
+          "variation": "owner-native-file-selection-deduplicates-until-editor-remount",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 2144,
+          "path": "e2e/specs/download-upload-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case FILE-002"
+        },
+        {
+          "caseId": "FILE-002",
+          "variation": "admin-native-file-selection-deduplicates-until-editor-remount",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 2018,
+          "path": "e2e/specs/download-upload-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case FILE-002"
+        },
+        {
+          "caseId": "FILE-003",
+          "variation": "owner-browser-retry-recovers-from-presign-failure-and-saves-once",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1362,
+          "path": "e2e/specs/download-upload-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case FILE-003"
+        },
+        {
+          "caseId": "FILE-003",
+          "variation": "owner-browser-retry-recovers-from-storage-failure-and-saves-once",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1360,
+          "path": "e2e/specs/download-upload-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case FILE-003"
+        },
+        {
+          "caseId": "FILE-003",
+          "variation": "owner-browser-retry-recovers-from-confirmation-failure-and-saves-once",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1361,
+          "path": "e2e/specs/download-upload-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case FILE-003"
+        },
+        {
+          "caseId": "FILE-003",
+          "variation": "admin-browser-retry-recovers-from-presign-failure-and-saves-once",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1370,
+          "path": "e2e/specs/download-upload-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case FILE-003"
+        },
+        {
+          "caseId": "FILE-003",
+          "variation": "admin-browser-retry-recovers-from-storage-failure-and-saves-once",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1987,
+          "path": "e2e/specs/download-upload-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case FILE-003"
+        },
+        {
+          "caseId": "FILE-003",
+          "variation": "admin-browser-retry-recovers-from-confirmation-failure-and-saves-once",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1995,
+          "path": "e2e/specs/download-upload-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case FILE-003"
+        }
+      ]
+    }
+  ]
+}

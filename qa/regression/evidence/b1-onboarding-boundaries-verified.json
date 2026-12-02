@@ -1,0 +1,50 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "30aaf855aabe",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "PROF-002"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 4512,
+          "backendMs": 33914,
+          "frontendMs": 107248,
+          "setupMs": 112424,
+          "testsMs": 13795,
+          "cleanupMs": 1045,
+          "wallMs": 127267
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "PROF-002",
+          "variation": "onboarding-populated-boundaries-and-optional-empty-values",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 6668,
+          "path": "e2e/specs/onboarding-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-002"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "f300c00b9775",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "MEDIA-002"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1247,
+          "storageMs": 2180,
+          "backendMs": 6485,
+          "frontendMs": 21703,
+          "setupMs": 25298,
+          "testsMs": 17815,
+          "cleanupMs": 816,
+          "wallMs": 43930
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "MEDIA-002",
+          "variation": "owner-thumbnail-deletion",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 630,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-002"
+        },
+        {
+          "caseId": "MEDIA-002",
+          "variation": "owner-course-thumbnail-removal-restores-fallback-and-preserves-other-media",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1858,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-002"
+        },
+        {
+          "caseId": "MEDIA-002",
+          "variation": "owner-download-thumbnail-removal-restores-fallback-and-preserves-other-media",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1856,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-002"
+        },
+        {
+          "caseId": "MEDIA-002",
+          "variation": "owner-consultation-thumbnail-removal-restores-fallback-and-preserves-other-media",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1893,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-002"
+        },
+        {
+          "caseId": "MEDIA-002",
+          "variation": "owner-membership-thumbnail-removal-restores-fallback-and-preserves-other-media",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1876,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-002"
+        },
+        {
+          "caseId": "MEDIA-002",
+          "variation": "admin-thumbnail-deletion",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 219,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-002"
+        },
+        {
+          "caseId": "MEDIA-002",
+          "variation": "admin-course-thumbnail-removal-restores-fallback-and-preserves-other-media",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1831,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-002"
+        },
+        {
+          "caseId": "MEDIA-002",
+          "variation": "admin-download-thumbnail-removal-restores-fallback-and-preserves-other-media",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1836,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-002"
+        },
+        {
+          "caseId": "MEDIA-002",
+          "variation": "admin-consultation-thumbnail-removal-restores-fallback-and-preserves-other-media",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1835,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-002"
+        },
+        {
+          "caseId": "MEDIA-002",
+          "variation": "admin-membership-thumbnail-removal-restores-fallback-and-preserves-other-media",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1838,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-002"
+        }
+      ]
+    }
+  ]
+}

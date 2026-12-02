@@ -1,0 +1,114 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "15086c81a0d1",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "UX-010"
+        },
+        "commerce": "fake-auto-success",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 2235,
+          "backendMs": 16688,
+          "frontendMs": 45589,
+          "setupMs": 48046,
+          "testsMs": 13260,
+          "cleanupMs": 888,
+          "wallMs": 62195
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "UX-010",
+          "variation": "customer-card-and-detail-preserve-purchase-and-access-across-widths",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 4731,
+          "path": "e2e/specs/responsive-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-010"
+        },
+        {
+          "caseId": "UX-010",
+          "variation": "customer-card-and-detail-at-native-200-percent-zoom",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 5660,
+          "path": "e2e/specs/responsive-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-010"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "b23abf2118d1",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "UX-012"
+        },
+        "commerce": "fake-auto-success",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1484,
+          "backendMs": 16497,
+          "frontendMs": 46511,
+          "setupMs": 48232,
+          "testsMs": 12410,
+          "cleanupMs": 959,
+          "wallMs": 61603
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "UX-012",
+          "variation": "dashboard-and-analytics-keep-visible-metrics-and-text-insights-across-widths",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3928,
+          "path": "e2e/specs/responsive-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-012"
+        },
+        {
+          "caseId": "UX-012",
+          "variation": "dashboard-and-analytics-keyboard-chart-controls-at-native-200-percent-zoom",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 6050,
+          "path": "e2e/specs/responsive-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-012"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "77ffbc3a6b23",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "SEC-004",
+          "http-only": true
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": false,
+        "stages": {
+          "databaseMs": 1137,
+          "frontendMs": 0,
+          "backendMs": 5879,
+          "setupMs": 7144,
+          "testsMs": 1985,
+          "cleanupMs": 778,
+          "wallMs": 9909
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "SEC-004",
+          "variation": "auth-route-csrf-exclusions-preserve-registration-protection",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 365,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-004 --http-only"
+        },
+        {
+          "caseId": "SEC-004",
+          "variation": "missing-header",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 94,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-004 --http-only"
+        },
+        {
+          "caseId": "SEC-004",
+          "variation": "missing-cookie",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 96,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-004 --http-only"
+        },
+        {
+          "caseId": "SEC-004",
+          "variation": "valid-and-mismatched-csrf",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 116,
+          "path": "e2e/specs/runner.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-004 --http-only"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "53ef76ebc6e2",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "SEC-006",
+          "http-only": true
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": false,
+        "stages": {
+          "databaseMs": 1157,
+          "frontendMs": 0,
+          "backendMs": 5881,
+          "setupMs": 7179,
+          "testsMs": 1899,
+          "cleanupMs": 799,
+          "wallMs": 9878
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "SEC-006",
+          "variation": "refresh-rotates-and-consumed-cookie-fails",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 362,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-006 --http-only"
+        },
+        {
+          "caseId": "SEC-006",
+          "variation": "expired-access-refreshes-and-rejects-consumed-cookie",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 256,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-006 --http-only"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "50e2e10715d3",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "SEC-007",
+          "http-only": true
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": false,
+        "stages": {
+          "databaseMs": 1205,
+          "frontendMs": 0,
+          "backendMs": 6087,
+          "setupMs": 7422,
+          "testsMs": 1741,
+          "cleanupMs": 786,
+          "wallMs": 9949
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "SEC-007",
+          "variation": "missing-and-unknown-refresh-token",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 69,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-007 --http-only"
+        },
+        {
+          "caseId": "SEC-007",
+          "variation": "expired-issued-refresh-cookie-cannot-establish-a-new-session",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 371,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-007 --http-only"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "df98b9e3eb08",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "PROF-013",
+          "http-only": true
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": false,
+        "stages": {
+          "databaseMs": 1210,
+          "frontendMs": 0,
+          "backendMs": 6687,
+          "setupMs": 8034,
+          "testsMs": 3278,
+          "cleanupMs": 791,
+          "wallMs": 12104
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "PROF-013",
+          "variation": "user-migrated-field-and-public-email-length-boundaries",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 714,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-013 --http-only"
+        },
+        {
+          "caseId": "PROF-013",
+          "variation": "creator-migrated-field-and-public-email-length-boundaries",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 613,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-013 --http-only"
+        },
+        {
+          "caseId": "PROF-013",
+          "variation": "admin-migrated-field-and-public-email-length-boundaries",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 571,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-013 --http-only"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "36eff73a6564",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "PROF-016",
+          "http-only": true
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": false,
+        "stages": {
+          "databaseMs": 1247,
+          "frontendMs": 0,
+          "backendMs": 6288,
+          "setupMs": 7698,
+          "testsMs": 1616,
+          "cleanupMs": 793,
+          "wallMs": 10108
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "PROF-016",
+          "variation": "profile-api-cannot-change-role-or-credentials",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 387,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-016 --http-only"
+        }
+      ]
+    }
+  ]
+}

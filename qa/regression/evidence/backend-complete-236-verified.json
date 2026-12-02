@@ -1,0 +1,1424 @@
+{
+  "tool": "Maven Surefire",
+  "command": "./mvnw -o test",
+  "passed": 236,
+  "note": "Suite executed on Java 17 with loopback socket access; production core configuration and deployment were not modified.",
+  "results": [
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/ConsultationPriceMigrationTest.java",
+      "name": "migrationPreservesExistingIntegersAndFutureFractionalPrices",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/DownloadUploadReceiptMigrationTest.java",
+      "name": "migratedReceiptsEnforceUniqueKeysAndCascadeWithTheirSection",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/MembershipMigrationTest.java",
+      "name": "migrationBackfillsPricingAndEnforcesMembershipShapesAndCascades",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/PresentationMigrationTest.java",
+      "name": "migrationsCreateProfileAndPresentationConstraintsWithoutProductForeignKeys",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/ProductSynchronizationMigrationTest.java",
+      "name": "availabilityCascadesAndMediaConstraintsAreIndependentOfProductInheritance",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/UserProfileLengthMigrationTest.java",
+      "name": "validationAndEntityMappingsAgreeAtAndAboveEachLimit",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/UserProfileLengthMigrationTest.java",
+      "name": "migrationPreservesExistingTextAndStoresAllSupportedBoundaryLengths",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/VideoPlatformApplicationTests.java",
+      "name": "contextLoads",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/common/converter/product/ConsultationProductConverterTest.java",
+      "name": "updateEntityFromDto_detailsNull_doesNotChangeConsultationFields",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/common/converter/product/ConsultationProductConverterTest.java",
+      "name": "fromDto_detailsNull_setsOnlyBaseFields",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/common/converter/product/ConsultationProductConverterTest.java",
+      "name": "fromDto_withDetails_mapsConsultationFields",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/common/converter/product/ConsultationProductConverterTest.java",
+      "name": "weeklyAvailability_rejectsDuplicateDaysAndInvalidTimes",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/common/converter/product/ConsultationProductConverterTest.java",
+      "name": "toDto_includesConnectedCalendarsInsideDetails",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/common/converter/product/ConsultationProductConverterTest.java",
+      "name": "meetingMethod_fromJson_supportsAllKnownAliases",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/common/converter/product/ConsultationProductConverterTest.java",
+      "name": "weeklyAvailability_roundTripsSevenDaysAndSupportsPreserveAndClear",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/common/converter/product/ConsultationProductConverterTest.java",
+      "name": "updateEntityFromDto_partialDetails_updatesOnlyProvided",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/common/converter/product/CourseProductConverterTest.java",
+      "name": "applyCourseUpdateDto_onlyUpdatesProvidedFields",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/common/converter/product/CourseProductConverterTest.java",
+      "name": "mapCourseToResponse_putsSectionsUnderDetailsAndMapsLessonSummaries",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/common/converter/product/CourseProductConverterTest.java",
+      "name": "mapCourseCreateDtoToEntity_defaultsStatusPriceAndCreatesDraftSection",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/common/converter/product/DownloadProductConverterTest.java",
+      "name": "mapDownloadProductToResponse_putsSectionsUnderDetailsAndBuildsFileUrls",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/common/converter/product/DownloadProductConverterTest.java",
+      "name": "mapDownloadProductRequestDtoToEntity_detailsNull_producesNoSections",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/common/converter/product/DownloadProductConverterTest.java",
+      "name": "mapDownloadProductRequestDtoToEntity_withDetails_linksSectionsBackToProduct",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/common/converter/product/DownloadProductConverterTest.java",
+      "name": "mapDownloadProductUpdate_detailsNull_doesNotChangeSections",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/common/converter/product/DownloadProductConverterTest.java",
+      "name": "mapDownloadProductUpdate_updatesExistingAddsNewAndRemovesMissing",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/configs/ApplicationFeatureDefaultsTest.java",
+      "name": "normalConfigurationDisablesCommerceAndDocsAndEnablesDevelopmentRoleSwitch",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/configs/ApplicationFeatureDefaultsTest.java",
+      "name": "explicitDocsProfileEnablesDocsWithoutEnablingCommerce",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/OpenApiDocsIntegrationTest.java",
+      "name": "apiDocs_includesOperationSummariesFromDocInterfaces",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/PresentationControllerSecurityIntegrationTest.java",
+      "name": "adminCannotReadCreatorStorefrontConfigButCanManageLandingConfig",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/PresentationControllerSecurityIntegrationTest.java",
+      "name": "anonymousUsersCanReadPublicStorefrontAndPublishedLandingConfig",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/PresentationControllerSecurityIntegrationTest.java",
+      "name": "creatorCanReadOwnStorefrontConfig",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/admin/AdminControllerIntegrationTest.java",
+      "name": "cannotRemoveLastAdminRole",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/admin/AdminControllerIntegrationTest.java",
+      "name": "adminProductsAndAuditEndpointsReturnData",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/admin/AdminControllerIntegrationTest.java",
+      "name": "adminCanEditDeleteAnyProductAndCreatorCannotEditOthersProduct",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/admin/AdminControllerIntegrationTest.java",
+      "name": "adminRoleUpdateReplacesRoleDeletesRefreshTokensAndAudits",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/admin/AdminControllerIntegrationTest.java",
+      "name": "adminCanListUsersButCreatorCannot",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/admin/AdminControllerIntegrationTest.java",
+      "name": "adminCanCreateForCreatorButNotUserAndCreatorSpoofIsIgnored",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/admin/SingleRoleConstraintIntegrationTest.java",
+      "name": "databaseRejectsASecondRoleForTheSameUser",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/auth/RegistrationEmailFailureIntegrationTest.java",
+      "name": "providerFailureRollsBackAndSameAddressCanRetry(int)[1]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/auth/RegistrationEmailFailureIntegrationTest.java",
+      "name": "providerFailureRollsBackAndSameAddressCanRetry(int)[2]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/auth/RegistrationEmailFailureIntegrationTest.java",
+      "name": "providerFailureRollsBackAndSameAddressCanRetry(int)[3]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/auth/RegistrationEmailFailureIntegrationTest.java",
+      "name": "providerFailureRollsBackAndSameAddressCanRetry(int)[4]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/auth/RegistrationEmailFailureIntegrationTest.java",
+      "name": "providerFailureRollsBackAndSameAddressCanRetry(int)[5]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/auth/RegistrationEmailFailureIntegrationTest.java",
+      "name": "providerFailureRollsBackAndSameAddressCanRetry(int)[6]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/auth/RegistrationEmailFailureIntegrationTest.java",
+      "name": "transportFailureRollsBackAndSameAddressCanRetry",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/auth/RegistrationEmailFailureIntegrationTest.java",
+      "name": "csrfBootstrapRejectsAnUntrustedOrigin",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/auth/RegistrationEmailFailureIntegrationTest.java",
+      "name": "acceptedProviderResponsesKeepNormalVerificationFlow(int)[1]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/auth/RegistrationEmailFailureIntegrationTest.java",
+      "name": "acceptedProviderResponsesKeepNormalVerificationFlow(int)[2]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/auth/RegistrationEmailFailureIntegrationTest.java",
+      "name": "acceptedProviderResponsesKeepNormalVerificationFlow(int)[3]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/auth/RegistrationEmailFailureIntegrationTest.java",
+      "name": "guestCanBootstrapCsrfAndRegisterFromAllowedOrigin",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/commerce/CommerceCheckoutIntegrationTest.java",
+      "name": "membershipCannotEnterOneTimeCheckout",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/commerce/CommerceCheckoutIntegrationTest.java",
+      "name": "fullRefundRevokesOnlyPurchaseAccess",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/commerce/CommerceCheckoutIntegrationTest.java",
+      "name": "verifiedEventsDeduplicateAndRejectMismatchedPaymentData",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/commerce/CommerceCheckoutIntegrationTest.java",
+      "name": "fakePaymentCompletesIdempotentlyAndGrantsPurchaseEntitlements",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/commerce/CommerceCheckoutIntegrationTest.java",
+      "name": "unsupportedPricesCannotCreateFinancialRecords(String, String, String)[1]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/commerce/CommerceCheckoutIntegrationTest.java",
+      "name": "unsupportedPricesCannotCreateFinancialRecords(String, String, String)[2]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/commerce/CommerceCheckoutIntegrationTest.java",
+      "name": "unsupportedPricesCannotCreateFinancialRecords(String, String, String)[3]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/commerce/CommerceCheckoutIntegrationTest.java",
+      "name": "unrelatedUserCannotReadOrderAndPendingOrderBlocksProductDeletion",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/commerce/CommerceCheckoutIntegrationTest.java",
+      "name": "invalidCheckoutRulesAndIdempotencyConflictAreEnforced",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/commerce/CommerceSimulationConfigurationTest.java",
+      "name": "simulatorRequiresSupportedProfileAndFlag(String, boolean, boolean)[1]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/commerce/CommerceSimulationConfigurationTest.java",
+      "name": "simulatorRequiresSupportedProfileAndFlag(String, boolean, boolean)[2]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/commerce/CommerceSimulationConfigurationTest.java",
+      "name": "simulatorRequiresSupportedProfileAndFlag(String, boolean, boolean)[3]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/commerce/CommerceSimulationConfigurationTest.java",
+      "name": "simulatorRequiresSupportedProfileAndFlag(String, boolean, boolean)[4]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/commerce/CommerceSimulationConfigurationTest.java",
+      "name": "simulatorRequiresSupportedProfileAndFlag(String, boolean, boolean)[5]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/commerce/CommerceSimulationConfigurationTest.java",
+      "name": "simulatorRequiresSupportedProfileAndFlag(String, boolean, boolean)[6]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/creator/CreatorReportingControllerSecurityIntegrationTest.java",
+      "name": "userIsRejectedFromEveryCreatorReportingEndpoint",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/creator/CreatorReportingControllerSecurityIntegrationTest.java",
+      "name": "creatorCanAccessEveryReportingEndpoint",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/creator/CreatorReportingControllerSecurityIntegrationTest.java",
+      "name": "adminIsRejectedFromEveryCreatorReportingEndpoint",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/CourseControllerIntegrationTest.java",
+      "name": "createSection_nonOwner_returnsForbidden",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/CourseControllerIntegrationTest.java",
+      "name": "deleteSection_cascadesLessons",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/CourseControllerIntegrationTest.java",
+      "name": "createAndUpdateLesson_switchingType_clearsAndSetsFields",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/LessonQuizControllerIntegrationTest.java",
+      "name": "deleteQuiz_removesQuizDefinition",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/LessonQuizControllerIntegrationTest.java",
+      "name": "ownerCanUpsertAndFetchQuizForAuthoring",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/LessonQuizControllerIntegrationTest.java",
+      "name": "learnerCanPlayAndSubmitQuiz",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/LessonQuizControllerIntegrationTest.java",
+      "name": "upsertQuiz_onNonQuizLesson_returnsBadRequest",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/MembershipControllerIntegrationTest.java",
+      "name": "nativeContentPersistsMetadataAndFeedOrdering",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/MembershipControllerIntegrationTest.java",
+      "name": "includedProductsAreValidatedAndReferencesAreRemovedOnDeletion",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/MembershipControllerIntegrationTest.java",
+      "name": "membershipProductDefaultsPersistAndPublishingIsBlocked",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/MembershipControllerIntegrationTest.java",
+      "name": "adminCanReadAnotherCreatorsMembership",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/MembershipControllerIntegrationTest.java",
+      "name": "ownerAdminAndWrongTypeBoundariesAreEnforced",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/MembershipControllerIntegrationTest.java",
+      "name": "anonymousCannotReadMembershipAuthoringAggregate",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductAuthorizationIntegrationTest.java",
+      "name": "userInfoReturnsCanonicalUppercaseRoles",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductAuthorizationIntegrationTest.java",
+      "name": "publicProductReadEndpointWorksWithoutAuthentication",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductAuthorizationIntegrationTest.java",
+      "name": "presignedUploadEndpointRequiresCreatorOrAdminRole",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductAuthorizationIntegrationTest.java",
+      "name": "productWriteRequiresAuthenticatedCreatorOrAdminRole",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "consultationAvailability_persistsReloadsPreservesAndExplicitlyClears",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "createDownloadProduct_withSections_persistsAndReturnsDetails",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "publishedDownloadCannotLoseItsLastFileOrFileGroup",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "getProduct_courseIncludesLessonDescriptionInDetails",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "exploreSearch_findsByProductName",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "patchProductById_updatesMetadataWithoutWipingDownloadSections",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "canonicalSectionEndpoint_rejectsSectionFromDifferentDownloadProduct",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "updateConsultationProduct_withoutDetails_doesNotWipeExistingDetails",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "getAllProductsMin_withoutUserId_returnsAllProducts",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "publishedCourseCannotLoseItsLastLessonOrRequiredSection",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "missingCalendarExpiryDoesNotBreakOwnerListOrConsultationReads",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "updateDownloadProduct_withEmptySections_clearsSections",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "canonicalSectionCrud_supportsDownloadProducts",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "deleteProduct_removesEntity",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "canonicalDownloadFileEndpoints_rejectSectionFromDifferentProduct",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "consultationProductResponse_includesConnectedCalendarsUnderDetails",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "getProduct_invalidTypeParam_returnsBadRequest",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "downloadConfirmationSupportsUnknownBrowserMimeTypeAndStorageParameters",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "canonicalDownloadFileEndpoints_supportDownloadProductsAndRejectCourseProducts",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "createCourseProduct_returnsDraftSectionInDetails",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "getAllProductsForUser_returnsFullDetails_includingNewSectionsAndLessons",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "getProductsSummary_withOwnerId_returnsSummaryCards",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "updateDownloadProduct_withoutDetails_doesNotWipeSections",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "getAllProductsForUser_courseUpdatedAt_changesWhenSectionChanges",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "canonicalLessonEndpoint_onDownloadProduct_returnsConflict",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "deleteProductById_removesConsultationEntity",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "canonicalCourseLessonCrud_supportsCourseProducts",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "patchProductById_updatesCourseMetadataWithoutWipingSectionsAndLessons",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "canonicalSectionEndpoint_onConsultationProduct_returnsConflict",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "canonicalLessonEndpoint_rejectsSectionFromDifferentCourse",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "getProductById_withoutType_returnsTypedDetails",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "updateConsultationProduct_withConsultationDetailsAlias_persistsDetails",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "nonOwnerDeleteCannotReachStorageCleanupButOwnerDeleteCan",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "confirmationRejectsForeignUnissuedMissingAndMismatchedUploads",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "createProduct_userNotFound_returnsNotFound",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "librarySearch_findsOnlyProductsOwnedByUser",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductControllerIntegrationTest.java",
+      "name": "getAllProductsMin_withUserId_returnsOnlyThatUsersProducts",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductEntitlementIntegrationTest.java",
+      "name": "publicCourseResponseShowsOutlineButNotLessonBodyUntilEnrolled",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductEntitlementIntegrationTest.java",
+      "name": "freePublishedProductCanBeEnrolledAndAppearsInLibrary",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductEntitlementIntegrationTest.java",
+      "name": "draftProductIsNotPubliclyReadable",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductEntitlementIntegrationTest.java",
+      "name": "paidProductRequiresPaymentAndDoesNotCreateEntitlement",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/ProductEntitlementIntegrationTest.java",
+      "name": "legacyNullCoursePriceCanBeEnrolledAndAppearsInLibrary",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/consultation/MicrosoftCalendarCallbackIntegrationTest.java",
+      "name": "malformedResponsesCannotCreateConnection(String)[1]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/consultation/MicrosoftCalendarCallbackIntegrationTest.java",
+      "name": "malformedResponsesCannotCreateConnection(String)[2]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/consultation/MicrosoftCalendarCallbackIntegrationTest.java",
+      "name": "malformedResponsesCannotCreateConnection(String)[3]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/consultation/MicrosoftCalendarCallbackIntegrationTest.java",
+      "name": "malformedResponsesCannotCreateConnection(String)[4]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/consultation/MicrosoftCalendarCallbackIntegrationTest.java",
+      "name": "blankAccessTokenCannotCreateConnection",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/consultation/MicrosoftCalendarCallbackIntegrationTest.java",
+      "name": "creatorValidTokenResponsePersistsEncryptedConnection",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/consultation/MicrosoftCalendarCallbackIntegrationTest.java",
+      "name": "adminAlsoCannotPersistBlankAccessToken",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/consultation/MicrosoftCalendarCallbackIntegrationTest.java",
+      "name": "adminValidTokenResponseCanHaveUnknownExpiry",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/consultation/MicrosoftCalendarConnectIntegrationTest.java",
+      "name": "adminCanStartMicrosoftConsentWithBoundState",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/consultation/MicrosoftCalendarConnectIntegrationTest.java",
+      "name": "creatorCanStartMicrosoftConsentWithBoundState",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/product/consultation/MicrosoftCalendarConnectIntegrationTest.java",
+      "name": "userStillCannotStartCalendarConsent",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/smoke/AuthRoleSmokeIntegrationTest.java",
+      "name": "userCannotCreateProductButPromotedCreatorCanCreateAfterNewLogin",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/smoke/AuthRoleSmokeIntegrationTest.java",
+      "name": "manualRegisterVerifyLoginProfileRefreshAndLogoutSmokeFlow",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/smoke/AuthRoleSmokeIntegrationTest.java",
+      "name": "publicExploreProductAndStoreProductReadsWorkWithoutAuthentication",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/smoke/AuthRoleSmokeIntegrationTest.java",
+      "name": "devRoleSwitchChangesCurrentUserRoleAndReissuesAuthCookies",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/smoke/AuthRoleSmokeIntegrationTest.java",
+      "name": "googleFirstSignInCreatesUserAndProfileReturnsUserRole",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/PresentationOrderPersistenceTest.java",
+      "name": "publicStorefrontOmitsMissingNamePartsWithoutUsingAccountEmail",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/PresentationOrderPersistenceTest.java",
+      "name": "savedLandingAndVisibleOrdersCanBeSwappedWithoutDroppingConstraints",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/PresentationOrderPersistenceTest.java",
+      "name": "savedStorefrontOrderCanBeSwappedAndClearedWithUniqueConstraint",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/PresentationServicesTest.java",
+      "name": "publicLandingDefaultsAreNonPersistingAndDraftProductsAreHidden",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/PresentationServicesTest.java",
+      "name": "publicStorefrontContainsOnlyPublishedProductsAndNeverLoginEmail",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/PresentationServicesTest.java",
+      "name": "landingUpdatePreservesExplicitlyEmptyVisibleSections",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/creator/CreatorReportingServicesTest.java",
+      "name": "invalidFiltersAndPaginationAreRejected",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/creator/CreatorReportingServicesTest.java",
+      "name": "customerPopulationIncludesFreeAccessAndExcludesFailedOnlyUsers",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/creator/CreatorReportingServicesTest.java",
+      "name": "dashboardUsesThirtyDayReportingAndMarksMembershipsUnavailable",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/creator/CreatorReportingServicesTest.java",
+      "name": "customerActivityKeepsLatestTwentyAndTheEarliestRelationship",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/creator/CreatorReportingServicesTest.java",
+      "name": "analyticsReturnsDeterministicBucketsAndTruthfulEmptyMembershipData",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/creator/CreatorReportingServicesTest.java",
+      "name": "revokedOnlyAccessRemainsACustomerWithNoSpendOrActiveProducts",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/creator/CreatorReportingServicesTest.java",
+      "name": "emptyAnalyticsReportsZeroMetricsAndFiniteComparisons",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/creator/CreatorReportingServicesTest.java",
+      "name": "analyticsReconcilesUtcBucketEdgesAndZeroBuckets(String, int, int, int)[1]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/creator/CreatorReportingServicesTest.java",
+      "name": "analyticsReconcilesUtcBucketEdgesAndZeroBuckets(String, int, int, int)[2]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/creator/CreatorReportingServicesTest.java",
+      "name": "analyticsReconcilesUtcBucketEdgesAndZeroBuckets(String, int, int, int)[3]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/creator/CreatorReportingServicesTest.java",
+      "name": "salesUsesUtcEventWindowsAndEqualPreviousPeriod(String, int)[1]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/creator/CreatorReportingServicesTest.java",
+      "name": "salesUsesUtcEventWindowsAndEqualPreviousPeriod(String, int)[2]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/creator/CreatorReportingServicesTest.java",
+      "name": "salesUsesUtcEventWindowsAndEqualPreviousPeriod(String, int)[3]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/creator/CreatorReportingServicesTest.java",
+      "name": "salesUsesUtcEventWindowsAndEqualPreviousPeriod(String, int)[4]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/creator/CreatorReportingServicesTest.java",
+      "name": "salesHidesPendingAtExpiryAndKeepsLivePendingWithoutPaidTotals",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/creator/CreatorReportingServicesTest.java",
+      "name": "salesUsesEventWindowsAndReturnsAuthoritativeMultiItemOrders",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/digitalocean/SpacesS3HttpIntegrationTest.java",
+      "name": "sdkSendsPublicAclOnlyForPresentationUpload",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/digitalocean/SpacesS3ServiceTest.java",
+      "name": "presentationUploadsArePublicReadAndPreserveContent(Kind)[1]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/digitalocean/SpacesS3ServiceTest.java",
+      "name": "presentationUploadsArePublicReadAndPreserveContent(Kind)[2]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/digitalocean/SpacesS3ServiceTest.java",
+      "name": "presentationUploadsArePublicReadAndPreserveContent(Kind)[3]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/digitalocean/SpacesS3ServiceTest.java",
+      "name": "publicUploadRejectsProtectedOrNoncanonicalKeysBeforeCallingStorage(String)[1]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/digitalocean/SpacesS3ServiceTest.java",
+      "name": "publicUploadRejectsProtectedOrNoncanonicalKeysBeforeCallingStorage(String)[2]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/digitalocean/SpacesS3ServiceTest.java",
+      "name": "publicUploadRejectsProtectedOrNoncanonicalKeysBeforeCallingStorage(String)[3]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/digitalocean/SpacesS3ServiceTest.java",
+      "name": "publicUploadRejectsProtectedOrNoncanonicalKeysBeforeCallingStorage(String)[4]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/digitalocean/SpacesS3ServiceTest.java",
+      "name": "publicUploadRejectsProtectedOrNoncanonicalKeysBeforeCallingStorage(String)[5]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/digitalocean/SpacesS3ServiceTest.java",
+      "name": "protectedDownloadPresigningNeverRequestsPublicRead",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/entitlement/ProductFileAccessServiceTest.java",
+      "name": "historicalForeignObjectAliasCannotBeSigned",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/entitlement/ProductFileAccessServiceTest.java",
+      "name": "accessIsRequiredBeforeGeneratingDownloadUrl",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/entitlement/ProductFileAccessServiceTest.java",
+      "name": "entitledDownloadGetsShortLivedSignedUrl",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/ProductContentDeletionConcurrencyTest.java",
+      "name": "simultaneousRemovalsRetainOneLessonInPublishedCourse",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/ProductMediaOrderPersistenceTest.java",
+      "name": "overlappingEquivalentSwapsBothCommit",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/ProductMediaOrderPersistenceTest.java",
+      "name": "rolledBackCleanupPreservesObjectsAndCommitDeletesThem",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/ProductMediaOrderPersistenceTest.java",
+      "name": "swapsAndPostRemovalPermutationsPreserveMediaAndConstraints",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/ProductMediaServiceTest.java",
+      "name": "storagePermissionFailureCannotCreateReadyMetadataOrReplaceThumbnail",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/ProductMediaServiceTest.java",
+      "name": "galleryUploadStreamsToOwnerScopedKeyAndReturnsReadyMetadata",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/ProductMediaServiceTest.java",
+      "name": "reorderRequiresCompleteDuplicateFreeSet",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/ProductMediaServiceTest.java",
+      "name": "thumbnailsAndPromoVideosUseThePublicPresentationUploadPath",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/ProductMediaServiceTest.java",
+      "name": "invalidTypeSizeAndGalleryLimitAreRejectedBeforeUpload",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/ProductMediaServiceTest.java",
+      "name": "promoVideoRejectsUnsupportedMimeTypeWithoutStorageOrMetadata",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/ProductMediaServiceTest.java",
+      "name": "promoVideoAcceptsExactMaxAndRejectsOutOfRangeWithoutStorageOrMetadata(String)[1]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/ProductMediaServiceTest.java",
+      "name": "promoVideoAcceptsExactMaxAndRejectsOutOfRangeWithoutStorageOrMetadata(String)[2]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/ProductMediaServiceTest.java",
+      "name": "cleanupRemovesDatabaseReferencesEvenWhenObjectDeletionFails",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/ProductMediaServiceTest.java",
+      "name": "bulkCleanupRequiresOwnershipBeforeReadingMediaOrDeletingObjects",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/ProductPublicationValidatorTest.java",
+      "name": "draftMayBeIncompleteButPublishedConsultationMustBeReady",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/ProductPublicationValidatorTest.java",
+      "name": "membershipPublicationReturnsReadinessIssue",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/ProductPublicationValidatorTest.java",
+      "name": "validConsultationAvailabilityPublishesAndOverlapDoesNot",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/ProductServiceRoutingTest.java",
+      "name": "patchProduct_downloadPatchInjectsRoutingFieldsAndKeepsDetailsNull",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/ProductServiceRoutingTest.java",
+      "name": "getProductById_routesToStoredProductTypeHandler",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/ProductServiceRoutingTest.java",
+      "name": "getAllProductsForUser_fetchesEachProductWithTypeHandler",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/ProductServiceRoutingTest.java",
+      "name": "createProduct_routesToHandlerBasedOnType",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/ProductServiceRoutingTest.java",
+      "name": "deleteProduct_routesToHandlerBasedOnType",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/ProductServiceRoutingTest.java",
+      "name": "updateProduct_routesToHandlerBasedOnType",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/ProductServiceRoutingTest.java",
+      "name": "deleteProductById_routesToStoredProductTypeHandler",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/ProductServiceRoutingTest.java",
+      "name": "getProductByIdAndType_invalidType_throws",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/ProductServiceRoutingTest.java",
+      "name": "deniedDeletesStopBeforeAnyCleanupForEveryProductType",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/consultation/calendar/MicrosoftCalendarAuthorizationTest.java",
+      "name": "queryValuesRoundTripWithoutLosingScopesStateOrTaggedLoginHint(String)[1]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/consultation/calendar/MicrosoftCalendarAuthorizationTest.java",
+      "name": "queryValuesRoundTripWithoutLosingScopesStateOrTaggedLoginHint(String)[2]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/consultation/calendar/MicrosoftCalendarAuthorizationTest.java",
+      "name": "queryValuesRoundTripWithoutLosingScopesStateOrTaggedLoginHint(String)[3]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/consultation/calendar/MicrosoftCalendarAuthorizationTest.java",
+      "name": "missingOrBlankLoginHintIsOmitted",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/consultation/calendar/MicrosoftCalendarTokenFormTest.java",
+      "name": "tokenFormPreservesEveryDecodedFieldExactlyOnce(String)[1]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/consultation/calendar/MicrosoftCalendarTokenFormTest.java",
+      "name": "tokenFormPreservesEveryDecodedFieldExactlyOnce(String)[2]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/consultation/calendar/MicrosoftCalendarTokenFormTest.java",
+      "name": "tokenFormPreservesEveryDecodedFieldExactlyOnce(String)[3]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/consultation/calendar/MicrosoftCalendarTokenFormTest.java",
+      "name": "tokenFormPreservesEveryDecodedFieldExactlyOnce(String)[4]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/consultation/calendar/MicrosoftCalendarTokenTest.java",
+      "name": "rejectsAbsentAccessToken",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/consultation/calendar/MicrosoftCalendarTokenTest.java",
+      "name": "validAccessAndRefreshTokensRemainOpaqueAndExpiryIsCalculated",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/consultation/calendar/MicrosoftCalendarTokenTest.java",
+      "name": "rejectsMissingUsableAccessToken(Object)[1]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/consultation/calendar/MicrosoftCalendarTokenTest.java",
+      "name": "rejectsMissingUsableAccessToken(Object)[2]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/consultation/calendar/MicrosoftCalendarTokenTest.java",
+      "name": "rejectsMissingUsableAccessToken(Object)[3]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/consultation/calendar/MicrosoftCalendarTokenTest.java",
+      "name": "rejectsMissingUsableAccessToken(Object)[4]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/consultation/calendar/MicrosoftCalendarTokenTest.java",
+      "name": "rejectsMissingUsableAccessToken(Object)[5]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/consultation/calendar/MicrosoftCalendarTokenTest.java",
+      "name": "rejectsMissingUsableAccessToken(Object)[6]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/consultation/calendar/MicrosoftCalendarTokenTest.java",
+      "name": "rejectsMissingUsableAccessToken(Object)[7]",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/consultation/calendar/MicrosoftCalendarTokenTest.java",
+      "name": "rejectsEmptyResponse",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/consultation/calendar/MicrosoftCalendarTokenTest.java",
+      "name": "validResponseWithoutExpiryKeepsUnknownExpiry",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/course/quiz/LessonQuizIntegrationTest.java",
+      "name": "teacherCanAuthorQuizAndLearnerCanSubmit",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/course/quiz/QuizSubmissionEvaluatorTest.java",
+      "name": "scoresSingleChoiceQuestion",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/course/quiz/QuizSubmissionEvaluatorTest.java",
+      "name": "enforcesPassingThresholdWhenConfigured",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/course/quiz/QuizSubmissionEvaluatorTest.java",
+      "name": "trueFalseValidatesSelections",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/course/quiz/QuizSubmissionEvaluatorTest.java",
+      "name": "multiChoiceRequiresExactMatch",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/course/quiz/QuizValidatorTest.java",
+      "name": "rejectsInvalidPassingScore",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/course/quiz/QuizValidatorTest.java",
+      "name": "acceptsValidQuiz",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/course/quiz/QuizValidatorTest.java",
+      "name": "enforcesTrueFalseOptions",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/security/AuthServiceTest.java",
+      "name": "register_failsIfDefaultUserRoleIsMissing",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/security/AuthServiceTest.java",
+      "name": "register_assignsCanonicalUserRoleByDefault",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/security/GoogleSignInServiceTest.java",
+      "name": "handleSignIn_firstGoogleLoginFailsIfDefaultUserRoleIsMissing",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/security/GoogleSignInServiceTest.java",
+      "name": "handleSignIn_firstGoogleLoginCreatesEnabledUserWithDefaultUserRole",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/security/JwtAuthenticationFilterTest.java",
+      "name": "jwtCookieSetsUuidPrincipalAndRoleAuthorities",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/user/UserServiceProfileTest.java",
+      "name": "updateUsesAuthenticatedUserAndLeavesOmittedSocialLinksUntouched",
+      "environment": "local-backend-test-context",
+      "outcome": "passed"
+    }
+  ]
+}

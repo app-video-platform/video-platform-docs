@@ -1,0 +1,60 @@
+{
+  "note": "Current browser question controls and Auto-Split work. The UI sends its draft with the Lesson PATCH but neither writes nor loads dedicated Quiz definitions. Separate real authoring creates the definition and entitled learner submit persists one graded attempt.",
+  "runs": [
+    {
+      "run": {
+        "runId": "4ec86117a8d7",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "QUIZ-016"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1417,
+          "backendMs": 7137,
+          "frontendMs": 24844,
+          "setupMs": 26415,
+          "testsMs": 16385,
+          "cleanupMs": 798,
+          "wallMs": 43599
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "QUIZ-016",
+          "variation": "owner-browser-quiz-draft-and-dedicated-authoring-are-separate",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 7412,
+          "path": "e2e/specs/quiz-wizard-boundary.spec.ts",
+          "rerun": "npm run qa:local -- --case QUIZ-016"
+        },
+        {
+          "caseId": "QUIZ-016",
+          "variation": "admin-browser-quiz-draft-and-dedicated-authoring-are-separate",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 7005,
+          "path": "e2e/specs/quiz-wizard-boundary.spec.ts",
+          "rerun": "npm run qa:local -- --case QUIZ-016"
+        }
+      ]
+    }
+  ]
+}

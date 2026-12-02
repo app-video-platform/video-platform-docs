@@ -1,0 +1,63 @@
+{
+  "tool": "Maven Surefire",
+  "backendSha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+  "dirty": true,
+  "command": "./mvnw -Dtest=CreatorReportingServicesTest test",
+  "testCount": 14,
+  "results": [
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/creator/CreatorReportingServicesTest.java",
+      "name": "salesUsesUtcEventWindowsAndEqualPreviousPeriod(String, int)[1]",
+      "environment": "local-service-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/creator/CreatorReportingServicesTest.java",
+      "name": "salesUsesUtcEventWindowsAndEqualPreviousPeriod(String, int)[2]",
+      "environment": "local-service-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/creator/CreatorReportingServicesTest.java",
+      "name": "salesUsesUtcEventWindowsAndEqualPreviousPeriod(String, int)[3]",
+      "environment": "local-service-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/creator/CreatorReportingServicesTest.java",
+      "name": "salesUsesUtcEventWindowsAndEqualPreviousPeriod(String, int)[4]",
+      "environment": "local-service-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/creator/CreatorReportingServicesTest.java",
+      "name": "salesHidesPendingAtExpiryAndKeepsLivePendingWithoutPaidTotals",
+      "environment": "local-service-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/creator/CreatorReportingServicesTest.java",
+      "name": "analyticsReconcilesUtcBucketEdgesAndZeroBuckets(String, int, int, int)[1]",
+      "environment": "local-service-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/creator/CreatorReportingServicesTest.java",
+      "name": "analyticsReconcilesUtcBucketEdgesAndZeroBuckets(String, int, int, int)[2]",
+      "environment": "local-service-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/creator/CreatorReportingServicesTest.java",
+      "name": "analyticsReconcilesUtcBucketEdgesAndZeroBuckets(String, int, int, int)[3]",
+      "environment": "local-service-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/creator/CreatorReportingServicesTest.java",
+      "name": "emptyAnalyticsReportsZeroMetricsAndFiniteComparisons",
+      "environment": "local-service-simulation",
+      "outcome": "passed"
+    }
+  ]
+}

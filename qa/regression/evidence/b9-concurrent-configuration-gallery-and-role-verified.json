@@ -1,0 +1,165 @@
+{
+  "note": "Parallel legitimate calls from independent local sessions. Readback reconciles exact results and persisted uniqueness.",
+  "runs": [
+    {
+      "run": {
+        "runId": "51c5c5707d0d",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "ENV-008",
+          "http-only": true
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": false,
+        "stages": {
+          "databaseMs": 1206,
+          "storageMs": 1966,
+          "frontendMs": 0,
+          "backendMs": 6709,
+          "setupMs": 10018,
+          "testsMs": 3316,
+          "cleanupMs": 820,
+          "wallMs": 14155
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "ENV-008",
+          "variation": "storefront-concurrent-equivalent-writes-retain-one-configuration",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 942,
+          "observations": {
+            "configuration-new-statuses": "200,200",
+            "configuration-existing-statuses": "200,400"
+          },
+          "path": "e2e/specs/environment-journeys.spec.ts",
+          "rerun": "npm run qa:local -- --case ENV-008 --http-only"
+        },
+        {
+          "caseId": "ENV-008",
+          "variation": "landing-concurrent-equivalent-writes-retain-one-configuration",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 711,
+          "observations": {
+            "configuration-new-statuses": "400,200",
+            "configuration-existing-statuses": "200,400"
+          },
+          "path": "e2e/specs/environment-journeys.spec.ts",
+          "rerun": "npm run qa:local -- --case ENV-008 --http-only"
+        },
+        {
+          "caseId": "ENV-008",
+          "variation": "concurrent-gallery-permutations-leave-distinct-contiguous-positions",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 469,
+          "path": "e2e/specs/environment-journeys.spec.ts",
+          "rerun": "npm run qa:local -- --case ENV-008 --http-only"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "3902fae14cf2",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "ENV-008",
+          "http-only": true
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": false,
+        "stages": {
+          "databaseMs": 1251,
+          "storageMs": 2202,
+          "frontendMs": 0,
+          "backendMs": 5694,
+          "setupMs": 9300,
+          "testsMs": 3847,
+          "cleanupMs": 811,
+          "wallMs": 13959
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "ENV-008",
+          "variation": "storefront-concurrent-equivalent-writes-retain-one-configuration",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 985,
+          "observations": {
+            "configuration-new-statuses": "200,200",
+            "configuration-existing-statuses": "200,400"
+          },
+          "path": "e2e/specs/environment-journeys.spec.ts",
+          "rerun": "npm run qa:local -- --case ENV-008 --http-only"
+        },
+        {
+          "caseId": "ENV-008",
+          "variation": "landing-concurrent-equivalent-writes-retain-one-configuration",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 715,
+          "observations": {
+            "configuration-new-statuses": "400,200",
+            "configuration-existing-statuses": "200,400"
+          },
+          "path": "e2e/specs/environment-journeys.spec.ts",
+          "rerun": "npm run qa:local -- --case ENV-008 --http-only"
+        },
+        {
+          "caseId": "ENV-008",
+          "variation": "concurrent-gallery-permutations-leave-distinct-contiguous-positions",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 473,
+          "path": "e2e/specs/environment-journeys.spec.ts",
+          "rerun": "npm run qa:local -- --case ENV-008 --http-only"
+        },
+        {
+          "caseId": "ENV-008",
+          "variation": "concurrent-role-reassignment-keeps-one-authorized-role",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 488,
+          "observations": {
+            "role-reassignment-statuses": "200,400"
+          },
+          "path": "e2e/specs/environment-journeys.spec.ts",
+          "rerun": "npm run qa:local -- --case ENV-008 --http-only"
+        }
+      ]
+    }
+  ]
+}

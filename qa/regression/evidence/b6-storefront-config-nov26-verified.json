@@ -1,0 +1,98 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "358010ed56a5",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "STORE-015",
+          "http-only": true
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": false,
+        "stages": {
+          "databaseMs": 1221,
+          "frontendMs": 0,
+          "backendMs": 5679,
+          "setupMs": 7052,
+          "testsMs": 1711,
+          "cleanupMs": 781,
+          "wallMs": 9545
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "STORE-015",
+          "variation": "config-full-replacement-publishes-order-and-theme",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 527,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-015 --http-only"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "1f32397849be",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "STORE-016",
+          "http-only": true
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": false,
+        "stages": {
+          "databaseMs": 1148,
+          "frontendMs": 0,
+          "backendMs": 5684,
+          "setupMs": 6950,
+          "testsMs": 1976,
+          "cleanupMs": 778,
+          "wallMs": 9705
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "STORE-016",
+          "variation": "invalid-replacement-preserves-config-and-valid-accent-normalizes",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 642,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-016 --http-only"
+        }
+      ]
+    }
+  ]
+}

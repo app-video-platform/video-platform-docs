@@ -1,0 +1,468 @@
+{
+  "note": "The first nested navigation run exposed duplicate accessible close buttons. Scoping the action to the dialog yielded twelve passes on fresh state. Article uses fixed rich clipboard input. Video uses a short locally generated synthetic MP4 and verifies selection-only behavior.",
+  "runs": [
+    {
+      "run": {
+        "runId": "096340452741",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "CONTENT-014"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1478,
+          "backendMs": 8514,
+          "frontendMs": 33864,
+          "setupMs": 35512,
+          "testsMs": 24154,
+          "cleanupMs": 889,
+          "wallMs": 60557
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 1
+      },
+      "results": [
+        {
+          "caseId": "CONTENT-014",
+          "variation": "owner-course-section-basics-flushes-and-retries-before-leaving",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1901,
+          "path": "e2e/specs/nested-content-navigation.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-014"
+        },
+        {
+          "caseId": "CONTENT-014",
+          "variation": "owner-course-section-products-flushes-and-retries-before-leaving",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1295,
+          "path": "e2e/specs/nested-content-navigation.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-014"
+        },
+        {
+          "caseId": "CONTENT-014",
+          "variation": "owner-course-lesson-basics-flushes-and-retries-before-leaving",
+          "environment": "local-controlled-browser",
+          "outcome": "FAILED",
+          "durationMs": 1921,
+          "failedStep": "Assertion at line 40",
+          "path": "e2e/specs/nested-content-navigation.spec.ts",
+          "assertionLine": 40,
+          "rerun": "npm run qa:local -- --case CONTENT-014"
+        },
+        {
+          "caseId": "CONTENT-014",
+          "variation": "owner-course-lesson-products-flushes-and-retries-before-leaving",
+          "environment": "local-controlled-browser",
+          "outcome": "FAILED",
+          "durationMs": 1978,
+          "failedStep": "Assertion at line 40",
+          "path": "e2e/specs/nested-content-navigation.spec.ts",
+          "assertionLine": 40,
+          "rerun": "npm run qa:local -- --case CONTENT-014"
+        },
+        {
+          "caseId": "CONTENT-014",
+          "variation": "owner-download-group-basics-flushes-and-retries-before-leaving",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1398,
+          "path": "e2e/specs/nested-content-navigation.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-014"
+        },
+        {
+          "caseId": "CONTENT-014",
+          "variation": "owner-download-group-products-flushes-and-retries-before-leaving",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1275,
+          "path": "e2e/specs/nested-content-navigation.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-014"
+        },
+        {
+          "caseId": "CONTENT-014",
+          "variation": "admin-course-section-basics-flushes-and-retries-before-leaving",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1224,
+          "path": "e2e/specs/nested-content-navigation.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-014"
+        },
+        {
+          "caseId": "CONTENT-014",
+          "variation": "admin-course-section-products-flushes-and-retries-before-leaving",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1237,
+          "path": "e2e/specs/nested-content-navigation.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-014"
+        },
+        {
+          "caseId": "CONTENT-014",
+          "variation": "admin-course-lesson-basics-flushes-and-retries-before-leaving",
+          "environment": "local-controlled-browser",
+          "outcome": "FAILED",
+          "durationMs": 1164,
+          "failedStep": "Assertion at line 40",
+          "path": "e2e/specs/nested-content-navigation.spec.ts",
+          "assertionLine": 40,
+          "rerun": "npm run qa:local -- --case CONTENT-014"
+        },
+        {
+          "caseId": "CONTENT-014",
+          "variation": "admin-course-lesson-products-flushes-and-retries-before-leaving",
+          "environment": "local-controlled-browser",
+          "outcome": "FAILED",
+          "durationMs": 1249,
+          "failedStep": "Assertion at line 40",
+          "path": "e2e/specs/nested-content-navigation.spec.ts",
+          "assertionLine": 40,
+          "rerun": "npm run qa:local -- --case CONTENT-014"
+        },
+        {
+          "caseId": "CONTENT-014",
+          "variation": "admin-download-group-basics-flushes-and-retries-before-leaving",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1334,
+          "path": "e2e/specs/nested-content-navigation.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-014"
+        },
+        {
+          "caseId": "CONTENT-014",
+          "variation": "admin-download-group-products-flushes-and-retries-before-leaving",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1244,
+          "path": "e2e/specs/nested-content-navigation.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-014"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "b695ff48bd16",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "CONTENT-014"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1375,
+          "backendMs": 7296,
+          "frontendMs": 25820,
+          "setupMs": 27358,
+          "testsMs": 26019,
+          "cleanupMs": 800,
+          "wallMs": 54178
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "CONTENT-014",
+          "variation": "owner-course-section-basics-flushes-and-retries-before-leaving",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1591,
+          "path": "e2e/specs/nested-content-navigation.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-014"
+        },
+        {
+          "caseId": "CONTENT-014",
+          "variation": "owner-course-section-products-flushes-and-retries-before-leaving",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1225,
+          "path": "e2e/specs/nested-content-navigation.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-014"
+        },
+        {
+          "caseId": "CONTENT-014",
+          "variation": "owner-course-lesson-basics-flushes-and-retries-before-leaving",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 3505,
+          "path": "e2e/specs/nested-content-navigation.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-014"
+        },
+        {
+          "caseId": "CONTENT-014",
+          "variation": "owner-course-lesson-products-flushes-and-retries-before-leaving",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 3481,
+          "path": "e2e/specs/nested-content-navigation.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-014"
+        },
+        {
+          "caseId": "CONTENT-014",
+          "variation": "owner-download-group-basics-flushes-and-retries-before-leaving",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1250,
+          "path": "e2e/specs/nested-content-navigation.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-014"
+        },
+        {
+          "caseId": "CONTENT-014",
+          "variation": "owner-download-group-products-flushes-and-retries-before-leaving",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1221,
+          "path": "e2e/specs/nested-content-navigation.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-014"
+        },
+        {
+          "caseId": "CONTENT-014",
+          "variation": "admin-course-section-basics-flushes-and-retries-before-leaving",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1192,
+          "path": "e2e/specs/nested-content-navigation.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-014"
+        },
+        {
+          "caseId": "CONTENT-014",
+          "variation": "admin-course-section-products-flushes-and-retries-before-leaving",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1203,
+          "path": "e2e/specs/nested-content-navigation.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-014"
+        },
+        {
+          "caseId": "CONTENT-014",
+          "variation": "admin-course-lesson-basics-flushes-and-retries-before-leaving",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 3443,
+          "path": "e2e/specs/nested-content-navigation.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-014"
+        },
+        {
+          "caseId": "CONTENT-014",
+          "variation": "admin-course-lesson-products-flushes-and-retries-before-leaving",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 3454,
+          "path": "e2e/specs/nested-content-navigation.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-014"
+        },
+        {
+          "caseId": "CONTENT-014",
+          "variation": "admin-download-group-basics-flushes-and-retries-before-leaving",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1233,
+          "path": "e2e/specs/nested-content-navigation.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-014"
+        },
+        {
+          "caseId": "CONTENT-014",
+          "variation": "admin-download-group-products-flushes-and-retries-before-leaving",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1219,
+          "path": "e2e/specs/nested-content-navigation.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-014"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "c6f433a6caf6",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "CONTENT-009"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1428,
+          "backendMs": 7296,
+          "frontendMs": 25276,
+          "setupMs": 26850,
+          "testsMs": 15233,
+          "cleanupMs": 794,
+          "wallMs": 42878
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "CONTENT-009",
+          "variation": "owner-lesson-rename-description-and-order-survive-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 6790,
+          "path": "e2e/specs/course-lesson-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-009"
+        },
+        {
+          "caseId": "CONTENT-009",
+          "variation": "admin-lesson-rename-description-and-order-survive-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 6493,
+          "path": "e2e/specs/course-lesson-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-009"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "ffd08b3e1be0",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "CONTENT-012"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1352,
+          "backendMs": 7703,
+          "frontendMs": 25361,
+          "setupMs": 26914,
+          "testsMs": 14448,
+          "cleanupMs": 793,
+          "wallMs": 42156
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "CONTENT-012",
+          "variation": "owner-formatted-article-persists-and-renders-to-enrolled-buyer",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 6412,
+          "path": "e2e/specs/course-article-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-012"
+        },
+        {
+          "caseId": "CONTENT-012",
+          "variation": "admin-formatted-article-persists-and-renders-to-enrolled-buyer",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 6140,
+          "path": "e2e/specs/course-article-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-012"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "e64935c746f2",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "CONTENT-013"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1358,
+          "backendMs": 7494,
+          "frontendMs": 25172,
+          "setupMs": 26672,
+          "testsMs": 14013,
+          "cleanupMs": 793,
+          "wallMs": 41478
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "CONTENT-013",
+          "variation": "owner-video-selection-saves-marker-without-binary-delivery",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 6287,
+          "path": "e2e/specs/course-video-selection.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-013"
+        },
+        {
+          "caseId": "CONTENT-013",
+          "variation": "admin-video-selection-saves-marker-without-binary-delivery",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 5849,
+          "path": "e2e/specs/course-video-selection.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-013"
+        }
+      ]
+    }
+  ]
+}

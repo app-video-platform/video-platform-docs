@@ -1,0 +1,233 @@
+{
+  "tool": "Jest",
+  "results": [
+    {
+      "path": "src/domains/app/features/product-form/product-media/product-media-section.component.test.tsx",
+      "name": "<ProductMediaSection /> renders the current thumbnail",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/product-media/product-media-section.component.test.tsx",
+      "name": "<ProductMediaSection /> uploads or replaces the thumbnail",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/product-media/product-media-section.component.test.tsx",
+      "name": "<ProductMediaSection /> removes the thumbnail",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/product-media/product-media-section.component.test.tsx",
+      "name": "<ProductMediaSection /> shows gallery empty state and adds an image",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/product-media/product-media-section.component.test.tsx",
+      "name": "<ProductMediaSection /> allows retrying the same gallery file after an upload failure",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/product-media/product-media-section.component.test.tsx",
+      "name": "<ProductMediaSection /> allows the exact same file to be uploaded after its saved image is removed",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/product-media/product-media-section.component.test.tsx",
+      "name": "<ProductMediaSection /> keeps a gallery image and its duplicate protection when deletion fails",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/product-media/product-media-section.component.test.tsx",
+      "name": "<ProductMediaSection /> prevents a repeated identical selection from starting a concurrent gallery upload",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/product-media/product-media-section.component.test.tsx",
+      "name": "<ProductMediaSection /> reorders and removes gallery images",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/product-media/product-media-section.component.test.tsx",
+      "name": "<ProductMediaSection /> uploads and removes a Product promo video",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/product-media/product-media-section.component.test.tsx",
+      "name": "<ProductMediaSection /> keeps errors inline when upload fails",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/product-media/product-media-section.component.test.tsx",
+      "name": "<ProductMediaSection /> rejects unsupported Product image formats before upload",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/product-media/product-media-section.component.test.tsx",
+      "name": "<ProductMediaSection /> rejects an image with a missing MIME type before making the media request",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/product-media/product-media-section.component.test.tsx",
+      "name": "<ProductMediaSection /> rejects Product images over 10 MB before upload",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/product-media/product-media-section.component.test.tsx",
+      "name": "<ProductMediaSection /> rejects gallery selections that exceed 20 total images",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/product-media/product-media-section.component.test.tsx",
+      "name": "<ProductMediaSection /> accepts video/mp4 at exactly 100 MiB and rejects one byte more",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/product-media/product-media-section.component.test.tsx",
+      "name": "<ProductMediaSection /> accepts video/webm at exactly 100 MiB and rejects one byte more",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/product-media/product-media-section.component.test.tsx",
+      "name": "<ProductMediaSection /> rejects unsupported and oversized promo videos before upload",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/editors/section-editor/section-editor.test.tsx",
+      "name": "<SectionEditor /> removes a new (unsaved) section after confirmation",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/editors/section-editor/section-editor.test.tsx",
+      "name": "<SectionEditor /> requests confirmed removal for an existing section without dispatching section deletion itself",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/editors/section-editor/section-editor.test.tsx",
+      "name": "<SectionEditor /> merges uploaded files against the latest section state when uploads resolve out of order",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/editors/section-editor/section-editor.test.tsx",
+      "name": "<SectionEditor /> deduplicates the same Download selection until the editor remounts",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/editors/section-editor/section-editor.test.tsx",
+      "name": "<SectionEditor /> clears the failed file upload alert after its confirmed retry succeeds",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/editors/section-editor/section-editor.test.tsx",
+      "name": "<SectionEditor /> does not let an older success clear a newer file upload failure",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/editors/section-editor/section-editor.test.tsx",
+      "name": "<SectionEditor /> allows re-uploading the same file after it has been removed",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/shared/ui/uppy-file-uploader/uppy-file-uploader.test.tsx",
+      "name": "UppyFileUploader component renders the Dashboard component with the correct props",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/shared/ui/uppy-file-uploader/uppy-file-uploader.test.tsx",
+      "name": "UppyFileUploader component uses XHR upload by default",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/shared/ui/uppy-file-uploader/uppy-file-uploader.test.tsx",
+      "name": "UppyFileUploader component does not use XHR upload in selection-only mode",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/shared/ui/uppy-file-uploader/uppy-file-uploader.test.tsx",
+      "name": "UppyFileUploader component registers event listeners for file-added and file-removed",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/shared/ui/uppy-file-uploader/uppy-file-uploader.test.tsx",
+      "name": "UppyFileUploader component calls onFilesChange when a file is added",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/shared/ui/uppy-file-uploader/uppy-file-uploader.test.tsx",
+      "name": "UppyFileUploader component calls onFilesChange when a file is removed",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/shared/ui/uppy-file-uploader/uppy-file-uploader.test.tsx",
+      "name": "UppyFileUploader component keeps one Uppy instance across rerenders and calls the latest callback",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/shared/ui/uppy-file-uploader/uppy-file-uploader.test.tsx",
+      "name": "UppyFileUploader component detaches selection listeners before destroying the instance on unmount",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/products/product-media-transport.test.ts",
+      "name": "Product media raw-file transport sends {} and preserves the raw File body",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/products/product-media-transport.test.ts",
+      "name": "Product media raw-file transport sends {} and preserves the raw File body",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/products/product-media-transport.test.ts",
+      "name": "Product media raw-file transport sends {} and preserves the raw File body",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/products/product-media-transport.test.ts",
+      "name": "Product media raw-file transport sends {} and preserves the raw File body",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/products/product-media-transport.test.ts",
+      "name": "Product media raw-file transport keeps JSON Content-Type for JSON requests",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "03708302d6d7",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "SEC-014",
+          "http-only": true
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": false,
+        "stages": {
+          "databaseMs": 1394,
+          "frontendMs": 0,
+          "backendMs": 6924,
+          "setupMs": 8461,
+          "testsMs": 2560,
+          "cleanupMs": 807,
+          "wallMs": 11829
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "SEC-014",
+          "variation": "configured-real-preflight-and-credentialed-methods",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 533,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-014 --http-only"
+        },
+        {
+          "caseId": "SEC-014",
+          "variation": "unapproved-real-preflight-and-credentialed-methods",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 180,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-014 --http-only"
+        },
+        {
+          "caseId": "SEC-014",
+          "variation": "local-development-real-preflight-and-credentialed-methods",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 170,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-014 --http-only"
+        }
+      ]
+    }
+  ]
+}

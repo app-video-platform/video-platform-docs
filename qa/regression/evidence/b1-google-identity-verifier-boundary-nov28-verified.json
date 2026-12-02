@@ -1,0 +1,83 @@
+{
+  "tool": "Maven Surefire",
+  "revision": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+  "results": [
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/smoke/AuthRoleSmokeIntegrationTest.java",
+      "name": "userCannotCreateProductButPromotedCreatorCanCreateAfterNewLogin",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed",
+      "durationMs": 636
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/smoke/AuthRoleSmokeIntegrationTest.java",
+      "name": "manualRegisterVerifyLoginProfileRefreshAndLogoutSmokeFlow",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed",
+      "durationMs": 225
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/smoke/AuthRoleSmokeIntegrationTest.java",
+      "name": "publicExploreProductAndStoreProductReadsWorkWithoutAuthentication",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed",
+      "durationMs": 317
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/smoke/AuthRoleSmokeIntegrationTest.java",
+      "name": "devRoleSwitchChangesCurrentUserRoleAndReissuesAuthCookies",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed",
+      "durationMs": 213
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/smoke/AuthRoleSmokeIntegrationTest.java",
+      "name": "googleFirstSignInCreatesUserAndProfileReturnsUserRole",
+      "environment": "local-mockmvc-h2-controlled-identity",
+      "outcome": "passed",
+      "durationMs": 125
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/security/GoogleSignInServiceTest.java",
+      "name": "handleSignIn_firstGoogleLoginFailsIfDefaultUserRoleIsMissing",
+      "environment": "local-service-simulation",
+      "outcome": "passed",
+      "durationMs": 68
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/security/GoogleSignInServiceTest.java",
+      "name": "handleSignIn_reusesExistingIdentityAndRoleOnEachSignIn(String)[1]",
+      "environment": "local-service-simulation",
+      "outcome": "passed",
+      "durationMs": 7
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/security/GoogleSignInServiceTest.java",
+      "name": "handleSignIn_reusesExistingIdentityAndRoleOnEachSignIn(String)[2]",
+      "environment": "local-service-simulation",
+      "outcome": "passed",
+      "durationMs": 2
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/security/GoogleSignInServiceTest.java",
+      "name": "handleSignIn_firstGoogleLoginCreatesEnabledUserWithDefaultUserRole",
+      "environment": "local-service-simulation",
+      "outcome": "passed",
+      "durationMs": 3
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/security/GoogleSignInServiceTest.java",
+      "name": "handleSignIn_rejectsMissingOrUnverifiedPayloadBeforeAccountLookup(boolean)[1]",
+      "environment": "local-service-simulation",
+      "outcome": "passed",
+      "durationMs": 2
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/security/GoogleSignInServiceTest.java",
+      "name": "handleSignIn_rejectsMissingOrUnverifiedPayloadBeforeAccountLookup(boolean)[2]",
+      "environment": "local-service-simulation",
+      "outcome": "passed",
+      "durationMs": 2
+    }
+  ]
+}

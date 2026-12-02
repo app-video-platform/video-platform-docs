@@ -1,0 +1,51 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "a20459e35bf0",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "ENV-004",
+          "http-only": true
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": false,
+        "stages": {
+          "databaseMs": 1184,
+          "frontendMs": 0,
+          "backendMs": 8084,
+          "setupMs": 9394,
+          "testsMs": 2397,
+          "cleanupMs": 781,
+          "wallMs": 12573
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "ENV-004",
+          "variation": "explicit-docs-profile-requires-basic-auth-separate-from-app-session",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 1045,
+          "path": "e2e/specs/environment-journeys.spec.ts",
+          "rerun": "npm run qa:local -- --case ENV-004 --http-only"
+        }
+      ]
+    }
+  ]
+}

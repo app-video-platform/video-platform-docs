@@ -1,0 +1,272 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "27f3b4cfe850",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "CART-001"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1473,
+          "storageMs": 2477,
+          "backendMs": 7725,
+          "frontendMs": 26611,
+          "setupMs": 30723,
+          "testsMs": 13417,
+          "cleanupMs": 837,
+          "wallMs": 44977
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "CART-001",
+          "variation": "public-summary-satisfies-cart-ingress",
+          "environment": "local-postgresql-http",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 657,
+          "failedStep": "Accept the Product summary as a Cart entry",
+          "issue": "QA-002",
+          "path": "e2e/specs/cart-enrollment.spec.ts",
+          "assertionLine": 33,
+          "rerun": "npm run qa:local -- --case CART-001"
+        },
+        {
+          "caseId": "CART-001",
+          "variation": "guest-real-detail-adds-and-free-explore-add-preserve-cart-total",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1753,
+          "failedStep": "Explore adds the free Product once without changing the total",
+          "issue": "QA-002",
+          "path": "e2e/specs/cart-enrollment.spec.ts",
+          "assertionLine": 103,
+          "rerun": "npm run qa:local -- --case CART-001"
+        },
+        {
+          "caseId": "CART-001",
+          "variation": "user-real-detail-adds-and-free-explore-add-preserve-cart-total",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1776,
+          "failedStep": "Explore adds the free Product once without changing the total",
+          "issue": "QA-002",
+          "path": "e2e/specs/cart-enrollment.spec.ts",
+          "assertionLine": 103,
+          "rerun": "npm run qa:local -- --case CART-001"
+        },
+        {
+          "caseId": "CART-001",
+          "variation": "creator-real-detail-adds-and-free-explore-add-preserve-cart-total",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1749,
+          "failedStep": "Explore adds the free Product once without changing the total",
+          "issue": "QA-002",
+          "path": "e2e/specs/cart-enrollment.spec.ts",
+          "assertionLine": 103,
+          "rerun": "npm run qa:local -- --case CART-001"
+        },
+        {
+          "caseId": "CART-001",
+          "variation": "user-hydration-deduplicates-recalculates-total-and-removes-every-index",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1514,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-001"
+        },
+        {
+          "caseId": "CART-001",
+          "variation": "creator-hydration-deduplicates-recalculates-total-and-removes-every-index",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1401,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-001"
+        },
+        {
+          "caseId": "CART-001",
+          "variation": "admin-hydration-deduplicates-recalculates-total-and-removes-every-index",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1412,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-001"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "fbf722f6a44a",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "CART-005"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1420,
+          "storageMs": 2486,
+          "backendMs": 7523,
+          "frontendMs": 26087,
+          "setupMs": 30185,
+          "testsMs": 21614,
+          "cleanupMs": 835,
+          "wallMs": 52635
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "CART-005",
+          "variation": "guest-local-storage-property-denial-keeps-collection-actions-in-memory",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 2211,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-005"
+        },
+        {
+          "caseId": "CART-005",
+          "variation": "user-malformed-json-collections-recover-or-continue-in-memory",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1561,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-005"
+        },
+        {
+          "caseId": "CART-005",
+          "variation": "user-wrong-shape-collections-recover-or-continue-in-memory",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1641,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-005"
+        },
+        {
+          "caseId": "CART-005",
+          "variation": "user-read-denied-collections-recover-or-continue-in-memory",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1304,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-005"
+        },
+        {
+          "caseId": "CART-005",
+          "variation": "user-write-denied-collections-recover-or-continue-in-memory",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1221,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-005"
+        },
+        {
+          "caseId": "CART-005",
+          "variation": "creator-malformed-json-collections-recover-or-continue-in-memory",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1501,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-005"
+        },
+        {
+          "caseId": "CART-005",
+          "variation": "creator-wrong-shape-collections-recover-or-continue-in-memory",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1489,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-005"
+        },
+        {
+          "caseId": "CART-005",
+          "variation": "creator-read-denied-collections-recover-or-continue-in-memory",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1257,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-005"
+        },
+        {
+          "caseId": "CART-005",
+          "variation": "creator-write-denied-collections-recover-or-continue-in-memory",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1224,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-005"
+        },
+        {
+          "caseId": "CART-005",
+          "variation": "admin-malformed-json-collections-recover-or-continue-in-memory",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1484,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-005"
+        },
+        {
+          "caseId": "CART-005",
+          "variation": "admin-wrong-shape-collections-recover-or-continue-in-memory",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1486,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-005"
+        },
+        {
+          "caseId": "CART-005",
+          "variation": "admin-read-denied-collections-recover-or-continue-in-memory",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1270,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-005"
+        },
+        {
+          "caseId": "CART-005",
+          "variation": "admin-write-denied-collections-recover-or-continue-in-memory",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1230,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-005"
+        }
+      ]
+    }
+  ]
+}

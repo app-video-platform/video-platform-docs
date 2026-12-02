@@ -1,0 +1,596 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "a52f0d119dea",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "CONS-002"
+        },
+        "commerce": "disabled",
+        "uiMode": "production",
+        "stages": {
+          "databaseMs": 1058,
+          "backendMs": 5702,
+          "frontendMs": 19469,
+          "setupMs": 20642,
+          "testsMs": 8633,
+          "cleanupMs": 774,
+          "wallMs": 30050
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "CONS-002",
+          "variation": "owner-weekly-ranges-enable-edit-remove-and-disable-persist",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3685,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-002"
+        },
+        {
+          "caseId": "CONS-002",
+          "variation": "admin-weekly-ranges-enable-edit-remove-and-disable-persist",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3445,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-002"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "846e3beef4f3",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "CONS-001"
+        },
+        "commerce": "disabled",
+        "uiMode": "production",
+        "stages": {
+          "databaseMs": 1071,
+          "backendMs": 5500,
+          "frontendMs": 19110,
+          "setupMs": 20289,
+          "testsMs": 95754,
+          "cleanupMs": 772,
+          "wallMs": 116816
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-30-minutes-zoom-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2077,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-30-minutes-google_meet-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1819,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-30-minutes-phone-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1819,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-30-minutes-other-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1156,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-45-minutes-zoom-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1824,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-45-minutes-google_meet-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1796,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-45-minutes-phone-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1794,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-45-minutes-other-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1778,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-50-minutes-zoom-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1139,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-50-minutes-google_meet-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1780,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-50-minutes-phone-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1776,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-50-minutes-other-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1798,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-60-minutes-zoom-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1782,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-60-minutes-google_meet-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1777,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-60-minutes-phone-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1122,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-60-minutes-other-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1781,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-75-minutes-zoom-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1779,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-75-minutes-google_meet-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1772,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-75-minutes-phone-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1771,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-75-minutes-other-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1775,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-90-minutes-zoom-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1799,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-90-minutes-google_meet-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1772,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-90-minutes-phone-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1148,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-90-minutes-other-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1785,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-120-minutes-zoom-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1780,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-120-minutes-google_meet-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1779,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-120-minutes-phone-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1762,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "owner-120-minutes-other-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1780,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-30-minutes-zoom-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1772,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-30-minutes-google_meet-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1780,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-30-minutes-phone-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1121,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-30-minutes-other-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1773,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-45-minutes-zoom-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1778,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-45-minutes-google_meet-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1787,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-45-minutes-phone-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1772,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-45-minutes-other-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1771,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-50-minutes-zoom-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1779,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-50-minutes-google_meet-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1772,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-50-minutes-phone-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1129,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-50-minutes-other-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1781,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-60-minutes-zoom-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1770,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-60-minutes-google_meet-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1763,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-60-minutes-phone-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1763,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-60-minutes-other-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1797,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-75-minutes-zoom-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1779,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-75-minutes-google_meet-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1113,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-75-minutes-phone-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1773,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-75-minutes-other-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1771,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-90-minutes-zoom-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1780,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-90-minutes-google_meet-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1788,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-90-minutes-phone-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1122,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-90-minutes-other-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1803,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-120-minutes-zoom-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1771,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-120-minutes-google_meet-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1780,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-120-minutes-phone-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1113,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        },
+        {
+          "caseId": "CONS-001",
+          "variation": "admin-120-minutes-other-metadata-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1770,
+          "path": "e2e/specs/consultation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CONS-001"
+        }
+      ]
+    }
+  ]
+}

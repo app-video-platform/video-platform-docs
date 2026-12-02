@@ -1,0 +1,80 @@
+{
+  "note": "The four Product types run across six role/access states. Membership exercises supported Draft state. Checkout for the active Consultation holder uses only the fake local gateway.",
+  "runs": [
+    {
+      "run": {
+        "runId": "f8f8ecb772ba",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "PAPI-009",
+          "http-only": true
+        },
+        "commerce": "fake-auto-success",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": false,
+        "stages": {
+          "databaseMs": 1416,
+          "storageMs": 2425,
+          "frontendMs": 0,
+          "backendMs": 7295,
+          "setupMs": 11472,
+          "testsMs": 8590,
+          "cleanupMs": 967,
+          "wallMs": 21031
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "PAPI-009",
+          "variation": "course-typed-canonical-parity-through-visibility-and-access-matrix",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 1603,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-009 --http-only"
+        },
+        {
+          "caseId": "PAPI-009",
+          "variation": "download-typed-canonical-parity-through-visibility-and-access-matrix",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 2413,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-009 --http-only"
+        },
+        {
+          "caseId": "PAPI-009",
+          "variation": "consultation-typed-canonical-parity-through-visibility-and-access-matrix",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 1291,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-009 --http-only"
+        },
+        {
+          "caseId": "PAPI-009",
+          "variation": "membership-typed-canonical-parity-through-visibility-and-access-matrix",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 1480,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-009 --http-only"
+        }
+      ]
+    }
+  ]
+}

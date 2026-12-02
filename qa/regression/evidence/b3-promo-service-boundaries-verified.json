@@ -1,0 +1,65 @@
+{
+  "tool": "Maven Surefire",
+  "results": [
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/ProductMediaServiceTest.java",
+      "name": "storagePermissionFailureCannotCreateReadyMetadataOrReplaceThumbnail",
+      "environment": "local-backend-service-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/ProductMediaServiceTest.java",
+      "name": "galleryUploadStreamsToOwnerScopedKeyAndReturnsReadyMetadata",
+      "environment": "local-backend-service-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/ProductMediaServiceTest.java",
+      "name": "reorderRequiresCompleteDuplicateFreeSet",
+      "environment": "local-backend-service-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/ProductMediaServiceTest.java",
+      "name": "thumbnailsAndPromoVideosUseThePublicPresentationUploadPath",
+      "environment": "local-backend-service-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/ProductMediaServiceTest.java",
+      "name": "invalidTypeSizeAndGalleryLimitAreRejectedBeforeUpload",
+      "environment": "local-backend-service-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/ProductMediaServiceTest.java",
+      "name": "promoVideoRejectsUnsupportedMimeTypeWithoutStorageOrMetadata",
+      "environment": "local-backend-service-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/ProductMediaServiceTest.java",
+      "name": "promoVideoAcceptsExactMaxAndRejectsOutOfRangeWithoutStorageOrMetadata(String)[1]",
+      "environment": "local-backend-service-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/ProductMediaServiceTest.java",
+      "name": "promoVideoAcceptsExactMaxAndRejectsOutOfRangeWithoutStorageOrMetadata(String)[2]",
+      "environment": "local-backend-service-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/ProductMediaServiceTest.java",
+      "name": "cleanupRemovesDatabaseReferencesEvenWhenObjectDeletionFails",
+      "environment": "local-backend-service-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/product/ProductMediaServiceTest.java",
+      "name": "bulkCleanupRequiresOwnershipBeforeReadingMediaOrDeletingObjects",
+      "environment": "local-backend-service-simulation",
+      "outcome": "passed"
+    }
+  ]
+}

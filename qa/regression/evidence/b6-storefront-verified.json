@@ -1,0 +1,297 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "0017848ae34e",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "batch": "B6"
+        },
+        "commerce": "disabled",
+        "uiMode": "production",
+        "stages": {
+          "databaseMs": 1056,
+          "backendMs": 5701,
+          "frontendMs": 19737,
+          "setupMs": 20912,
+          "testsMs": 21670,
+          "cleanupMs": 773,
+          "wallMs": 43356
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "STORE-001",
+          "variation": "public-storefront-only-published-product-and-public-profile",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 334,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-001"
+        },
+        {
+          "caseId": "STORE-002",
+          "variation": "public-catalog-uses-configured-then-newest-order",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 526,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-002"
+        },
+        {
+          "caseId": "STORE-003",
+          "variation": "guest-featured-falls-back-after-hide-and-delete",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1287,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-003"
+        },
+        {
+          "caseId": "STORE-004",
+          "variation": "guest-empty-storefront-differs-from-unavailable",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1017,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-004"
+        },
+        {
+          "caseId": "STORE-003",
+          "variation": "user-featured-falls-back-after-hide-and-delete",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1643,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-003"
+        },
+        {
+          "caseId": "STORE-004",
+          "variation": "user-empty-storefront-differs-from-unavailable",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1433,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-004"
+        },
+        {
+          "caseId": "STORE-003",
+          "variation": "creator-featured-falls-back-after-hide-and-delete",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1648,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-003"
+        },
+        {
+          "caseId": "STORE-004",
+          "variation": "creator-empty-storefront-differs-from-unavailable",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1304,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-004"
+        },
+        {
+          "caseId": "STORE-003",
+          "variation": "admin-featured-falls-back-after-hide-and-delete",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1628,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-003"
+        },
+        {
+          "caseId": "STORE-004",
+          "variation": "admin-empty-storefront-differs-from-unavailable",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1398,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-004"
+        },
+        {
+          "caseId": "STORE-006",
+          "variation": "reading-builder-defaults-does-not-create-configuration",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 381,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-006"
+        },
+        {
+          "caseId": "STORE-014",
+          "variation": "storefront-config-is-creator-only-and-caller-scoped",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 744,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-014"
+        },
+        {
+          "caseId": "STORE-015",
+          "variation": "config-full-replacement-publishes-order-and-theme",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 138,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-015"
+        },
+        {
+          "caseId": "STORE-016",
+          "variation": "duplicate-and-foreign-order-do-not-change-config",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 219,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-016"
+        },
+        {
+          "caseId": "LAND-001",
+          "variation": "landing-defaults-do-not-persist-a-row",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 161,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-001"
+        },
+        {
+          "caseId": "LAND-004",
+          "variation": "course-description-limit-preserves-saved-value",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 94,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-004"
+        },
+        {
+          "caseId": "LAND-004",
+          "variation": "download-description-limit-preserves-saved-value",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 93,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-004"
+        },
+        {
+          "caseId": "LAND-004",
+          "variation": "consultation-description-limit-preserves-saved-value",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 93,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-004"
+        },
+        {
+          "caseId": "LAND-004",
+          "variation": "membership-description-limit-preserves-saved-value",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 89,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-004"
+        },
+        {
+          "caseId": "LAND-005",
+          "variation": "invalid-section-permutations-preserve-config",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 117,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-005"
+        },
+        {
+          "caseId": "LAND-006",
+          "variation": "public-config-follows-product-lifecycle",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 101,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-006"
+        },
+        {
+          "caseId": "LAND-007",
+          "variation": "landing-manager-role-and-owner-gates",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 387,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-007"
+        },
+        {
+          "caseId": "DISC-009",
+          "variation": "guest-match-and-pagination",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 656,
+          "failedStep": "Verify pagination metadata and Next on the first page",
+          "observations": {
+            "pagination-metadata": "[[20,1,1],[40,2,1],[43,3,1]]"
+          },
+          "issue": "BUG-013",
+          "path": "e2e/specs/pagination.spec.ts",
+          "assertionLine": 70,
+          "rerun": "npm run qa:local -- --case DISC-009"
+        },
+        {
+          "caseId": "DISC-009",
+          "variation": "user-match-and-pagination",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 995,
+          "failedStep": "Verify pagination metadata and Next on the first page",
+          "observations": {
+            "pagination-metadata": "[[20,1,1],[40,2,1],[43,3,1]]"
+          },
+          "issue": "BUG-013",
+          "path": "e2e/specs/pagination.spec.ts",
+          "assertionLine": 70,
+          "rerun": "npm run qa:local -- --case DISC-009"
+        },
+        {
+          "caseId": "DISC-009",
+          "variation": "creator-match-and-pagination",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 996,
+          "failedStep": "Verify pagination metadata and Next on the first page",
+          "observations": {
+            "pagination-metadata": "[[20,1,1],[40,2,1],[43,3,1]]"
+          },
+          "issue": "BUG-013",
+          "path": "e2e/specs/pagination.spec.ts",
+          "assertionLine": 70,
+          "rerun": "npm run qa:local -- --case DISC-009"
+        },
+        {
+          "caseId": "DISC-009",
+          "variation": "admin-match-and-pagination",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 989,
+          "failedStep": "Verify pagination metadata and Next on the first page",
+          "observations": {
+            "pagination-metadata": "[[20,1,1],[40,2,1],[43,3,1]]"
+          },
+          "issue": "BUG-013",
+          "path": "e2e/specs/pagination.spec.ts",
+          "assertionLine": 70,
+          "rerun": "npm run qa:local -- --case DISC-009"
+        }
+      ]
+    }
+  ]
+}

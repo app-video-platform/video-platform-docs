@@ -1,0 +1,459 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "d1ecaf8dcd94",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "NAV-001"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1475,
+          "storageMs": 4090,
+          "backendMs": 10760,
+          "frontendMs": 34203,
+          "setupMs": 39955,
+          "testsMs": 50957,
+          "cleanupMs": 839,
+          "wallMs": 91753
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "NAV-001",
+          "variation": "guest-public-search-direct-and-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1117,
+          "path": "e2e/specs/public-route-matrix.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-001"
+        },
+        {
+          "caseId": "NAV-001",
+          "variation": "guest-public-storefront-direct-and-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 853,
+          "path": "e2e/specs/public-route-matrix.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-001"
+        },
+        {
+          "caseId": "NAV-001",
+          "variation": "user-public-search-direct-and-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1173,
+          "path": "e2e/specs/public-route-matrix.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-001"
+        },
+        {
+          "caseId": "NAV-001",
+          "variation": "user-public-storefront-direct-and-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1261,
+          "path": "e2e/specs/public-route-matrix.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-001"
+        },
+        {
+          "caseId": "NAV-001",
+          "variation": "creator-public-search-direct-and-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1176,
+          "path": "e2e/specs/public-route-matrix.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-001"
+        },
+        {
+          "caseId": "NAV-001",
+          "variation": "creator-public-storefront-direct-and-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1127,
+          "path": "e2e/specs/public-route-matrix.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-001"
+        },
+        {
+          "caseId": "NAV-001",
+          "variation": "admin-public-search-direct-and-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1105,
+          "path": "e2e/specs/public-route-matrix.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-001"
+        },
+        {
+          "caseId": "NAV-001",
+          "variation": "admin-public-storefront-direct-and-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1088,
+          "path": "e2e/specs/public-route-matrix.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-001"
+        },
+        {
+          "caseId": "NAV-001",
+          "variation": "guest-public-explore-direct-and-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1047,
+          "observations": {
+            "public-explore-render": "1,0,1,0"
+          },
+          "path": "e2e/specs/public-route-matrix.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-001"
+        },
+        {
+          "caseId": "NAV-001",
+          "variation": "guest-course-canonical-public-product-direct-and-reload",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1104,
+          "failedStep": "Published Product stays visible after direct entry and reload",
+          "issue": "QA-007",
+          "path": "e2e/specs/public-route-matrix.spec.ts",
+          "assertionLine": 136,
+          "rerun": "npm run qa:local -- --case NAV-001"
+        },
+        {
+          "caseId": "NAV-001",
+          "variation": "guest-course-typed-public-product-direct-and-reload",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1068,
+          "failedStep": "Published Product stays visible after direct entry and reload",
+          "issue": "QA-007",
+          "path": "e2e/specs/public-route-matrix.spec.ts",
+          "assertionLine": 136,
+          "rerun": "npm run qa:local -- --case NAV-001"
+        },
+        {
+          "caseId": "NAV-001",
+          "variation": "guest-download-canonical-public-product-direct-and-reload",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1388,
+          "failedStep": "Published Product stays visible after direct entry and reload",
+          "issue": "QA-007",
+          "path": "e2e/specs/public-route-matrix.spec.ts",
+          "assertionLine": 136,
+          "rerun": "npm run qa:local -- --case NAV-001"
+        },
+        {
+          "caseId": "NAV-001",
+          "variation": "guest-download-typed-public-product-direct-and-reload",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1160,
+          "failedStep": "Published Product stays visible after direct entry and reload",
+          "issue": "QA-007",
+          "path": "e2e/specs/public-route-matrix.spec.ts",
+          "assertionLine": 136,
+          "rerun": "npm run qa:local -- --case NAV-001"
+        },
+        {
+          "caseId": "NAV-001",
+          "variation": "guest-consultation-canonical-public-product-direct-and-reload",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1075,
+          "failedStep": "Published Product stays visible after direct entry and reload",
+          "issue": "QA-007",
+          "path": "e2e/specs/public-route-matrix.spec.ts",
+          "assertionLine": 136,
+          "rerun": "npm run qa:local -- --case NAV-001"
+        },
+        {
+          "caseId": "NAV-001",
+          "variation": "guest-consultation-typed-public-product-direct-and-reload",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1039,
+          "failedStep": "Published Product stays visible after direct entry and reload",
+          "issue": "QA-007",
+          "path": "e2e/specs/public-route-matrix.spec.ts",
+          "assertionLine": 136,
+          "rerun": "npm run qa:local -- --case NAV-001"
+        },
+        {
+          "caseId": "NAV-001",
+          "variation": "user-public-explore-direct-and-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1367,
+          "failedStep": "Published Explore card renders after direct entry and reload",
+          "observations": {
+            "public-explore-render": "0,1,0,1"
+          },
+          "issue": "QA-005",
+          "path": "e2e/specs/public-route-matrix.spec.ts",
+          "assertionLine": 69,
+          "rerun": "npm run qa:local -- --case NAV-001"
+        },
+        {
+          "caseId": "NAV-001",
+          "variation": "user-course-canonical-public-product-direct-and-reload",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1497,
+          "failedStep": "Published Product stays visible after direct entry and reload",
+          "issue": "QA-007",
+          "path": "e2e/specs/public-route-matrix.spec.ts",
+          "assertionLine": 136,
+          "rerun": "npm run qa:local -- --case NAV-001"
+        },
+        {
+          "caseId": "NAV-001",
+          "variation": "user-course-typed-public-product-direct-and-reload",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1476,
+          "failedStep": "Published Product stays visible after direct entry and reload",
+          "issue": "QA-007",
+          "path": "e2e/specs/public-route-matrix.spec.ts",
+          "assertionLine": 136,
+          "rerun": "npm run qa:local -- --case NAV-001"
+        },
+        {
+          "caseId": "NAV-001",
+          "variation": "user-download-canonical-public-product-direct-and-reload",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1527,
+          "failedStep": "Published Product stays visible after direct entry and reload",
+          "issue": "QA-007",
+          "path": "e2e/specs/public-route-matrix.spec.ts",
+          "assertionLine": 136,
+          "rerun": "npm run qa:local -- --case NAV-001"
+        },
+        {
+          "caseId": "NAV-001",
+          "variation": "user-download-typed-public-product-direct-and-reload",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1507,
+          "failedStep": "Published Product stays visible after direct entry and reload",
+          "issue": "QA-007",
+          "path": "e2e/specs/public-route-matrix.spec.ts",
+          "assertionLine": 136,
+          "rerun": "npm run qa:local -- --case NAV-001"
+        },
+        {
+          "caseId": "NAV-001",
+          "variation": "user-consultation-canonical-public-product-direct-and-reload",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1471,
+          "failedStep": "Published Product stays visible after direct entry and reload",
+          "issue": "QA-007",
+          "path": "e2e/specs/public-route-matrix.spec.ts",
+          "assertionLine": 136,
+          "rerun": "npm run qa:local -- --case NAV-001"
+        },
+        {
+          "caseId": "NAV-001",
+          "variation": "user-consultation-typed-public-product-direct-and-reload",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1457,
+          "failedStep": "Published Product stays visible after direct entry and reload",
+          "issue": "QA-007",
+          "path": "e2e/specs/public-route-matrix.spec.ts",
+          "assertionLine": 136,
+          "rerun": "npm run qa:local -- --case NAV-001"
+        },
+        {
+          "caseId": "NAV-001",
+          "variation": "creator-public-explore-direct-and-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1347,
+          "failedStep": "Published Explore card renders after direct entry and reload",
+          "observations": {
+            "public-explore-render": "0,1,0,1"
+          },
+          "issue": "QA-005",
+          "path": "e2e/specs/public-route-matrix.spec.ts",
+          "assertionLine": 69,
+          "rerun": "npm run qa:local -- --case NAV-001"
+        },
+        {
+          "caseId": "NAV-001",
+          "variation": "creator-course-canonical-public-product-direct-and-reload",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1470,
+          "failedStep": "Published Product stays visible after direct entry and reload",
+          "issue": "QA-007",
+          "path": "e2e/specs/public-route-matrix.spec.ts",
+          "assertionLine": 136,
+          "rerun": "npm run qa:local -- --case NAV-001"
+        },
+        {
+          "caseId": "NAV-001",
+          "variation": "creator-course-typed-public-product-direct-and-reload",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1478,
+          "failedStep": "Published Product stays visible after direct entry and reload",
+          "issue": "QA-007",
+          "path": "e2e/specs/public-route-matrix.spec.ts",
+          "assertionLine": 136,
+          "rerun": "npm run qa:local -- --case NAV-001"
+        },
+        {
+          "caseId": "NAV-001",
+          "variation": "creator-download-canonical-public-product-direct-and-reload",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1513,
+          "failedStep": "Published Product stays visible after direct entry and reload",
+          "issue": "QA-007",
+          "path": "e2e/specs/public-route-matrix.spec.ts",
+          "assertionLine": 136,
+          "rerun": "npm run qa:local -- --case NAV-001"
+        },
+        {
+          "caseId": "NAV-001",
+          "variation": "creator-download-typed-public-product-direct-and-reload",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1494,
+          "failedStep": "Published Product stays visible after direct entry and reload",
+          "issue": "QA-007",
+          "path": "e2e/specs/public-route-matrix.spec.ts",
+          "assertionLine": 136,
+          "rerun": "npm run qa:local -- --case NAV-001"
+        },
+        {
+          "caseId": "NAV-001",
+          "variation": "creator-consultation-canonical-public-product-direct-and-reload",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1469,
+          "failedStep": "Published Product stays visible after direct entry and reload",
+          "issue": "QA-007",
+          "path": "e2e/specs/public-route-matrix.spec.ts",
+          "assertionLine": 136,
+          "rerun": "npm run qa:local -- --case NAV-001"
+        },
+        {
+          "caseId": "NAV-001",
+          "variation": "creator-consultation-typed-public-product-direct-and-reload",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1443,
+          "failedStep": "Published Product stays visible after direct entry and reload",
+          "issue": "QA-007",
+          "path": "e2e/specs/public-route-matrix.spec.ts",
+          "assertionLine": 136,
+          "rerun": "npm run qa:local -- --case NAV-001"
+        },
+        {
+          "caseId": "NAV-001",
+          "variation": "admin-public-explore-direct-and-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1365,
+          "failedStep": "Published Explore card renders after direct entry and reload",
+          "observations": {
+            "public-explore-render": "1,0,0,1"
+          },
+          "issue": "QA-005",
+          "path": "e2e/specs/public-route-matrix.spec.ts",
+          "assertionLine": 69,
+          "rerun": "npm run qa:local -- --case NAV-001"
+        },
+        {
+          "caseId": "NAV-001",
+          "variation": "admin-course-canonical-public-product-direct-and-reload",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1470,
+          "failedStep": "Published Product stays visible after direct entry and reload",
+          "issue": "QA-007",
+          "path": "e2e/specs/public-route-matrix.spec.ts",
+          "assertionLine": 136,
+          "rerun": "npm run qa:local -- --case NAV-001"
+        },
+        {
+          "caseId": "NAV-001",
+          "variation": "admin-course-typed-public-product-direct-and-reload",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1450,
+          "failedStep": "Published Product stays visible after direct entry and reload",
+          "issue": "QA-007",
+          "path": "e2e/specs/public-route-matrix.spec.ts",
+          "assertionLine": 136,
+          "rerun": "npm run qa:local -- --case NAV-001"
+        },
+        {
+          "caseId": "NAV-001",
+          "variation": "admin-download-canonical-public-product-direct-and-reload",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1480,
+          "failedStep": "Published Product stays visible after direct entry and reload",
+          "issue": "QA-007",
+          "path": "e2e/specs/public-route-matrix.spec.ts",
+          "assertionLine": 136,
+          "rerun": "npm run qa:local -- --case NAV-001"
+        },
+        {
+          "caseId": "NAV-001",
+          "variation": "admin-download-typed-public-product-direct-and-reload",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1484,
+          "failedStep": "Published Product stays visible after direct entry and reload",
+          "issue": "QA-007",
+          "path": "e2e/specs/public-route-matrix.spec.ts",
+          "assertionLine": 136,
+          "rerun": "npm run qa:local -- --case NAV-001"
+        },
+        {
+          "caseId": "NAV-001",
+          "variation": "admin-consultation-canonical-public-product-direct-and-reload",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1444,
+          "failedStep": "Published Product stays visible after direct entry and reload",
+          "issue": "QA-007",
+          "path": "e2e/specs/public-route-matrix.spec.ts",
+          "assertionLine": 136,
+          "rerun": "npm run qa:local -- --case NAV-001"
+        },
+        {
+          "caseId": "NAV-001",
+          "variation": "admin-consultation-typed-public-product-direct-and-reload",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1447,
+          "failedStep": "Published Product stays visible after direct entry and reload",
+          "issue": "QA-007",
+          "path": "e2e/specs/public-route-matrix.spec.ts",
+          "assertionLine": 136,
+          "rerun": "npm run qa:local -- --case NAV-001"
+        }
+      ]
+    }
+  ]
+}

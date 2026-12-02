@@ -1,0 +1,257 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "59a6f8f041e6",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "UX-014"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1513,
+          "backendMs": 9313,
+          "frontendMs": 30452,
+          "setupMs": 32149,
+          "testsMs": 34555,
+          "cleanupMs": 830,
+          "wallMs": 67534
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "UX-014",
+          "variation": "owner-course-workspace-keyboard-across-three-widths",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1772,
+          "path": "e2e/specs/workspace-responsive.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-014"
+        },
+        {
+          "caseId": "UX-014",
+          "variation": "owner-download-workspace-keyboard-across-three-widths",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1352,
+          "path": "e2e/specs/workspace-responsive.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-014"
+        },
+        {
+          "caseId": "UX-014",
+          "variation": "owner-consultation-workspace-keyboard-across-three-widths",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1367,
+          "path": "e2e/specs/workspace-responsive.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-014"
+        },
+        {
+          "caseId": "UX-014",
+          "variation": "owner-membership-workspace-keyboard-across-three-widths",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1328,
+          "path": "e2e/specs/workspace-responsive.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-014"
+        },
+        {
+          "caseId": "UX-014",
+          "variation": "admin-course-workspace-keyboard-across-three-widths",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1314,
+          "path": "e2e/specs/workspace-responsive.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-014"
+        },
+        {
+          "caseId": "UX-014",
+          "variation": "admin-download-workspace-keyboard-across-three-widths",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1289,
+          "path": "e2e/specs/workspace-responsive.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-014"
+        },
+        {
+          "caseId": "UX-014",
+          "variation": "admin-consultation-workspace-keyboard-across-three-widths",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1299,
+          "path": "e2e/specs/workspace-responsive.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-014"
+        },
+        {
+          "caseId": "UX-014",
+          "variation": "admin-membership-workspace-keyboard-across-three-widths",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1320,
+          "path": "e2e/specs/workspace-responsive.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-014"
+        },
+        {
+          "caseId": "UX-014",
+          "variation": "owner-course-nested-create-and-reorder-at-375px",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1296,
+          "path": "e2e/specs/workspace-responsive.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-014"
+        },
+        {
+          "caseId": "UX-014",
+          "variation": "owner-course-nested-create-and-reorder-at-768px",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1291,
+          "path": "e2e/specs/workspace-responsive.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-014"
+        },
+        {
+          "caseId": "UX-014",
+          "variation": "owner-course-nested-create-and-reorder-at-1440px",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1306,
+          "path": "e2e/specs/workspace-responsive.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-014"
+        },
+        {
+          "caseId": "UX-014",
+          "variation": "owner-download-nested-create-and-reorder-at-375px",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1219,
+          "path": "e2e/specs/workspace-responsive.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-014"
+        },
+        {
+          "caseId": "UX-014",
+          "variation": "owner-download-nested-create-and-reorder-at-768px",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1214,
+          "path": "e2e/specs/workspace-responsive.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-014"
+        },
+        {
+          "caseId": "UX-014",
+          "variation": "owner-download-nested-create-and-reorder-at-1440px",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1311,
+          "path": "e2e/specs/workspace-responsive.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-014"
+        },
+        {
+          "caseId": "UX-014",
+          "variation": "admin-course-nested-create-and-reorder-at-375px",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1280,
+          "path": "e2e/specs/workspace-responsive.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-014"
+        },
+        {
+          "caseId": "UX-014",
+          "variation": "admin-course-nested-create-and-reorder-at-768px",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1295,
+          "path": "e2e/specs/workspace-responsive.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-014"
+        },
+        {
+          "caseId": "UX-014",
+          "variation": "admin-course-nested-create-and-reorder-at-1440px",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1279,
+          "path": "e2e/specs/workspace-responsive.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-014"
+        },
+        {
+          "caseId": "UX-014",
+          "variation": "admin-download-nested-create-and-reorder-at-375px",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1311,
+          "path": "e2e/specs/workspace-responsive.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-014"
+        },
+        {
+          "caseId": "UX-014",
+          "variation": "admin-download-nested-create-and-reorder-at-768px",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1311,
+          "path": "e2e/specs/workspace-responsive.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-014"
+        },
+        {
+          "caseId": "UX-014",
+          "variation": "admin-download-nested-create-and-reorder-at-1440px",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1307,
+          "path": "e2e/specs/workspace-responsive.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-014"
+        },
+        {
+          "caseId": "UX-014",
+          "variation": "owner-consultation-keyboard-availability-across-three-widths",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1189,
+          "path": "e2e/specs/workspace-responsive.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-014"
+        },
+        {
+          "caseId": "UX-014",
+          "variation": "owner-membership-keyboard-add-and-reorder-across-three-widths",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1449,
+          "path": "e2e/specs/workspace-responsive.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-014"
+        },
+        {
+          "caseId": "UX-014",
+          "variation": "admin-consultation-keyboard-availability-across-three-widths",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1178,
+          "path": "e2e/specs/workspace-responsive.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-014"
+        },
+        {
+          "caseId": "UX-014",
+          "variation": "admin-membership-keyboard-add-and-reorder-across-three-widths",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1716,
+          "path": "e2e/specs/workspace-responsive.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-014"
+        }
+      ]
+    }
+  ]
+}

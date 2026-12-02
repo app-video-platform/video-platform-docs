@@ -1,0 +1,97 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "7c1def7031b0",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "PROD-032"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1486,
+          "backendMs": 8544,
+          "frontendMs": 27946,
+          "setupMs": 29620,
+          "testsMs": 3511,
+          "cleanupMs": 802,
+          "wallMs": 33935
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "PROD-032",
+          "variation": "inspection-flag-disabled-affects-only-missing-recurring-metadata",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1326,
+          "path": "e2e/specs/product-pricing.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-032"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "ca3b553f9edf",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "PROD-032",
+          "ui-mocks": true
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1490,
+          "backendMs": 9598,
+          "frontendMs": 34152,
+          "setupMs": 35808,
+          "testsMs": 4403,
+          "cleanupMs": 802,
+          "wallMs": 41014
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "PROD-032",
+          "variation": "inspection-flag-enabled-affects-only-missing-recurring-metadata",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1466,
+          "path": "e2e/specs/product-pricing.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-032 --ui-mocks"
+        }
+      ]
+    }
+  ]
+}

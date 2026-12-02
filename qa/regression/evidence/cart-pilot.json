@@ -1,0 +1,57 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "967577c554cf",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "CART-012"
+        },
+        "commerce": "fake-auto-success",
+        "stages": {
+          "databaseMs": 1458,
+          "storageMs": 2464,
+          "backendMs": 7121,
+          "frontendMs": 8601,
+          "setupMs": 12693,
+          "testsMs": 10597,
+          "cleanupMs": 831,
+          "wallMs": 24122
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "CART-012",
+          "variation": "guest-to-user",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 4712,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-012"
+        },
+        {
+          "caseId": "CART-012",
+          "variation": "signed-in-creator",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 4262,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-012"
+        }
+      ]
+    }
+  ]
+}

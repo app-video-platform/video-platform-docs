@@ -1,0 +1,124 @@
+{
+  "note": "Same-browser buyer switch uses real checkout with fake auto-success. Browser idempotency uses controlled retryable transport.",
+  "runs": [
+    {
+      "run": {
+        "runId": "b8bc54e06397",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "CART-002"
+        },
+        "commerce": "fake-auto-success",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1497,
+          "backendMs": 7498,
+          "frontendMs": 27085,
+          "setupMs": 28732,
+          "testsMs": 9754,
+          "cleanupMs": 801,
+          "wallMs": 39288
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "CART-002",
+          "variation": "account-switch-revalidates-the-same-product-for-the-current-buyer",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 2310,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-002 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "CART-002",
+          "variation": "user-reload-logout-and-second-login-retain-local-preferences-without-grants",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1786,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-002 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "CART-002",
+          "variation": "creator-reload-logout-and-second-login-retain-local-preferences-without-grants",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1774,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-002 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "CART-002",
+          "variation": "admin-reload-logout-and-second-login-retain-local-preferences-without-grants",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1759,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-002 --commerce fake-auto-success"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "dc0bbba4b4de",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "CART-015"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1513,
+          "backendMs": 7905,
+          "frontendMs": 27272,
+          "setupMs": 28956,
+          "testsMs": 3805,
+          "cleanupMs": 802,
+          "wallMs": 33564
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "CART-015",
+          "variation": "browser-key-survives-reload-and-reorder-then-rotates-for-change-and-expiry",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1561,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-015"
+        }
+      ]
+    }
+  ]
+}

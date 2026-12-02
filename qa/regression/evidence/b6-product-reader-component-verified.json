@@ -1,0 +1,107 @@
+{
+  "tool": "Jest",
+  "results": [
+    {
+      "path": "src/domains/app/pages/product-page/product-page.component.test.tsx",
+      "name": "<ProductPage /> renders a positive detail price returned as a string",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/product-page/product-page.component.test.tsx",
+      "name": "<ProductPage /> renders a published Product through the shared landing page with real data",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/product-page/product-page.component.test.tsx",
+      "name": "<ProductPage /> applies persisted public landing-page config when available",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/product-page/product-page.component.test.tsx",
+      "name": "<ProductPage /> does not render Draft Products as public Product pages",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/product-page/product-page.component.test.tsx",
+      "name": "<ProductPage /> does not render Hidden Products as public Product pages",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/product-page/product-page.component.test.tsx",
+      "name": "<ProductPage /> does not preserve legacy fake public Product content",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/product-page/product-page.component.test.tsx",
+      "name": "<ProductPage /> renders free Product enrollment",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/product-page/product-page.component.test.tsx",
+      "name": "<ProductPage /> renders Membership recurring pricing with checkout disabled",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/product-page/product-page.component.test.tsx",
+      "name": "<ProductPage /> routes a legacy Membership with price free through free enrollment in the controlled reader",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/product-page/product-page.component.test.tsx",
+      "name": "<ProductPage /> routes a legacy Membership with price 0 through free enrollment in the controlled reader",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/product-page/product-page.component.test.tsx",
+      "name": "<ProductPage /> renders representative Course content from loaded sections and lessons",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/product-page/product-page.component.test.tsx",
+      "name": "<ProductPage /> renders formatted Article content for authorized readers and after reload",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/product-page/product-page.component.test.tsx",
+      "name": "<ProductPage /> renders formatted Article content for authorized readers and after reload",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/product-page/product-page.component.test.tsx",
+      "name": "<ProductPage /> renders formatted Article content for authorized readers and after reload",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/product-page/product-page.component.test.tsx",
+      "name": "<ProductPage /> does not render private Article bodies for guests or users without entitlement",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/product-page/product-page.component.test.tsx",
+      "name": "<ProductPage /> renders representative Consultation details without fake duration claims",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/product-page/product-page.component.test.tsx",
+      "name": "<ProductPage /> keeps type-bearing routes as compatibility paths and redirects mismatches",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    }
+  ]
+}

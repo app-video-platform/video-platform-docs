@@ -1,0 +1,801 @@
+{
+  "note": "Focused B6 checks after the 153-check full selection. Local Chromium clipboard success and controlled denial are reported separately.",
+  "runs": [
+    {
+      "run": {
+        "runId": "73c163a5eeea",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "DISC-021"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1424,
+          "backendMs": 7969,
+          "frontendMs": 27268,
+          "setupMs": 28869,
+          "testsMs": 7945,
+          "cleanupMs": 800,
+          "wallMs": 37615
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "DISC-021",
+          "variation": "guest-stored-article-formatting-is-safe-and-protected",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1286,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-021"
+        },
+        {
+          "caseId": "DISC-021",
+          "variation": "user-stored-article-formatting-is-safe-and-protected",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1480,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-021"
+        },
+        {
+          "caseId": "DISC-021",
+          "variation": "creator-stored-article-formatting-is-safe-and-protected",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1484,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-021"
+        },
+        {
+          "caseId": "DISC-021",
+          "variation": "admin-stored-article-formatting-is-safe-and-protected",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1452,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-021"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "ae8fef83264a",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "DISC-022"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1422,
+          "backendMs": 7929,
+          "frontendMs": 25681,
+          "setupMs": 27275,
+          "testsMs": 7676,
+          "cleanupMs": 797,
+          "wallMs": 35749
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "DISC-022",
+          "variation": "guest-course-reader-and-library-have-no-progress-or-quiz-player",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 887,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-022"
+        },
+        {
+          "caseId": "DISC-022",
+          "variation": "user-course-reader-and-library-have-no-progress-or-quiz-player",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1668,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-022"
+        },
+        {
+          "caseId": "DISC-022",
+          "variation": "creator-course-reader-and-library-have-no-progress-or-quiz-player",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1636,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-022"
+        },
+        {
+          "caseId": "DISC-022",
+          "variation": "admin-course-reader-and-library-have-no-progress-or-quiz-player",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1646,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-022"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "24a9903e12bb",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "STORE-013"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1503,
+          "backendMs": 8547,
+          "frontendMs": 27291,
+          "setupMs": 28969,
+          "testsMs": 7961,
+          "cleanupMs": 801,
+          "wallMs": 37732
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "STORE-013",
+          "variation": "native-chromium-copy-feedback-paste-and-separate-public-page",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3604,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-013"
+        },
+        {
+          "caseId": "STORE-013",
+          "variation": "controlled-denial-clears-previous-clipboard-feedback",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1126,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-013"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "c6055517999d",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "STORE-011"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1344,
+          "backendMs": 7332,
+          "frontendMs": 24759,
+          "setupMs": 26247,
+          "testsMs": 5172,
+          "cleanupMs": 836,
+          "wallMs": 32256
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "STORE-011",
+          "variation": "six-inline-profile-saves-publish-independently-of-builder-config",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3109,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-011"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "37cf87e2acc5",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "DISC-020"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1409,
+          "storageMs": 2488,
+          "backendMs": 8777,
+          "frontendMs": 29301,
+          "setupMs": 33393,
+          "testsMs": 12810,
+          "cleanupMs": 833,
+          "wallMs": 47036
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "DISC-020",
+          "variation": "guest-paid-product-cart-deduplication-and-buy-now",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2025,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-020"
+        },
+        {
+          "caseId": "DISC-020",
+          "variation": "user-paid-product-cart-deduplication-and-buy-now",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1410,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-020"
+        },
+        {
+          "caseId": "DISC-020",
+          "variation": "creator-paid-product-cart-deduplication-and-buy-now",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1402,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-020"
+        },
+        {
+          "caseId": "DISC-020",
+          "variation": "admin-paid-product-cart-deduplication-and-buy-now",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1045,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-020"
+        },
+        {
+          "caseId": "DISC-020",
+          "variation": "guest-paid-product-without-thumbnail-can-be-added",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1006,
+          "failedStep": "Cart accepts the paid Product without requiring a thumbnail",
+          "issue": "QA-008",
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "assertionLine": 360,
+          "rerun": "npm run qa:local -- --case DISC-020"
+        },
+        {
+          "caseId": "DISC-020",
+          "variation": "user-paid-product-without-thumbnail-can-be-added",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1329,
+          "failedStep": "Cart accepts the paid Product without requiring a thumbnail",
+          "issue": "QA-008",
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "assertionLine": 360,
+          "rerun": "npm run qa:local -- --case DISC-020"
+        },
+        {
+          "caseId": "DISC-020",
+          "variation": "creator-paid-product-without-thumbnail-can-be-added",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1314,
+          "failedStep": "Cart accepts the paid Product without requiring a thumbnail",
+          "issue": "QA-008",
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "assertionLine": 360,
+          "rerun": "npm run qa:local -- --case DISC-020"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "4f23aac21887",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "STORE-012"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1580,
+          "backendMs": 9143,
+          "frontendMs": 27548,
+          "setupMs": 29291,
+          "testsMs": 16025,
+          "cleanupMs": 796,
+          "wallMs": 46113
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "STORE-012",
+          "variation": "blank-display-name-rejected-with-original-profile-preserved",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1912,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-012"
+        },
+        {
+          "caseId": "STORE-012",
+          "variation": "oversize-first-name-rejected-with-original-profile-preserved",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1597,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-012"
+        },
+        {
+          "caseId": "STORE-012",
+          "variation": "oversize-last-name-rejected-with-original-profile-preserved",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1577,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-012"
+        },
+        {
+          "caseId": "STORE-012",
+          "variation": "oversize-title-rejected-with-original-profile-preserved",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1564,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-012"
+        },
+        {
+          "caseId": "STORE-012",
+          "variation": "oversize-tagline-rejected-with-original-profile-preserved",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1560,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-012"
+        },
+        {
+          "caseId": "STORE-012",
+          "variation": "oversize-website-rejected-with-original-profile-preserved",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1542,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-012"
+        },
+        {
+          "caseId": "STORE-012",
+          "variation": "malformed-public-email-rejected-with-original-profile-preserved",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1510,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-012"
+        },
+        {
+          "caseId": "STORE-012",
+          "variation": "oversize-public-email-rejected-with-original-profile-preserved",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1491,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-012"
+        },
+        {
+          "caseId": "STORE-012",
+          "variation": "browser-caps-bio-and-server-rejects-oversize-input",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1325,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-012"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "0fd4645e26f7",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "STORE-017"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1361,
+          "backendMs": 7536,
+          "frontendMs": 25020,
+          "setupMs": 26578,
+          "testsMs": 3832,
+          "cleanupMs": 794,
+          "wallMs": 31204
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "STORE-017",
+          "variation": "builder-and-public-page-expose-only-current-storefront-controls",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1828,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-017"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "7a2d8816986b",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "STORE-018"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1357,
+          "backendMs": 7334,
+          "frontendMs": 24306,
+          "setupMs": 25920,
+          "testsMs": 3477,
+          "cleanupMs": 794,
+          "wallMs": 30192
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "STORE-018",
+          "variation": "guest-anchors-featured-and-catalogue-open-the-real-product-without-purchase",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1593,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-018"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "0fb9a0f210b3",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "STORE-020"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1363,
+          "backendMs": 7332,
+          "frontendMs": 24895,
+          "setupMs": 26422,
+          "testsMs": 4888,
+          "cleanupMs": 801,
+          "wallMs": 32112
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "STORE-020",
+          "variation": "guest-and-builder-fallback-choose-first-visible-product-without-selection",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2479,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-020"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "6aa9be3567b9",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "DISC-001"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1392,
+          "storageMs": 2717,
+          "backendMs": 7729,
+          "frontendMs": 25032,
+          "setupMs": 29282,
+          "testsMs": 14225,
+          "cleanupMs": 832,
+          "wallMs": 44340
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "DISC-001",
+          "variation": "guest-real-explore-cards-match-three-product-types-and-open-details",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2070,
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-001"
+        },
+        {
+          "caseId": "DISC-001",
+          "variation": "user-real-explore-cards-match-three-product-types-and-open-details",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1886,
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-001"
+        },
+        {
+          "caseId": "DISC-001",
+          "variation": "creator-real-explore-cards-match-three-product-types-and-open-details",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1844,
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-001"
+        },
+        {
+          "caseId": "DISC-001",
+          "variation": "admin-real-explore-cards-match-three-product-types-and-open-details",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1827,
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-001"
+        },
+        {
+          "caseId": "DISC-001",
+          "variation": "guest-cart-deduplicates-and-wishlist-toggles-with-accepted-summary",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 779,
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-001"
+        },
+        {
+          "caseId": "DISC-001",
+          "variation": "user-cart-deduplicates-and-wishlist-toggles-with-accepted-summary",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1010,
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-001"
+        },
+        {
+          "caseId": "DISC-001",
+          "variation": "creator-cart-deduplicates-and-wishlist-toggles-with-accepted-summary",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 994,
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-001"
+        },
+        {
+          "caseId": "DISC-001",
+          "variation": "admin-cart-deduplicates-and-wishlist-toggles-with-accepted-summary",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1012,
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-001"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "792ed4ae7738",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "DISC-004"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1421,
+          "backendMs": 7323,
+          "frontendMs": 24697,
+          "setupMs": 26325,
+          "testsMs": 6674,
+          "cleanupMs": 794,
+          "wallMs": 33794
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "DISC-004",
+          "variation": "guest-explore-owner-link-opens-canonical-storefront-and-reloads",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1125,
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-004"
+        },
+        {
+          "caseId": "DISC-004",
+          "variation": "user-explore-owner-link-opens-canonical-storefront-and-reloads",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1185,
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-004"
+        },
+        {
+          "caseId": "DISC-004",
+          "variation": "creator-explore-owner-link-opens-canonical-storefront-and-reloads",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1187,
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-004"
+        },
+        {
+          "caseId": "DISC-004",
+          "variation": "admin-explore-owner-link-opens-canonical-storefront-and-reloads",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1203,
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-004"
+        }
+      ]
+    }
+  ]
+}

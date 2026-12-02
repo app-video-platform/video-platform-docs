@@ -1,0 +1,167 @@
+{
+  "tool": "Jest",
+  "results": [
+    {
+      "path": "src/domains/app/pages/normal-user-specific/cart/cart.component.test.tsx",
+      "name": "<Cart /> Commerce checkout keeps free enrollment out of paid Commerce checkout",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/normal-user-specific/cart/cart.component.test.tsx",
+      "name": "<Cart /> Commerce checkout takes a Creator to the shared Library after successful free enrollment",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/normal-user-specific/cart/cart.component.test.tsx",
+      "name": "<Cart /> Commerce checkout rejects mixed free and paid carts in the UI",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/normal-user-specific/cart/cart.component.test.tsx",
+      "name": "<Cart /> Commerce checkout rejects controlled missing identity state before either transport starts",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/normal-user-specific/cart/cart.component.test.tsx",
+      "name": "<Cart /> Commerce checkout rejects controlled duplicate identity state before either transport starts",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/normal-user-specific/cart/cart.component.test.tsx",
+      "name": "<Cart /> Commerce checkout clears the cart only after a paid order is confirmed",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/normal-user-specific/cart/cart.component.test.tsx",
+      "name": "<Cart /> Commerce checkout retains the cart while a paid order is pending",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/normal-user-specific/cart/cart.component.test.tsx",
+      "name": "<Cart /> Commerce checkout retains the cart for a FAILED paid order",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/normal-user-specific/cart/cart.component.test.tsx",
+      "name": "<Cart /> Commerce checkout retains the cart for a EXPIRED paid order",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/normal-user-specific/cart/cart.component.test.tsx",
+      "name": "<Cart /> Commerce checkout retains the cart for a REFUNDED paid order",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/normal-user-specific/cart/cart-checkout.utils.test.ts",
+      "name": "cart checkout utils classifies free, paid, mixed, and empty carts",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/normal-user-specific/cart/cart-checkout.utils.test.ts",
+      "name": "cart checkout utils rejects free products before paid checkout",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/normal-user-specific/cart/cart-checkout.utils.test.ts",
+      "name": "cart checkout utils rejects mixed free and paid carts",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/normal-user-specific/cart/cart-checkout.utils.test.ts",
+      "name": "cart checkout utils rejects duplicate, mixed-Creator, oversized, own, and unpublished carts",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/normal-user-specific/cart/cart-checkout.utils.test.ts",
+      "name": "cart checkout utils rejects Membership products before paid Commerce checkout",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/normal-user-specific/cart/cart-checkout.utils.test.ts",
+      "name": "cart checkout utils reuses the idempotency key for an unchanged cart and rotates it when the cart changes",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/normal-user-specific/cart/cart-checkout.utils.test.ts",
+      "name": "cart checkout utils rotates stale idempotency state for an identical cart",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/normal-user-specific/cart/cart-checkout.utils.test.ts",
+      "name": "cart checkout utils shares a key across reordered IDs and rotates at the exact thirty-minute boundary",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/normal-user-specific/cart/cart-checkout.utils.test.ts",
+      "name": "cart checkout utils recovers malformed idempotency JSON and tolerates denied session storage",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/normal-user-specific/cart/cart-checkout.utils.test.ts",
+      "name": "cart checkout utils accepts exactly twenty eligible IDs and rejects missing IDs before constructing requests",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/normal-user-specific/cart/cart-checkout.utils.test.ts",
+      "name": "cart checkout utils returns a session without inventing an order or polling when order identity is absent",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/normal-user-specific/cart/cart-checkout.utils.test.ts",
+      "name": "cart checkout utils starts paid checkout with only productIds and the generated key",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/normal-user-specific/cart/cart-checkout.utils.test.ts",
+      "name": "cart checkout utils redirects when checkoutUrl is present and does not poll immediately",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/normal-user-specific/cart/cart-checkout.utils.test.ts",
+      "name": "cart checkout utils handles automatic fake-payment responses without a checkout URL by resolving order status",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/normal-user-specific/cart/cart-checkout.utils.test.ts",
+      "name": "cart checkout utils consumes confirmed automatic fake-payment order state",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/normal-user-specific/cart/cart-checkout.utils.test.ts",
+      "name": "cart checkout utils formats Commerce totals from minor units",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/normal-user-specific/cart/cart-checkout.utils.test.ts",
+      "name": "cart checkout utils maps important Commerce HTTP errors to user-facing copy",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    }
+  ]
+}

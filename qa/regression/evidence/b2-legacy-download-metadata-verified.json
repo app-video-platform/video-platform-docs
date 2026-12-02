@@ -1,0 +1,125 @@
+{
+  "note": "Legacy null and blank file paths are modelled in disposable PostgreSQL. The fixture restores each real confirmed object key from the upload receipt before corrected publication.",
+  "runs": [
+    {
+      "run": {
+        "runId": "80c7d1d0900c",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "PAPI-021",
+          "http-only": true
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": false,
+        "stages": {
+          "databaseMs": 1424,
+          "storageMs": 2531,
+          "frontendMs": 0,
+          "backendMs": 6890,
+          "setupMs": 11002,
+          "testsMs": 6400,
+          "cleanupMs": 846,
+          "wallMs": 18249
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "PAPI-021",
+          "variation": "download-needs-confirmed-file-before-publication",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 718,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-021 --http-only"
+        },
+        {
+          "caseId": "PAPI-021",
+          "variation": "owner-draft-null-legacy-path-rejects-until-restored",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 563,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-021 --http-only"
+        },
+        {
+          "caseId": "PAPI-021",
+          "variation": "owner-draft-blank-legacy-path-rejects-until-restored",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 525,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-021 --http-only"
+        },
+        {
+          "caseId": "PAPI-021",
+          "variation": "owner-hidden-null-legacy-path-rejects-until-restored",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 515,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-021 --http-only"
+        },
+        {
+          "caseId": "PAPI-021",
+          "variation": "owner-hidden-blank-legacy-path-rejects-until-restored",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 495,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-021 --http-only"
+        },
+        {
+          "caseId": "PAPI-021",
+          "variation": "admin-draft-null-legacy-path-rejects-until-restored",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 502,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-021 --http-only"
+        },
+        {
+          "caseId": "PAPI-021",
+          "variation": "admin-draft-blank-legacy-path-rejects-until-restored",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 485,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-021 --http-only"
+        },
+        {
+          "caseId": "PAPI-021",
+          "variation": "admin-hidden-null-legacy-path-rejects-until-restored",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 501,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-021 --http-only"
+        },
+        {
+          "caseId": "PAPI-021",
+          "variation": "admin-hidden-blank-legacy-path-rejects-until-restored",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 489,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-021 --http-only"
+        }
+      ]
+    }
+  ]
+}

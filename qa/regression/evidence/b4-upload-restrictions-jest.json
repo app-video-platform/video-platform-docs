@@ -1,0 +1,30 @@
+{
+  "tool": "Jest",
+  "note": "Actual Membership editors, application uploader and real Uppy restrictions; maximum-size File metadata is simulated without allocating or transferring 500 MB.",
+  "results": [
+    {
+      "path": "src/domains/app/features/product-form/membership-content/membership-upload-restrictions.test.tsx",
+      "name": "VIDEO real uploader accepts the maximum metadata size",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/membership-content/membership-upload-restrictions.test.tsx",
+      "name": "VIDEO real uploader rejects above maximum metadata size",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/membership-content/membership-upload-restrictions.test.tsx",
+      "name": "RESOURCE real uploader accepts the maximum metadata size",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/membership-content/membership-upload-restrictions.test.tsx",
+      "name": "RESOURCE real uploader rejects above maximum metadata size",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    }
+  ]
+}

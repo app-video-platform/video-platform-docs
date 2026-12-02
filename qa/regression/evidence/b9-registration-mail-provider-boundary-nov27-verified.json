@@ -1,0 +1,92 @@
+{
+  "tool": "Maven Surefire",
+  "command": "./mvnw -q -Dtest=RegistrationEmailFailureIntegrationTest test",
+  "backendSha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+  "environment": "local-spring-http-controlled-mail",
+  "results": [
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/auth/RegistrationEmailFailureIntegrationTest.java",
+      "name": "providerFailureRollsBackAndSameAddressCanRetry(int)[1]",
+      "environment": "local-spring-http-controlled-mail",
+      "outcome": "passed",
+      "durationMs": 494
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/auth/RegistrationEmailFailureIntegrationTest.java",
+      "name": "providerFailureRollsBackAndSameAddressCanRetry(int)[2]",
+      "environment": "local-spring-http-controlled-mail",
+      "outcome": "passed",
+      "durationMs": 277
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/auth/RegistrationEmailFailureIntegrationTest.java",
+      "name": "providerFailureRollsBackAndSameAddressCanRetry(int)[3]",
+      "environment": "local-spring-http-controlled-mail",
+      "outcome": "passed",
+      "durationMs": 260
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/auth/RegistrationEmailFailureIntegrationTest.java",
+      "name": "providerFailureRollsBackAndSameAddressCanRetry(int)[4]",
+      "environment": "local-spring-http-controlled-mail",
+      "outcome": "passed",
+      "durationMs": 249
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/auth/RegistrationEmailFailureIntegrationTest.java",
+      "name": "providerFailureRollsBackAndSameAddressCanRetry(int)[5]",
+      "environment": "local-spring-http-controlled-mail",
+      "outcome": "passed",
+      "durationMs": 257
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/auth/RegistrationEmailFailureIntegrationTest.java",
+      "name": "providerFailureRollsBackAndSameAddressCanRetry(int)[6]",
+      "environment": "local-spring-http-controlled-mail",
+      "outcome": "passed",
+      "durationMs": 265
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/auth/RegistrationEmailFailureIntegrationTest.java",
+      "name": "transportFailureRollsBackAndSameAddressCanRetry",
+      "environment": "local-spring-http-controlled-mail",
+      "outcome": "passed",
+      "durationMs": 257
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/auth/RegistrationEmailFailureIntegrationTest.java",
+      "name": "csrfBootstrapRejectsAnUntrustedOrigin",
+      "environment": "local-spring-http-controlled-mail",
+      "outcome": "passed",
+      "durationMs": 4
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/auth/RegistrationEmailFailureIntegrationTest.java",
+      "name": "acceptedProviderResponsesKeepNormalVerificationFlow(int)[1]",
+      "environment": "local-spring-http-controlled-mail",
+      "outcome": "passed",
+      "durationMs": 186
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/auth/RegistrationEmailFailureIntegrationTest.java",
+      "name": "acceptedProviderResponsesKeepNormalVerificationFlow(int)[2]",
+      "environment": "local-spring-http-controlled-mail",
+      "outcome": "passed",
+      "durationMs": 182
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/auth/RegistrationEmailFailureIntegrationTest.java",
+      "name": "acceptedProviderResponsesKeepNormalVerificationFlow(int)[3]",
+      "environment": "local-spring-http-controlled-mail",
+      "outcome": "passed",
+      "durationMs": 186
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/auth/RegistrationEmailFailureIntegrationTest.java",
+      "name": "guestCanBootstrapCsrfAndRegisterFromAllowedOrigin",
+      "environment": "local-spring-http-controlled-mail",
+      "outcome": "passed",
+      "durationMs": 85
+    }
+  ]
+}

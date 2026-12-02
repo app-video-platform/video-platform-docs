@@ -1,0 +1,226 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "d96cffa0c4d5",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "MEDIA-015",
+          "media-limits": "below-default"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1528,
+          "storageMs": 3185,
+          "backendMs": 9353,
+          "frontendMs": 28897,
+          "setupMs": 33840,
+          "testsMs": 13548,
+          "cleanupMs": 846,
+          "wallMs": 48235
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "MEDIA-015",
+          "variation": "owner-below-default-image-browser-and-api-size-limits",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1968,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-015 --media-limits below-default"
+        },
+        {
+          "caseId": "MEDIA-015",
+          "variation": "owner-below-default-gallery-browser-and-api-size-limits",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1373,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-015 --media-limits below-default"
+        },
+        {
+          "caseId": "MEDIA-015",
+          "variation": "owner-below-default-promo-video-browser-and-api-size-limits",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1377,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-015 --media-limits below-default"
+        },
+        {
+          "caseId": "MEDIA-015",
+          "variation": "owner-below-default-browser-and-api-gallery-count",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1157,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-015 --media-limits below-default"
+        },
+        {
+          "caseId": "MEDIA-015",
+          "variation": "admin-below-default-image-browser-and-api-size-limits",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1319,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-015 --media-limits below-default"
+        },
+        {
+          "caseId": "MEDIA-015",
+          "variation": "admin-below-default-gallery-browser-and-api-size-limits",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1301,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-015 --media-limits below-default"
+        },
+        {
+          "caseId": "MEDIA-015",
+          "variation": "admin-below-default-promo-video-browser-and-api-size-limits",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1324,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-015 --media-limits below-default"
+        },
+        {
+          "caseId": "MEDIA-015",
+          "variation": "admin-below-default-browser-and-api-gallery-count",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1144,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-015 --media-limits below-default"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "23bf1759fb05",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "MEDIA-015",
+          "media-limits": "above-default"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1506,
+          "storageMs": 3449,
+          "backendMs": 10560,
+          "frontendMs": 30685,
+          "setupMs": 35819,
+          "testsMs": 15229,
+          "cleanupMs": 914,
+          "wallMs": 51964
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "MEDIA-015",
+          "variation": "owner-above-default-image-browser-and-api-size-limits",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1807,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-015 --media-limits above-default"
+        },
+        {
+          "caseId": "MEDIA-015",
+          "variation": "owner-above-default-gallery-browser-and-api-size-limits",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1240,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-015 --media-limits above-default"
+        },
+        {
+          "caseId": "MEDIA-015",
+          "variation": "owner-above-default-promo-video-browser-and-api-size-limits",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2219,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-015 --media-limits above-default"
+        },
+        {
+          "caseId": "MEDIA-015",
+          "variation": "owner-above-default-browser-and-api-gallery-count",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1436,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-015 --media-limits above-default"
+        },
+        {
+          "caseId": "MEDIA-015",
+          "variation": "admin-above-default-image-browser-and-api-size-limits",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1181,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-015 --media-limits above-default"
+        },
+        {
+          "caseId": "MEDIA-015",
+          "variation": "admin-above-default-gallery-browser-and-api-size-limits",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1183,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-015 --media-limits above-default"
+        },
+        {
+          "caseId": "MEDIA-015",
+          "variation": "admin-above-default-promo-video-browser-and-api-size-limits",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2059,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-015 --media-limits above-default"
+        },
+        {
+          "caseId": "MEDIA-015",
+          "variation": "admin-above-default-browser-and-api-gallery-count",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1735,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-015 --media-limits above-default"
+        }
+      ]
+    }
+  ]
+}
