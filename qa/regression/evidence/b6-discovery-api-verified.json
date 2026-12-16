@@ -1,0 +1,240 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "55e477d56624",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "batch": "B6",
+          "http-only": true
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": false,
+        "stages": {
+          "databaseMs": 4564,
+          "frontendMs": 0,
+          "backendMs": 27823,
+          "setupMs": 33869,
+          "testsMs": 29484,
+          "cleanupMs": 1048,
+          "wallMs": 64407
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "DISC-005",
+          "variation": "guest-nonpublic-summaries-never-establish-protected-course-access",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 1860,
+          "path": "e2e/specs/discovery-http.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-005 --http-only"
+        },
+        {
+          "caseId": "DISC-012",
+          "variation": "guest-owner-title-search-sort-and-global-author-matching-stay-distinct",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 1108,
+          "path": "e2e/specs/discovery-http.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-012 --http-only"
+        },
+        {
+          "caseId": "DISC-005",
+          "variation": "user-nonpublic-summaries-never-establish-protected-course-access",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 1146,
+          "path": "e2e/specs/discovery-http.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-005 --http-only"
+        },
+        {
+          "caseId": "DISC-012",
+          "variation": "user-owner-title-search-sort-and-global-author-matching-stay-distinct",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 1568,
+          "path": "e2e/specs/discovery-http.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-012 --http-only"
+        },
+        {
+          "caseId": "DISC-005",
+          "variation": "owner-nonpublic-summaries-never-establish-protected-course-access",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 1173,
+          "path": "e2e/specs/discovery-http.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-005 --http-only"
+        },
+        {
+          "caseId": "DISC-012",
+          "variation": "owner-owner-title-search-sort-and-global-author-matching-stay-distinct",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 1455,
+          "path": "e2e/specs/discovery-http.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-012 --http-only"
+        },
+        {
+          "caseId": "DISC-005",
+          "variation": "admin-nonpublic-summaries-never-establish-protected-course-access",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 798,
+          "path": "e2e/specs/discovery-http.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-005 --http-only"
+        },
+        {
+          "caseId": "DISC-012",
+          "variation": "admin-owner-title-search-sort-and-global-author-matching-stay-distinct",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 1111,
+          "path": "e2e/specs/discovery-http.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-012 --http-only"
+        },
+        {
+          "caseId": "STORE-001",
+          "variation": "public-storefront-only-published-product-and-public-profile",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 412,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-001 --http-only"
+        },
+        {
+          "caseId": "STORE-002",
+          "variation": "public-catalog-uses-configured-then-newest-order",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 1709,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-002 --http-only"
+        },
+        {
+          "caseId": "STORE-006",
+          "variation": "reading-builder-defaults-does-not-create-configuration",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 1563,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-006 --http-only"
+        },
+        {
+          "caseId": "STORE-014",
+          "variation": "storefront-config-is-creator-only-and-caller-scoped",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 2904,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-014 --http-only"
+        },
+        {
+          "caseId": "STORE-015",
+          "variation": "config-full-replacement-publishes-order-and-theme",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 675,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-015 --http-only"
+        },
+        {
+          "caseId": "STORE-016",
+          "variation": "duplicate-and-foreign-order-do-not-change-config",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 917,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-016 --http-only"
+        },
+        {
+          "caseId": "LAND-001",
+          "variation": "landing-defaults-do-not-persist-a-row",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 725,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-001 --http-only"
+        },
+        {
+          "caseId": "LAND-004",
+          "variation": "course-description-limit-preserves-saved-value",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 358,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-004 --http-only"
+        },
+        {
+          "caseId": "LAND-004",
+          "variation": "download-description-limit-preserves-saved-value",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 329,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-004 --http-only"
+        },
+        {
+          "caseId": "LAND-004",
+          "variation": "consultation-description-limit-preserves-saved-value",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 501,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-004 --http-only"
+        },
+        {
+          "caseId": "LAND-004",
+          "variation": "membership-description-limit-preserves-saved-value",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 377,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-004 --http-only"
+        },
+        {
+          "caseId": "LAND-005",
+          "variation": "invalid-section-permutations-preserve-config",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 500,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-005 --http-only"
+        },
+        {
+          "caseId": "LAND-006",
+          "variation": "public-config-follows-product-lifecycle",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 437,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-006 --http-only"
+        },
+        {
+          "caseId": "LAND-007",
+          "variation": "landing-manager-role-and-owner-gates",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 1610,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-007 --http-only"
+        }
+      ]
+    }
+  ]
+}

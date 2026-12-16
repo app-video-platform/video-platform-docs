@@ -1,0 +1,2088 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "7b366a438e5d",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "batch": "B1",
+          "commerce": "disabled",
+          "role-switch": "disabled"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1231,
+          "backendMs": 6481,
+          "frontendMs": 22568,
+          "setupMs": 23943,
+          "testsMs": 154910,
+          "cleanupMs": 786,
+          "wallMs": 179641
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "AUTH-007",
+          "variation": "missing-verification-token-never-sends-verification",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 411,
+          "path": "e2e/specs/auth-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-007"
+        },
+        {
+          "caseId": "AUTH-009",
+          "variation": "email-sent-page-and-reload-are-static",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 722,
+          "path": "e2e/specs/auth-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-009"
+        },
+        {
+          "caseId": "AUTH-010",
+          "variation": "verified-new-user-is-routed-to-onboarding",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 725,
+          "path": "e2e/specs/auth-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-010"
+        },
+        {
+          "caseId": "AUTH-011",
+          "variation": "invalid-sign-in-fields-do-not-submit-and-correction-signs-in",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 569,
+          "path": "e2e/specs/auth-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-011"
+        },
+        {
+          "caseId": "AUTH-012",
+          "variation": "unknown-account-sign-in-stays-unauthenticated",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 356,
+          "path": "e2e/specs/auth-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-012"
+        },
+        {
+          "caseId": "AUTH-012",
+          "variation": "wrong-credential-sign-in-stays-unauthenticated",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 417,
+          "path": "e2e/specs/auth-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-012"
+        },
+        {
+          "caseId": "AUTH-012",
+          "variation": "unverified-account-sign-in-stays-unauthenticated",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 502,
+          "path": "e2e/specs/auth-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-012"
+        },
+        {
+          "caseId": "AUTH-015",
+          "variation": "recovery-email-validation-and-local-code-step",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 419,
+          "path": "e2e/specs/auth-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-015"
+        },
+        {
+          "caseId": "AUTH-016",
+          "variation": "local-password-step-does-not-change-server-credentials",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 645,
+          "path": "e2e/specs/auth-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-016"
+        },
+        {
+          "caseId": "AUTH-028",
+          "variation": "local-password-step-does-not-change-server-credentials",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 642,
+          "path": "e2e/specs/auth-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-028"
+        },
+        {
+          "caseId": "AUTH-017",
+          "variation": "unused-recovery-endpoint-cannot-send-mail-or-reset-password",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 350,
+          "path": "e2e/specs/auth-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-017"
+        },
+        {
+          "caseId": "AUTH-001",
+          "variation": "signup-captures-mail-and-requires-verification",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 555,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-001"
+        },
+        {
+          "caseId": "AUTH-023",
+          "variation": "unknown-account",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 8,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-023"
+        },
+        {
+          "caseId": "AUTH-024",
+          "variation": "wrong-credential",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 76,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-024"
+        },
+        {
+          "caseId": "AUTH-025",
+          "variation": "unverified-account",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 154,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-025"
+        },
+        {
+          "caseId": "AUTH-026",
+          "variation": "existing-email-registration-rejected",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 85,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-026"
+        },
+        {
+          "caseId": "SEC-004",
+          "variation": "auth-route-csrf-exclusions-preserve-registration-protection",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 172,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-004"
+        },
+        {
+          "caseId": "AUTH-010",
+          "variation": "verified-password-sign-in-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 601,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-010"
+        },
+        {
+          "caseId": "NAV-007",
+          "variation": "auth-alias-query-and-fragment",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1562,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-007"
+        },
+        {
+          "caseId": "SEC-001",
+          "variation": "missing-cookie-denies-private-reads-and-valid-role-readbacks-succeed",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 198,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-001"
+        },
+        {
+          "caseId": "SEC-001",
+          "variation": "malformed-access-cookie-denies-private-reads-over-http",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 8,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-001"
+        },
+        {
+          "caseId": "SEC-001",
+          "variation": "expired-access-cookie-denies-private-reads-over-http",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 8,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-001"
+        },
+        {
+          "caseId": "SEC-002",
+          "variation": "public-read-matrix",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 177,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-002"
+        },
+        {
+          "caseId": "SEC-003",
+          "variation": "bearer-alone-cannot-authenticate",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 82,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-003"
+        },
+        {
+          "caseId": "SEC-015",
+          "variation": "mocks-disabled-browser-uses-local-reporting-api",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 897,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-015"
+        },
+        {
+          "caseId": "SEC-006",
+          "variation": "refresh-rotates-and-consumed-cookie-fails",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 237,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-006"
+        },
+        {
+          "caseId": "SEC-006",
+          "variation": "expired-access-refreshes-and-rejects-consumed-cookie",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 262,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-006"
+        },
+        {
+          "caseId": "SEC-007",
+          "variation": "missing-and-unknown-refresh-token",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 11,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-007"
+        },
+        {
+          "caseId": "SEC-007",
+          "variation": "expired-issued-refresh-cookie-cannot-establish-a-new-session",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 246,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-007"
+        },
+        {
+          "caseId": "SEC-011",
+          "variation": "disabled-role-switch-user",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 92,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-011"
+        },
+        {
+          "caseId": "SEC-011",
+          "variation": "disabled-role-switch-creator",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 87,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-011"
+        },
+        {
+          "caseId": "SEC-011",
+          "variation": "disabled-role-switch-admin",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 89,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-011"
+        },
+        {
+          "caseId": "SEC-013",
+          "variation": "local-https-cookie-attributes",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 630,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-013"
+        },
+        {
+          "caseId": "SEC-014",
+          "variation": "local-real-cors-policy",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 120,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-014"
+        },
+        {
+          "caseId": "PROF-011",
+          "variation": "caller-only-partial-update",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 174,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-011"
+        },
+        {
+          "caseId": "PROF-012",
+          "variation": "trim-and-clear-public-fields",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 105,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-012"
+        },
+        {
+          "caseId": "PROF-013",
+          "variation": "user-migrated-field-and-public-email-length-boundaries",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 384,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-013"
+        },
+        {
+          "caseId": "PROF-013",
+          "variation": "creator-migrated-field-and-public-email-length-boundaries",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 570,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-013"
+        },
+        {
+          "caseId": "PROF-013",
+          "variation": "admin-migrated-field-and-public-email-length-boundaries",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 558,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-013"
+        },
+        {
+          "caseId": "PROF-014",
+          "variation": "replace-and-clear-social-links",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 126,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-014"
+        },
+        {
+          "caseId": "PROF-016",
+          "variation": "profile-api-cannot-change-role-or-credentials",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 175,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-016"
+        },
+        {
+          "caseId": "AUTH-013",
+          "variation": "user-logout-clears-session-and-protects-routes",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 753,
+          "path": "e2e/specs/logout.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-013"
+        },
+        {
+          "caseId": "AUTH-013",
+          "variation": "creator-logout-clears-session-and-protects-routes",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 808,
+          "path": "e2e/specs/logout.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-013"
+        },
+        {
+          "caseId": "AUTH-013",
+          "variation": "admin-logout-clears-session-and-protects-routes",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 748,
+          "path": "e2e/specs/logout.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-013"
+        },
+        {
+          "caseId": "AUTH-014",
+          "variation": "retained-refresh-rotates-after-cookie-logout",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 103,
+          "path": "e2e/specs/logout.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-014"
+        },
+        {
+          "caseId": "NAV-003",
+          "variation": "user-shared-pages-and-role-denied-route-matrix",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3086,
+          "path": "e2e/specs/navigation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-003"
+        },
+        {
+          "caseId": "NAV-004",
+          "variation": "creator-shared-pages-and-role-denied-route-matrix",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2197,
+          "path": "e2e/specs/navigation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-004"
+        },
+        {
+          "caseId": "NAV-005",
+          "variation": "admin-shared-pages-and-role-denied-route-matrix",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2013,
+          "path": "e2e/specs/navigation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-005"
+        },
+        {
+          "caseId": "NAV-010",
+          "variation": "user-legacy-preview-gate-and-unknown-app-fallback",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 935,
+          "path": "e2e/specs/navigation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-010"
+        },
+        {
+          "caseId": "NAV-016",
+          "variation": "user-role-menu-is-visible-but-disabled-flag-rejects-switch-without-navigation",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 595,
+          "path": "e2e/specs/navigation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-016"
+        },
+        {
+          "caseId": "NAV-010",
+          "variation": "creator-legacy-preview-gate-and-unknown-app-fallback",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 937,
+          "path": "e2e/specs/navigation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-010"
+        },
+        {
+          "caseId": "NAV-016",
+          "variation": "creator-role-menu-is-visible-but-disabled-flag-rejects-switch-without-navigation",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 638,
+          "path": "e2e/specs/navigation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-016"
+        },
+        {
+          "caseId": "NAV-010",
+          "variation": "admin-legacy-preview-gate-and-unknown-app-fallback",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 913,
+          "path": "e2e/specs/navigation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-010"
+        },
+        {
+          "caseId": "NAV-016",
+          "variation": "admin-role-menu-is-visible-but-disabled-flag-rejects-switch-without-navigation",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 588,
+          "path": "e2e/specs/navigation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-016"
+        },
+        {
+          "caseId": "NAV-010",
+          "variation": "guest-unknown-app-fallback-and-legacy-preview-remain-protected",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 588,
+          "path": "e2e/specs/navigation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-010"
+        },
+        {
+          "caseId": "NAV-011",
+          "variation": "unknown-marketing-and-auth-paths-retain-current-empty-fallback",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 689,
+          "path": "e2e/specs/navigation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-011"
+        },
+        {
+          "caseId": "NAV-017",
+          "variation": "user-home-remains-placeholder-before-and-after-real-enrollment",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1004,
+          "path": "e2e/specs/navigation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-017"
+        },
+        {
+          "caseId": "NAV-014",
+          "variation": "creator-sidebar-links-reach-their-destinations-and-help-remains-disabled",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1236,
+          "path": "e2e/specs/navigation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-014"
+        },
+        {
+          "caseId": "NAV-015",
+          "variation": "user-marketplace-links-from-product-search-and-library-child-use-canonical-paths",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1494,
+          "path": "e2e/specs/navigation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-015"
+        },
+        {
+          "caseId": "NAV-012",
+          "variation": "production-guest-public-dev-dashboard-and-mode-specific-route-inventory",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 616,
+          "path": "e2e/specs/navigation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-012"
+        },
+        {
+          "caseId": "NAV-012",
+          "variation": "production-user-public-dev-dashboard-and-mode-specific-route-inventory",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 941,
+          "path": "e2e/specs/navigation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-012"
+        },
+        {
+          "caseId": "NAV-012",
+          "variation": "production-creator-public-dev-dashboard-and-mode-specific-route-inventory",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 955,
+          "path": "e2e/specs/navigation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-012"
+        },
+        {
+          "caseId": "NAV-012",
+          "variation": "production-admin-public-dev-dashboard-and-mode-specific-route-inventory",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1022,
+          "path": "e2e/specs/navigation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-012"
+        },
+        {
+          "caseId": "NAV-006",
+          "variation": "user-direct-app-home-and-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 977,
+          "path": "e2e/specs/navigation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-006"
+        },
+        {
+          "caseId": "NAV-006",
+          "variation": "creator-direct-app-home-and-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 947,
+          "path": "e2e/specs/navigation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-006"
+        },
+        {
+          "caseId": "NAV-006",
+          "variation": "admin-direct-app-home-and-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 831,
+          "path": "e2e/specs/navigation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-006"
+        },
+        {
+          "caseId": "NAV-006",
+          "variation": "guest-app-home-requires-sign-in-after-direct-entry-and-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 388,
+          "path": "e2e/specs/navigation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-006"
+        },
+        {
+          "caseId": "NAV-009",
+          "variation": "user-incomplete-account-enters-and-reloads-onboarding",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1125,
+          "path": "e2e/specs/navigation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-009"
+        },
+        {
+          "caseId": "NAV-009",
+          "variation": "creator-incomplete-account-enters-and-reloads-onboarding",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1220,
+          "path": "e2e/specs/navigation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-009"
+        },
+        {
+          "caseId": "NAV-009",
+          "variation": "admin-incomplete-account-enters-and-reloads-onboarding",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1197,
+          "path": "e2e/specs/navigation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-009"
+        },
+        {
+          "caseId": "NAV-009",
+          "variation": "guest-cannot-mount-canonical-or-legacy-onboarding",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 403,
+          "path": "e2e/specs/navigation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-009"
+        },
+        {
+          "caseId": "NAV-013",
+          "variation": "creator-management-workspace-preview-and-landing-use-their-own-shells",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1505,
+          "path": "e2e/specs/navigation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-013"
+        },
+        {
+          "caseId": "NAV-013",
+          "variation": "admin-management-workspace-preview-and-landing-use-their-own-shells",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1693,
+          "path": "e2e/specs/navigation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-013"
+        },
+        {
+          "caseId": "PROF-001",
+          "variation": "onboarding-steps-await-real-profile-writes-and-reload-saved-fields",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1104,
+          "path": "e2e/specs/onboarding-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-001"
+        },
+        {
+          "caseId": "PROF-002",
+          "variation": "onboarding-populated-boundaries-and-optional-empty-values",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1169,
+          "path": "e2e/specs/onboarding-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-002"
+        },
+        {
+          "caseId": "PROF-003",
+          "variation": "skip-navigates-home-without-changing-completion-and-signin-reenters-onboarding",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1311,
+          "path": "e2e/specs/onboarding-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-003"
+        },
+        {
+          "caseId": "PROF-003",
+          "variation": "continue-navigates-home-without-changing-completion-and-signin-reenters-onboarding",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1413,
+          "path": "e2e/specs/onboarding-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-003"
+        },
+        {
+          "caseId": "PROF-018",
+          "variation": "facebook-editor-confirm-outside-close-clear-and-persist",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 6109,
+          "path": "e2e/specs/onboarding-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-018"
+        },
+        {
+          "caseId": "PROF-018",
+          "variation": "instagram-editor-confirm-outside-close-clear-and-persist",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 6124,
+          "path": "e2e/specs/onboarding-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-018"
+        },
+        {
+          "caseId": "PROF-018",
+          "variation": "x-editor-confirm-outside-close-clear-and-persist",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 6092,
+          "path": "e2e/specs/onboarding-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-018"
+        },
+        {
+          "caseId": "PROF-018",
+          "variation": "youtube-editor-confirm-outside-close-clear-and-persist",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 6128,
+          "path": "e2e/specs/onboarding-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-018"
+        },
+        {
+          "caseId": "PROF-018",
+          "variation": "tiktok-editor-confirm-outside-close-clear-and-persist",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 6120,
+          "path": "e2e/specs/onboarding-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-018"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 406,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app-settings",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 394,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app-cart",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 395,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app-products-create",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 379,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app-products-edit-product",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 373,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app-products-edit-COURSE-product",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 378,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app-products-product",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 392,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app-products-product-landing-page",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 392,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app-products-product-preview",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 392,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app-customers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 391,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app-customers-buyer",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 401,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app-sales",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 405,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app-analytics",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 418,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app-storefront",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 405,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app-admin",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 399,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app-admin-users",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 424,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app-admin-products",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 412,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app-admin-products-create",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 400,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app-admin-audit",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 417,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app-library",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 421,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app-library-all-products",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 406,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app-library-my-courses",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 403,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app-library-my-download-packages",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 403,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app-library-my-consultation",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 404,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app-library-my-wishlist",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 430,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app-my-page-preview",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 419,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-onboarding",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 446,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "SEC-004",
+          "variation": "missing-header",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 220,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-004"
+        },
+        {
+          "caseId": "SEC-004",
+          "variation": "missing-cookie",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 199,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-004"
+        },
+        {
+          "caseId": "PROF-004",
+          "variation": "user-settings-save-persists-text-social-and-public-email-after-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1222,
+          "path": "e2e/specs/profile-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-004"
+        },
+        {
+          "caseId": "PROF-005",
+          "variation": "user-settings-validation-stops-write-then-corrects-and-clears-optionals",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 911,
+          "path": "e2e/specs/profile-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-005"
+        },
+        {
+          "caseId": "PROF-006",
+          "variation": "user-avatar-and-phone-editing-disabled-without-requests",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 646,
+          "path": "e2e/specs/profile-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-006"
+        },
+        {
+          "caseId": "PROF-007",
+          "variation": "user-account-controls-local-password-unchanged-and-no-deletion",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1005,
+          "path": "e2e/specs/profile-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-007"
+        },
+        {
+          "caseId": "PROF-008",
+          "variation": "user-payment-business-and-connect-local-only",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 840,
+          "path": "e2e/specs/profile-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-008"
+        },
+        {
+          "caseId": "PROF-009",
+          "variation": "user-subscriptions-placeholder-validation-correction-and-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 904,
+          "path": "e2e/specs/profile-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-009"
+        },
+        {
+          "caseId": "PROF-009",
+          "variation": "user-privacy-placeholder-validation-correction-and-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 905,
+          "path": "e2e/specs/profile-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-009"
+        },
+        {
+          "caseId": "PROF-009",
+          "variation": "user-notifications-placeholder-validation-correction-and-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 856,
+          "path": "e2e/specs/profile-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-009"
+        },
+        {
+          "caseId": "PROF-019",
+          "variation": "user-profile-read-forced-csrf-and-settings-save-use-real-cookies",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 754,
+          "path": "e2e/specs/profile-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-019"
+        },
+        {
+          "caseId": "PROF-004",
+          "variation": "creator-settings-save-persists-text-social-and-public-email-after-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1051,
+          "path": "e2e/specs/profile-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-004"
+        },
+        {
+          "caseId": "PROF-005",
+          "variation": "creator-settings-validation-stops-write-then-corrects-and-clears-optionals",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 946,
+          "path": "e2e/specs/profile-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-005"
+        },
+        {
+          "caseId": "PROF-006",
+          "variation": "creator-avatar-and-phone-editing-disabled-without-requests",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 734,
+          "path": "e2e/specs/profile-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-006"
+        },
+        {
+          "caseId": "PROF-007",
+          "variation": "creator-account-controls-local-password-unchanged-and-no-deletion",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1054,
+          "path": "e2e/specs/profile-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-007"
+        },
+        {
+          "caseId": "PROF-008",
+          "variation": "creator-payment-business-and-connect-local-only",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 854,
+          "path": "e2e/specs/profile-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-008"
+        },
+        {
+          "caseId": "PROF-009",
+          "variation": "creator-subscriptions-placeholder-validation-correction-and-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 970,
+          "path": "e2e/specs/profile-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-009"
+        },
+        {
+          "caseId": "PROF-009",
+          "variation": "creator-privacy-placeholder-validation-correction-and-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 814,
+          "path": "e2e/specs/profile-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-009"
+        },
+        {
+          "caseId": "PROF-009",
+          "variation": "creator-notifications-placeholder-validation-correction-and-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 955,
+          "path": "e2e/specs/profile-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-009"
+        },
+        {
+          "caseId": "PROF-019",
+          "variation": "creator-profile-read-forced-csrf-and-settings-save-use-real-cookies",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 804,
+          "path": "e2e/specs/profile-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-019"
+        },
+        {
+          "caseId": "PROF-004",
+          "variation": "admin-settings-save-persists-text-social-and-public-email-after-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 981,
+          "path": "e2e/specs/profile-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-004"
+        },
+        {
+          "caseId": "PROF-005",
+          "variation": "admin-settings-validation-stops-write-then-corrects-and-clears-optionals",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 949,
+          "path": "e2e/specs/profile-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-005"
+        },
+        {
+          "caseId": "PROF-006",
+          "variation": "admin-avatar-and-phone-editing-disabled-without-requests",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 655,
+          "path": "e2e/specs/profile-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-006"
+        },
+        {
+          "caseId": "PROF-007",
+          "variation": "admin-account-controls-local-password-unchanged-and-no-deletion",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1076,
+          "path": "e2e/specs/profile-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-007"
+        },
+        {
+          "caseId": "PROF-008",
+          "variation": "admin-payment-business-and-connect-local-only",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 810,
+          "path": "e2e/specs/profile-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-008"
+        },
+        {
+          "caseId": "PROF-009",
+          "variation": "admin-subscriptions-placeholder-validation-correction-and-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 891,
+          "path": "e2e/specs/profile-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-009"
+        },
+        {
+          "caseId": "PROF-009",
+          "variation": "admin-privacy-placeholder-validation-correction-and-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 864,
+          "path": "e2e/specs/profile-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-009"
+        },
+        {
+          "caseId": "PROF-009",
+          "variation": "admin-notifications-placeholder-validation-correction-and-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 890,
+          "path": "e2e/specs/profile-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-009"
+        },
+        {
+          "caseId": "PROF-019",
+          "variation": "admin-profile-read-forced-csrf-and-settings-save-use-real-cookies",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 721,
+          "path": "e2e/specs/profile-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-019"
+        },
+        {
+          "caseId": "PROF-010",
+          "variation": "user-current-principal-profile-without-credential-or-token-fields",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 92,
+          "path": "e2e/specs/profile-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-010"
+        },
+        {
+          "caseId": "PROF-015",
+          "variation": "user-foreign-and-invalid-social-links-roll-back-entire-profile",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 257,
+          "path": "e2e/specs/profile-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-015"
+        },
+        {
+          "caseId": "PROF-010",
+          "variation": "creator-current-principal-profile-without-credential-or-token-fields",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 95,
+          "path": "e2e/specs/profile-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-010"
+        },
+        {
+          "caseId": "PROF-015",
+          "variation": "creator-foreign-and-invalid-social-links-roll-back-entire-profile",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 252,
+          "path": "e2e/specs/profile-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-015"
+        },
+        {
+          "caseId": "PROF-010",
+          "variation": "admin-current-principal-profile-without-credential-or-token-fields",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 90,
+          "path": "e2e/specs/profile-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-010"
+        },
+        {
+          "caseId": "PROF-015",
+          "variation": "admin-foreign-and-invalid-social-links-roll-back-entire-profile",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 255,
+          "path": "e2e/specs/profile-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-015"
+        },
+        {
+          "caseId": "AUTH-003",
+          "variation": "firstname-length-1-api-and-browser-contract",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 379,
+          "path": "e2e/specs/registration-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-003"
+        },
+        {
+          "caseId": "AUTH-003",
+          "variation": "firstname-length-7-api-and-browser-contract",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 386,
+          "path": "e2e/specs/registration-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-003"
+        },
+        {
+          "caseId": "AUTH-003",
+          "variation": "firstname-length-8-api-and-browser-contract",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 551,
+          "path": "e2e/specs/registration-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-003"
+        },
+        {
+          "caseId": "AUTH-003",
+          "variation": "firstname-length-50-api-and-browser-contract",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 526,
+          "path": "e2e/specs/registration-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-003"
+        },
+        {
+          "caseId": "AUTH-003",
+          "variation": "firstname-length-51-api-and-browser-contract",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 400,
+          "path": "e2e/specs/registration-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-003"
+        },
+        {
+          "caseId": "AUTH-003",
+          "variation": "lastname-length-0-api-and-browser-contract",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 394,
+          "path": "e2e/specs/registration-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-003"
+        },
+        {
+          "caseId": "AUTH-003",
+          "variation": "lastname-length-1-api-and-browser-contract",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 548,
+          "path": "e2e/specs/registration-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-003"
+        },
+        {
+          "caseId": "AUTH-003",
+          "variation": "lastname-length-50-api-and-browser-contract",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 540,
+          "path": "e2e/specs/registration-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-003"
+        },
+        {
+          "caseId": "AUTH-003",
+          "variation": "lastname-length-51-api-and-browser-contract",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 430,
+          "path": "e2e/specs/registration-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-003"
+        },
+        {
+          "caseId": "AUTH-003",
+          "variation": "password-length-1-api-and-browser-contract",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 401,
+          "path": "e2e/specs/registration-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-003"
+        },
+        {
+          "caseId": "AUTH-003",
+          "variation": "password-length-7-api-and-browser-contract",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 401,
+          "path": "e2e/specs/registration-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-003"
+        },
+        {
+          "caseId": "AUTH-003",
+          "variation": "password-length-8-api-and-browser-contract",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 545,
+          "path": "e2e/specs/registration-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-003"
+        },
+        {
+          "caseId": "AUTH-003",
+          "variation": "password-length-64-api-and-browser-contract",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 583,
+          "path": "e2e/specs/registration-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-003"
+        },
+        {
+          "caseId": "AUTH-003",
+          "variation": "password-length-65-api-and-browser-contract",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 394,
+          "path": "e2e/specs/registration-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-003"
+        },
+        {
+          "caseId": "AUTH-002",
+          "variation": "firstname-client-validation-blocks-registration",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 513,
+          "path": "e2e/specs/registration-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-002"
+        },
+        {
+          "caseId": "AUTH-002",
+          "variation": "lastname-client-validation-blocks-registration",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 589,
+          "path": "e2e/specs/registration-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-002"
+        },
+        {
+          "caseId": "AUTH-002",
+          "variation": "email-client-validation-blocks-registration",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 530,
+          "path": "e2e/specs/registration-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-002"
+        },
+        {
+          "caseId": "AUTH-002",
+          "variation": "password-client-validation-blocks-registration",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 504,
+          "path": "e2e/specs/registration-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-002"
+        },
+        {
+          "caseId": "AUTH-002",
+          "variation": "confirmpassword-client-validation-blocks-registration",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 465,
+          "path": "e2e/specs/registration-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-002"
+        },
+        {
+          "caseId": "AUTH-002",
+          "variation": "malformed-email-client-validation-blocks-registration",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 457,
+          "path": "e2e/specs/registration-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-002"
+        },
+        {
+          "caseId": "AUTH-002",
+          "variation": "mismatch-client-validation-blocks-registration",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 453,
+          "path": "e2e/specs/registration-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-002"
+        },
+        {
+          "caseId": "AUTH-004",
+          "variation": "duplicate-and-whitespace-rejected-with-recoverable-browser-feedback",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 591,
+          "path": "e2e/specs/registration-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-004"
+        },
+        {
+          "caseId": "AUTH-005",
+          "variation": "fresh-guest-registration-bootstrap-and-csrf-rejection",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 432,
+          "path": "e2e/specs/registration-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-005"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-products",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 393,
+          "path": "e2e/specs/runner.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "SEC-004",
+          "variation": "valid-and-mismatched-csrf",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 98,
+          "path": "e2e/specs/runner.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-004"
+        },
+        {
+          "caseId": "NAV-009",
+          "variation": "user-app-prefixed-onboarding-entry-mounts-the-same-wizard",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1159,
+          "failedStep": "Legacy onboarding opens the wizard and retains its entry query",
+          "observations": {
+            "legacy-onboarding-visibility": "[[0,0,1],[0,0,1]]"
+          },
+          "issue": "QA-010",
+          "path": "e2e/specs/navigation-browser.spec.ts",
+          "assertionLine": 291,
+          "rerun": "npm run qa:local -- --case NAV-009"
+        },
+        {
+          "caseId": "NAV-009",
+          "variation": "creator-app-prefixed-onboarding-entry-mounts-the-same-wizard",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1149,
+          "failedStep": "Legacy onboarding opens the wizard and retains its entry query",
+          "observations": {
+            "legacy-onboarding-visibility": "[[0,0,1],[0,0,1]]"
+          },
+          "issue": "QA-010",
+          "path": "e2e/specs/navigation-browser.spec.ts",
+          "assertionLine": 291,
+          "rerun": "npm run qa:local -- --case NAV-009"
+        },
+        {
+          "caseId": "NAV-009",
+          "variation": "admin-app-prefixed-onboarding-entry-mounts-the-same-wizard",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1151,
+          "failedStep": "Legacy onboarding opens the wizard and retains its entry query",
+          "observations": {
+            "legacy-onboarding-visibility": "[[0,0,1],[0,0,1]]"
+          },
+          "issue": "QA-010",
+          "path": "e2e/specs/navigation-browser.spec.ts",
+          "assertionLine": 291,
+          "rerun": "npm run qa:local -- --case NAV-009"
+        },
+        {
+          "caseId": "AUTH-006",
+          "variation": "guest-bootstrap-invalidates-successful-verification",
+          "environment": "local-frontend-simulation",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 14,
+          "failedStep": "Assertion at line 42",
+          "issue": "QA-001",
+          "path": "e2e/specs/verification-transport.spec.ts",
+          "assertionLine": 42,
+          "rerun": "npm run qa:local -- --case AUTH-006"
+        },
+        {
+          "caseId": "AUTH-008",
+          "variation": "invalid-token-rejected-by-browser-and-api",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 525,
+          "path": "e2e/specs/auth-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-008"
+        },
+        {
+          "caseId": "AUTH-008",
+          "variation": "expired-token-rejected-by-browser-and-api",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 550,
+          "path": "e2e/specs/auth-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-008"
+        },
+        {
+          "caseId": "AUTH-012",
+          "variation": "sign-in-service-outage-keeps-protected-state-closed-and-retries",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 466,
+          "path": "e2e/specs/auth-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-012"
+        },
+        {
+          "caseId": "AUTH-014",
+          "variation": "transport-failure-clears-ui-until-server-session-reloads",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 859,
+          "path": "e2e/specs/logout.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-014"
+        },
+        {
+          "caseId": "NAV-008",
+          "variation": "user-held-and-failed-session-never-mounts-protected-content",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 900,
+          "path": "e2e/specs/navigation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-008"
+        },
+        {
+          "caseId": "NAV-008",
+          "variation": "creator-held-and-failed-session-never-mounts-protected-content",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 897,
+          "path": "e2e/specs/navigation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-008"
+        },
+        {
+          "caseId": "NAV-008",
+          "variation": "admin-held-and-failed-session-never-mounts-protected-content",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 922,
+          "path": "e2e/specs/navigation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-008"
+        },
+        {
+          "caseId": "NAV-008",
+          "variation": "guest-with-pending-session-does-not-mount-protected-route",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 305,
+          "path": "e2e/specs/navigation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-008"
+        },
+        {
+          "caseId": "PROF-001",
+          "variation": "failed-save-keeps-step-and-edits-until-explicit-retry-succeeds",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 989,
+          "path": "e2e/specs/onboarding-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-001"
+        },
+        {
+          "caseId": "PROF-017",
+          "variation": "controlled-location-none-lookup-and-profile-city-country-persistence",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1722,
+          "path": "e2e/specs/onboarding-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-017"
+        },
+        {
+          "caseId": "PROF-017",
+          "variation": "controlled-location-http-lookup-and-profile-city-country-persistence",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1894,
+          "path": "e2e/specs/onboarding-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-017"
+        },
+        {
+          "caseId": "PROF-017",
+          "variation": "controlled-location-network-lookup-and-profile-city-country-persistence",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1849,
+          "path": "e2e/specs/onboarding-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-017"
+        },
+        {
+          "caseId": "AUTH-006",
+          "variation": "captured-verification-link-and-replay",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 917,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-006"
+        },
+        {
+          "caseId": "SEC-005",
+          "variation": "user-real-profile-csrf-rejection-keeps-edits-and-retries-with-cookie-pair",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 859,
+          "path": "e2e/specs/profile-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-005"
+        },
+        {
+          "caseId": "SEC-005",
+          "variation": "creator-real-profile-csrf-rejection-keeps-edits-and-retries-with-cookie-pair",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 852,
+          "path": "e2e/specs/profile-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-005"
+        },
+        {
+          "caseId": "SEC-005",
+          "variation": "admin-real-profile-csrf-rejection-keeps-edits-and-retries-with-cookie-pair",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 873,
+          "path": "e2e/specs/profile-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-005"
+        },
+        {
+          "caseId": "AUTH-004",
+          "variation": "pending-registration-disables-inputs-and-prevents-duplicate-submit",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 477,
+          "path": "e2e/specs/registration-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-004"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "f227f2a0e99a",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "batch": "B1",
+          "commerce": "disabled",
+          "role-switch": "enabled"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "enabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1196,
+          "backendMs": 6693,
+          "frontendMs": 20945,
+          "setupMs": 22291,
+          "testsMs": 8420,
+          "cleanupMs": 777,
+          "wallMs": 31489
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "SEC-010",
+          "variation": "user-enabled-switch-replaces-single-role-and-reissues-cookie-without-navigation",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2318,
+          "path": "e2e/specs/development-role-switch.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-010 --role-switch enabled"
+        },
+        {
+          "caseId": "SEC-010",
+          "variation": "creator-enabled-switch-replaces-single-role-and-reissues-cookie-without-navigation",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2029,
+          "path": "e2e/specs/development-role-switch.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-010 --role-switch enabled"
+        },
+        {
+          "caseId": "SEC-010",
+          "variation": "admin-enabled-switch-replaces-single-role-and-reissues-cookie-without-navigation",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2053,
+          "path": "e2e/specs/development-role-switch.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-010 --role-switch enabled"
+        },
+        {
+          "caseId": "SEC-012",
+          "variation": "enabled-switch-rejects-invalid-role-and-observes-final-admin-boundary",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 345,
+          "path": "e2e/specs/development-role-switch.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-012 --role-switch enabled"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "6afec1c70400",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "NAV-012"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "development",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1117,
+          "backendMs": 6078,
+          "frontendMs": 7014,
+          "setupMs": 8239,
+          "testsMs": 11120,
+          "cleanupMs": 775,
+          "wallMs": 20135
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "NAV-012",
+          "variation": "development-guest-public-dev-dashboard-and-mode-specific-route-inventory",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1941,
+          "path": "e2e/specs/navigation-browser.spec.ts",
+          "rerun": "QA_WEBPACK_MODE=development npm run qa:local -- --case NAV-012"
+        },
+        {
+          "caseId": "NAV-012",
+          "variation": "development-user-public-dev-dashboard-and-mode-specific-route-inventory",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2629,
+          "path": "e2e/specs/navigation-browser.spec.ts",
+          "rerun": "QA_WEBPACK_MODE=development npm run qa:local -- --case NAV-012"
+        },
+        {
+          "caseId": "NAV-012",
+          "variation": "development-creator-public-dev-dashboard-and-mode-specific-route-inventory",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2445,
+          "path": "e2e/specs/navigation-browser.spec.ts",
+          "rerun": "QA_WEBPACK_MODE=development npm run qa:local -- --case NAV-012"
+        },
+        {
+          "caseId": "NAV-012",
+          "variation": "development-admin-public-dev-dashboard-and-mode-specific-route-inventory",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2516,
+          "path": "e2e/specs/navigation-browser.spec.ts",
+          "rerun": "QA_WEBPACK_MODE=development npm run qa:local -- --case NAV-012"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "b9a249e608c2",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "SEC-015",
+          "ui-mocks": true
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1082,
+          "backendMs": 6085,
+          "frontendMs": 20471,
+          "setupMs": 21685,
+          "testsMs": 2779,
+          "cleanupMs": 776,
+          "wallMs": 25241
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "SEC-015",
+          "variation": "mocks-enabled-browser-uses-local-reporting-api",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1139,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-015 --ui-mocks"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "7d809af91889",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "AUTH-028"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1246,
+          "backendMs": 6306,
+          "frontendMs": 21852,
+          "setupMs": 23250,
+          "testsMs": 3662,
+          "cleanupMs": 807,
+          "wallMs": 27721
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "AUTH-028",
+          "variation": "blank-code-and-resend-do-not-change-server-credentials",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 906,
+          "path": "e2e/specs/auth-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-028"
+        },
+        {
+          "caseId": "AUTH-028",
+          "variation": "partial-code-and-resend-do-not-change-server-credentials",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 740,
+          "path": "e2e/specs/auth-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-028"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "02bcd59e01d3",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "AUTH-013"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1374,
+          "backendMs": 8087,
+          "frontendMs": 23995,
+          "setupMs": 25534,
+          "testsMs": 4451,
+          "cleanupMs": 785,
+          "wallMs": 30770
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "AUTH-013",
+          "variation": "user-logout-clears-session-and-protects-routes",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 904,
+          "path": "e2e/specs/logout.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-013"
+        },
+        {
+          "caseId": "AUTH-013",
+          "variation": "creator-logout-clears-session-and-protects-routes",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 790,
+          "path": "e2e/specs/logout.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-013"
+        },
+        {
+          "caseId": "AUTH-013",
+          "variation": "admin-logout-clears-session-and-protects-routes",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 802,
+          "path": "e2e/specs/logout.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-013"
+        }
+      ]
+    }
+  ]
+}

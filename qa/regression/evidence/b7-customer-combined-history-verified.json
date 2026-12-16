@@ -1,0 +1,256 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "859b9ace86a8",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "batch": "B7",
+          "commerce": "fake-pending"
+        },
+        "commerce": "fake-pending",
+        "uiMode": "production",
+        "stages": {
+          "databaseMs": 4259,
+          "backendMs": 29861,
+          "frontendMs": 102195,
+          "setupMs": 106998,
+          "testsMs": 141488,
+          "cleanupMs": 991,
+          "wallMs": 249480
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "CUSTOM-005",
+          "variation": "combined-paid-refunded-failed-and-grant-states-match-summary",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 7640,
+          "path": "e2e/specs/customer-history.spec.ts",
+          "rerun": "npm run qa:local -- --case CUSTOM-005 --commerce fake-pending"
+        },
+        {
+          "caseId": "CUSTOM-009",
+          "variation": "latest-twenty-browser-events-match-database-with-earliest-date-retained",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 10510,
+          "path": "e2e/specs/customer-history.spec.ts",
+          "rerun": "npm run qa:local -- --case CUSTOM-009 --commerce fake-pending"
+        },
+        {
+          "caseId": "SALES-001",
+          "variation": "four-periods-match-persisted-utc-events-and-summary",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3464,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case SALES-001 --commerce fake-pending"
+        },
+        {
+          "caseId": "SALES-002",
+          "variation": "ledger-paginates-and-refinements-keep-summary-independent",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 4096,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case SALES-002 --commerce fake-pending"
+        },
+        {
+          "caseId": "SALES-003",
+          "variation": "expired-and-overdue-orders-are-omitted-with-live-pending-control",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3405,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case SALES-003 --commerce fake-pending"
+        },
+        {
+          "caseId": "SALES-004",
+          "variation": "ledger-sort-controls-match-persisted-values-and-ties",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 4531,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case SALES-004 --commerce fake-pending"
+        },
+        {
+          "caseId": "SALES-005",
+          "variation": "drawer-selection-reload-close-and-history-preserve-query",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3766,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case SALES-005 --commerce fake-pending"
+        },
+        {
+          "caseId": "SALES-006",
+          "variation": "paid-refunded-and-failed-drawers-show-authoritative-item-access",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 4101,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case SALES-006 --commerce fake-pending"
+        },
+        {
+          "caseId": "CUSTOM-001",
+          "variation": "customer-list-includes-real-relationships-only",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2879,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CUSTOM-001 --commerce fake-pending"
+        },
+        {
+          "caseId": "CUSTOM-001",
+          "variation": "revoked-only-grant-retains-customer-without-spend-or-active-access",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 4201,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CUSTOM-001 --commerce fake-pending"
+        },
+        {
+          "caseId": "CUSTOM-003",
+          "variation": "unsupported-member-filters-are-empty-on-real-data",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2931,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CUSTOM-003 --commerce fake-pending"
+        },
+        {
+          "caseId": "CUSTOM-005",
+          "variation": "customer-detail-reconciles-spend-orders-access-and-identity",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2823,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CUSTOM-005 --commerce fake-pending"
+        },
+        {
+          "caseId": "CUSTOM-006",
+          "variation": "detail-tabs-are-read-only-and-reload-overview",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 4427,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CUSTOM-006 --commerce fake-pending"
+        },
+        {
+          "caseId": "CUSTOM-007",
+          "variation": "multi-item-purchases-and-failed-history-render-snapshots",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2867,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CUSTOM-007 --commerce fake-pending"
+        },
+        {
+          "caseId": "CUSTOM-007",
+          "variation": "customer-purchase-items-retain-title-and-price-after-product-edit",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3543,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CUSTOM-007 --commerce fake-pending"
+        },
+        {
+          "caseId": "CUSTOM-008",
+          "variation": "access-tab-maps-purchase-free-manual-and-revoked-grants",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3181,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CUSTOM-008 --commerce fake-pending"
+        },
+        {
+          "caseId": "ANALYTICS-001",
+          "variation": "real-period-data-and-revenue-orders-toggle",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3475,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case ANALYTICS-001 --commerce fake-pending"
+        },
+        {
+          "caseId": "ANALYTICS-002",
+          "variation": "database-events-reconcile-every-bucket-and-series",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 5437,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case ANALYTICS-002 --commerce fake-pending"
+        },
+        {
+          "caseId": "ANALYTICS-003",
+          "variation": "lifetime-customers-and-current-growth-match-real-history",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2912,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case ANALYTICS-003 --commerce fake-pending"
+        },
+        {
+          "caseId": "ANALYTICS-004",
+          "variation": "ranking-sums-item-revenue-and-excludes-refunds",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2995,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case ANALYTICS-004 --commerce fake-pending"
+        },
+        {
+          "caseId": "ANALYTICS-005",
+          "variation": "payment-health-denominator-and-failed-events-match-orders",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2931,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case ANALYTICS-005 --commerce fake-pending"
+        },
+        {
+          "caseId": "ANALYTICS-006",
+          "variation": "memberships-remain-unavailable-with-real-commerce",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3229,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case ANALYTICS-006 --commerce fake-pending"
+        },
+        {
+          "caseId": "SALES-009",
+          "variation": "late-order-detail-cannot-replace-the-selected-drawer",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 6818,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case SALES-009 --commerce fake-pending"
+        },
+        {
+          "caseId": "CUSTOM-010",
+          "variation": "late-customer-detail-cannot-replace-the-requested-profile",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 3972,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CUSTOM-010 --commerce fake-pending"
+        }
+      ]
+    }
+  ]
+}

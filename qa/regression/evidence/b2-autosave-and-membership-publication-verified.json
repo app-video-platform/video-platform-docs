@@ -1,0 +1,945 @@
+{
+  "note": "Initial B2 run reached 69 of 71 passes. Back uses the actual Products label. Membership debounce begins after the shared indicator settles. The final debounce run adds confirmed Download content and Overview readback.",
+  "runs": [
+    {
+      "run": {
+        "runId": "7065e3a72c58",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "batch": "B2"
+        },
+        "commerce": "fake-auto-success",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1451,
+          "storageMs": 2544,
+          "backendMs": 9304,
+          "frontendMs": 29485,
+          "setupMs": 33667,
+          "testsMs": 96849,
+          "cleanupMs": 854,
+          "wallMs": 131372
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 1
+      },
+      "results": [
+        {
+          "caseId": "PROD-006",
+          "variation": "creator-course-read-only-overview-and-normal-editor-preview-landing-navigation",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1972,
+          "path": "e2e/specs/management-overview.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-006"
+        },
+        {
+          "caseId": "PROD-006",
+          "variation": "creator-download-read-only-overview-and-normal-editor-preview-landing-navigation",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1876,
+          "path": "e2e/specs/management-overview.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-006"
+        },
+        {
+          "caseId": "PROD-006",
+          "variation": "creator-consultation-read-only-overview-and-normal-editor-preview-landing-navigation",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1860,
+          "path": "e2e/specs/management-overview.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-006"
+        },
+        {
+          "caseId": "PROD-006",
+          "variation": "creator-membership-read-only-overview-and-normal-editor-preview-landing-navigation",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1730,
+          "path": "e2e/specs/management-overview.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-006"
+        },
+        {
+          "caseId": "PROD-007",
+          "variation": "empty-course-and-download-outlines-have-explicit-copy",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1183,
+          "path": "e2e/specs/management-overview.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-007"
+        },
+        {
+          "caseId": "PROD-031",
+          "variation": "course-detail-string-summary-number-price-survives-management-reload-and-preview",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2083,
+          "path": "e2e/specs/management-overview.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-031"
+        },
+        {
+          "caseId": "PROD-031",
+          "variation": "download-detail-string-summary-number-price-survives-management-reload-and-preview",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2051,
+          "path": "e2e/specs/management-overview.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-031"
+        },
+        {
+          "caseId": "PROD-031",
+          "variation": "consultation-detail-string-summary-number-price-survives-management-reload-and-preview",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2045,
+          "path": "e2e/specs/management-overview.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-031"
+        },
+        {
+          "caseId": "PROD-031",
+          "variation": "membership-detail-string-summary-number-price-survives-management-reload-and-preview",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1776,
+          "path": "e2e/specs/management-overview.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-031"
+        },
+        {
+          "caseId": "PROD-001",
+          "variation": "creator-management-list-matches-all-supported-type-status-price-and-date-records",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1042,
+          "path": "e2e/specs/management-products.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-001"
+        },
+        {
+          "caseId": "PROD-002",
+          "variation": "creator-refinements-all-types-visible-statuses-sorts-and-clear-are-read-only",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1532,
+          "path": "e2e/specs/management-products.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-002"
+        },
+        {
+          "caseId": "PROD-003",
+          "variation": "empty-owner-search-miss-and-filter-miss-have-distinct-recovery",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1960,
+          "path": "e2e/specs/management-products.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-003"
+        },
+        {
+          "caseId": "PROD-005",
+          "variation": "only-published-rows-offer-public-preview-without-fake-lifecycle-actions",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1663,
+          "path": "e2e/specs/management-products.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-005"
+        },
+        {
+          "caseId": "PROD-008",
+          "variation": "creator-download-draft",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1132,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-008"
+        },
+        {
+          "caseId": "PROD-008",
+          "variation": "creator-consultation-draft",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1122,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-008"
+        },
+        {
+          "caseId": "PROD-008",
+          "variation": "creator-membership-draft",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1081,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-008"
+        },
+        {
+          "caseId": "PROD-021",
+          "variation": "publish-saved-course",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1682,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-021"
+        },
+        {
+          "caseId": "PROD-013",
+          "variation": "course-debounce-persists-latest-shared-fields-without-replacing-content-or-media",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3600,
+          "path": "e2e/specs/product-autosave.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-013"
+        },
+        {
+          "caseId": "PROD-013",
+          "variation": "download-debounce-persists-latest-shared-fields-without-replacing-content-or-media",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3592,
+          "path": "e2e/specs/product-autosave.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-013"
+        },
+        {
+          "caseId": "PROD-013",
+          "variation": "consultation-debounce-persists-latest-shared-fields-without-replacing-content-or-media",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3561,
+          "path": "e2e/specs/product-autosave.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-013"
+        },
+        {
+          "caseId": "PROD-013",
+          "variation": "membership-debounce-persists-latest-shared-fields-without-replacing-content-or-media",
+          "environment": "local-full-stack-browser",
+          "outcome": "FAILED",
+          "durationMs": 5972,
+          "failedStep": "Assertion at line 35",
+          "path": "e2e/specs/product-autosave.spec.ts",
+          "assertionLine": 35,
+          "rerun": "npm run qa:local -- --case PROD-013"
+        },
+        {
+          "caseId": "PROD-010",
+          "variation": "course-whitespace-draft-contract-and-explicit-name-correction",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1084,
+          "path": "e2e/specs/product-create.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-010"
+        },
+        {
+          "caseId": "PROD-010",
+          "variation": "download-whitespace-draft-contract-and-explicit-name-correction",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1025,
+          "path": "e2e/specs/product-create.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-010"
+        },
+        {
+          "caseId": "PROD-010",
+          "variation": "consultation-whitespace-draft-contract-and-explicit-name-correction",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1071,
+          "path": "e2e/specs/product-create.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-010"
+        },
+        {
+          "caseId": "PROD-010",
+          "variation": "membership-whitespace-draft-contract-and-explicit-name-correction",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1044,
+          "path": "e2e/specs/product-create.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-010"
+        },
+        {
+          "caseId": "PAPI-001",
+          "variation": "creator-cannot-assign-foreign-owner",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 284,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-001"
+        },
+        {
+          "caseId": "PAPI-002",
+          "variation": "admin-creates-for-creator-and-audits",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 300,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-002"
+        },
+        {
+          "caseId": "PAPI-003",
+          "variation": "invalid-admin-owners-create-no-product",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 243,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-003"
+        },
+        {
+          "caseId": "PAPI-004",
+          "variation": "user-role-denial",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 234,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-004"
+        },
+        {
+          "caseId": "PAPI-005",
+          "variation": "unrelated-creator-ownership-denial",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 246,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-005"
+        },
+        {
+          "caseId": "PAPI-007",
+          "variation": "patch-keeps-path-identity-and-course-children",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 148,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-007"
+        },
+        {
+          "caseId": "PAPI-010",
+          "variation": "owner-full-list-filters-visibility-and-content",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 702,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-010"
+        },
+        {
+          "caseId": "PAPI-018",
+          "variation": "reject-unready-course-then-publish",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 158,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-018"
+        },
+        {
+          "caseId": "PAPI-019",
+          "variation": "reject-unready-course-then-publish",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 140,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-019"
+        },
+        {
+          "caseId": "PAPI-021",
+          "variation": "download-needs-confirmed-file-before-publication",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 187,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-021"
+        },
+        {
+          "caseId": "PAPI-022",
+          "variation": "zero-price",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 159,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-022"
+        },
+        {
+          "caseId": "PAPI-023",
+          "variation": "zero-duration",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 156,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-023"
+        },
+        {
+          "caseId": "PAPI-023",
+          "variation": "negative-duration",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 148,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-023"
+        },
+        {
+          "caseId": "PAPI-024",
+          "variation": "missing-meeting-method",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 145,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-024"
+        },
+        {
+          "caseId": "PAPI-025",
+          "variation": "other-without-location",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 143,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-025"
+        },
+        {
+          "caseId": "PAPI-026",
+          "variation": "no-enabled-range",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 143,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-026"
+        },
+        {
+          "caseId": "PAPI-027",
+          "variation": "overlapping-ranges",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 161,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-027"
+        },
+        {
+          "caseId": "CONTENT-016",
+          "variation": "nested-path-substitution-leaves-other-course-unchanged",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 179,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-016"
+        },
+        {
+          "caseId": "QUIZ-004",
+          "variation": "rejects-invalid-definition-without-changing-saved-quiz",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 608,
+          "path": "e2e/specs/quiz-http.spec.ts",
+          "rerun": "npm run qa:local -- --case QUIZ-004"
+        },
+        {
+          "caseId": "QUIZ-005",
+          "variation": "validates-correctness-and-persists-valid-options",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 285,
+          "path": "e2e/specs/quiz-http.spec.ts",
+          "rerun": "npm run qa:local -- --case QUIZ-005"
+        },
+        {
+          "caseId": "QUIZ-006",
+          "variation": "validates-correctness-and-persists-valid-options",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 296,
+          "path": "e2e/specs/quiz-http.spec.ts",
+          "rerun": "npm run qa:local -- --case QUIZ-006"
+        },
+        {
+          "caseId": "QUIZ-007",
+          "variation": "validates-correctness-and-persists-valid-options",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 326,
+          "path": "e2e/specs/quiz-http.spec.ts",
+          "rerun": "npm run qa:local -- --case QUIZ-007"
+        },
+        {
+          "caseId": "QUIZ-008",
+          "variation": "learner-grant-cannot-author-and-owner-admin-can",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 521,
+          "path": "e2e/specs/quiz-http.spec.ts",
+          "rerun": "npm run qa:local -- --case QUIZ-008"
+        },
+        {
+          "caseId": "QUIZ-010",
+          "variation": "unenrolled-learners-cannot-play-or-submit",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 758,
+          "path": "e2e/specs/quiz-http.spec.ts",
+          "rerun": "npm run qa:local -- --case QUIZ-010"
+        },
+        {
+          "caseId": "QUIZ-011",
+          "variation": "single-and-true-false-score-correct-and-wrong-answers",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 398,
+          "path": "e2e/specs/quiz-http.spec.ts",
+          "rerun": "npm run qa:local -- --case QUIZ-011"
+        },
+        {
+          "caseId": "QUIZ-012",
+          "variation": "multi-choice-awards-points-only-for-the-correct-set",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 511,
+          "path": "e2e/specs/quiz-http.spec.ts",
+          "rerun": "npm run qa:local -- --case QUIZ-012"
+        },
+        {
+          "caseId": "QUIZ-013",
+          "variation": "omitted-answers-and-threshold-equality",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 309,
+          "path": "e2e/specs/quiz-http.spec.ts",
+          "rerun": "npm run qa:local -- --case QUIZ-013"
+        },
+        {
+          "caseId": "QUIZ-014",
+          "variation": "invalid-answer-associations-do-not-record-attempts",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 654,
+          "path": "e2e/specs/quiz-http.spec.ts",
+          "rerun": "npm run qa:local -- --case QUIZ-014"
+        },
+        {
+          "caseId": "QUIZ-009",
+          "variation": "learner-wire-and-persistence-contract",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 497,
+          "path": "e2e/specs/quiz-http.spec.ts",
+          "rerun": "npm run qa:local -- --case QUIZ-009"
+        },
+        {
+          "caseId": "QUIZ-015",
+          "variation": "learner-wire-and-persistence-contract",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 494,
+          "path": "e2e/specs/quiz-http.spec.ts",
+          "rerun": "npm run qa:local -- --case QUIZ-015"
+        },
+        {
+          "caseId": "QUIZ-017",
+          "variation": "learner-wire-and-persistence-contract",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 485,
+          "path": "e2e/specs/quiz-http.spec.ts",
+          "rerun": "npm run qa:local -- --case QUIZ-017"
+        },
+        {
+          "caseId": "PROD-008",
+          "variation": "creator-course-draft",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1153,
+          "path": "e2e/specs/runner.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-008"
+        },
+        {
+          "caseId": "PROD-007",
+          "variation": "old-overview-response-cannot-replace-new-id-and-error-retry-clears-old-content",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1292,
+          "path": "e2e/specs/management-overview.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-007"
+        },
+        {
+          "caseId": "PROD-004",
+          "variation": "actual-owner-summary-delay-rejection-and-explicit-retry",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 780,
+          "path": "e2e/specs/management-products.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-004"
+        },
+        {
+          "caseId": "PROD-015",
+          "variation": "products-waits-for-real-write-before-navigation",
+          "environment": "local-controlled-browser",
+          "outcome": "FAILED",
+          "durationMs": 9008,
+          "failedStep": "Assertion at line 68",
+          "path": "e2e/specs/product-autosave.spec.ts",
+          "assertionLine": 68,
+          "rerun": "npm run qa:local -- --case PROD-015"
+        },
+        {
+          "caseId": "PROD-016",
+          "variation": "preview-waits-for-real-write-before-navigation",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1203,
+          "path": "e2e/specs/product-autosave.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-016"
+        },
+        {
+          "caseId": "PROD-014",
+          "variation": "timed-save-failure-keeps-draft-and-next-edit-recovers",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 5223,
+          "path": "e2e/specs/product-autosave.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-014"
+        },
+        {
+          "caseId": "PROD-015",
+          "variation": "rejected-flush-retains-work-and-explicit-retry-saves-in-place",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1170,
+          "path": "e2e/specs/product-autosave.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-015"
+        },
+        {
+          "caseId": "PROD-009",
+          "variation": "course-empty-name-and-pending-button-keyboard-duplicates-do-not-create-extra-drafts",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 905,
+          "path": "e2e/specs/product-create.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-009"
+        },
+        {
+          "caseId": "PROD-010",
+          "variation": "course-network-server-errors-retain-form-and-retry-creates-real-draft",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1159,
+          "path": "e2e/specs/product-create.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-010"
+        },
+        {
+          "caseId": "PROD-009",
+          "variation": "download-empty-name-and-pending-button-keyboard-duplicates-do-not-create-extra-drafts",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 988,
+          "path": "e2e/specs/product-create.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-009"
+        },
+        {
+          "caseId": "PROD-010",
+          "variation": "download-network-server-errors-retain-form-and-retry-creates-real-draft",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1134,
+          "path": "e2e/specs/product-create.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-010"
+        },
+        {
+          "caseId": "PROD-009",
+          "variation": "consultation-empty-name-and-pending-button-keyboard-duplicates-do-not-create-extra-drafts",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 990,
+          "path": "e2e/specs/product-create.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-009"
+        },
+        {
+          "caseId": "PROD-010",
+          "variation": "consultation-network-server-errors-retain-form-and-retry-creates-real-draft",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1169,
+          "path": "e2e/specs/product-create.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-010"
+        },
+        {
+          "caseId": "PROD-009",
+          "variation": "membership-empty-name-and-pending-button-keyboard-duplicates-do-not-create-extra-drafts",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 987,
+          "path": "e2e/specs/product-create.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-009"
+        },
+        {
+          "caseId": "PROD-010",
+          "variation": "membership-network-server-errors-retain-form-and-retry-creates-real-draft",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1132,
+          "path": "e2e/specs/product-create.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-010"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "32a571aa0cee",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "PROD-013"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1362,
+          "storageMs": 2301,
+          "backendMs": 7292,
+          "frontendMs": 25795,
+          "setupMs": 29638,
+          "testsMs": 19807,
+          "cleanupMs": 831,
+          "wallMs": 50276
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "PROD-013",
+          "variation": "course-debounce-persists-latest-shared-fields-without-replacing-content-or-media",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 4107,
+          "path": "e2e/specs/product-autosave.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-013"
+        },
+        {
+          "caseId": "PROD-013",
+          "variation": "download-debounce-persists-latest-shared-fields-without-replacing-content-or-media",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3611,
+          "path": "e2e/specs/product-autosave.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-013"
+        },
+        {
+          "caseId": "PROD-013",
+          "variation": "consultation-debounce-persists-latest-shared-fields-without-replacing-content-or-media",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3655,
+          "path": "e2e/specs/product-autosave.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-013"
+        },
+        {
+          "caseId": "PROD-013",
+          "variation": "membership-debounce-persists-latest-shared-fields-without-replacing-content-or-media",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 6464,
+          "path": "e2e/specs/product-autosave.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-013"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "89871805e57a",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "PROD-015"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1390,
+          "backendMs": 7301,
+          "frontendMs": 27404,
+          "setupMs": 28958,
+          "testsMs": 4764,
+          "cleanupMs": 794,
+          "wallMs": 34517
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "PROD-015",
+          "variation": "products-waits-for-real-write-before-navigation",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1455,
+          "path": "e2e/specs/product-autosave.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-015"
+        },
+        {
+          "caseId": "PROD-015",
+          "variation": "rejected-flush-retains-work-and-explicit-retry-saves-in-place",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1221,
+          "path": "e2e/specs/product-autosave.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-015"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "3f7b6f57a3fd",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "PROD-013"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1400,
+          "storageMs": 2436,
+          "backendMs": 7900,
+          "frontendMs": 26609,
+          "setupMs": 30607,
+          "testsMs": 20722,
+          "cleanupMs": 833,
+          "wallMs": 52163
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "PROD-013",
+          "variation": "course-debounce-persists-latest-shared-fields-without-replacing-content-or-media",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 4326,
+          "path": "e2e/specs/product-autosave.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-013"
+        },
+        {
+          "caseId": "PROD-013",
+          "variation": "download-debounce-persists-latest-shared-fields-without-replacing-content-or-media",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3919,
+          "path": "e2e/specs/product-autosave.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-013"
+        },
+        {
+          "caseId": "PROD-013",
+          "variation": "consultation-debounce-persists-latest-shared-fields-without-replacing-content-or-media",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3844,
+          "path": "e2e/specs/product-autosave.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-013"
+        },
+        {
+          "caseId": "PROD-013",
+          "variation": "membership-debounce-persists-latest-shared-fields-without-replacing-content-or-media",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 6693,
+          "path": "e2e/specs/product-autosave.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-013"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "9716ca20e343",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "PROD-027",
+          "http-only": true
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": false,
+        "stages": {
+          "databaseMs": 1450,
+          "frontendMs": 0,
+          "backendMs": 7104,
+          "setupMs": 8699,
+          "testsMs": 2270,
+          "cleanupMs": 800,
+          "wallMs": 11770
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "PROD-027",
+          "variation": "draft-membership-cannot-publish-through-create-replace-or-patch",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 496,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-027 --http-only"
+        },
+        {
+          "caseId": "PROD-027",
+          "variation": "hidden-membership-cannot-publish-through-create-replace-or-patch",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 223,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-027 --http-only"
+        }
+      ]
+    }
+  ]
+}

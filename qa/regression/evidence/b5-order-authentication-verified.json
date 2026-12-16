@@ -1,0 +1,51 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "be5bdf2e6210",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "PAY-015",
+          "http-only": true
+        },
+        "commerce": "fake-auto-success",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": false,
+        "stages": {
+          "databaseMs": 1471,
+          "frontendMs": 0,
+          "backendMs": 7523,
+          "setupMs": 9180,
+          "testsMs": 2802,
+          "cleanupMs": 802,
+          "wallMs": 12785
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "PAY-015",
+          "variation": "order-read-buyer-and-admin-only",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 1084,
+          "path": "e2e/specs/commerce-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAY-015 --commerce fake-auto-success --http-only"
+        }
+      ]
+    }
+  ]
+}

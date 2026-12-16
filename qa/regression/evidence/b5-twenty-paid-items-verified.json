@@ -1,0 +1,96 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "ea485b0ff2fb",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "CART-012"
+        },
+        "commerce": "fake-auto-success",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1512,
+          "storageMs": 2533,
+          "backendMs": 9915,
+          "frontendMs": 31101,
+          "setupMs": 35312,
+          "testsMs": 11997,
+          "cleanupMs": 844,
+          "wallMs": 48154
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "CART-012",
+          "variation": "user-twenty-paid-items-grant-library-access-before-cart-clears",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1413,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-012 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "CART-012",
+          "variation": "creator-twenty-paid-items-grant-library-access-before-cart-clears",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1177,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-012 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "CART-012",
+          "variation": "admin-twenty-paid-items-grant-library-access-before-cart-clears",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1076,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-012 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "CART-012",
+          "variation": "guest-to-user-twenty-paid-items-grant-library-access-before-cart-clears",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1258,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-012 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "CART-012",
+          "variation": "guest-to-user",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1859,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-012"
+        },
+        {
+          "caseId": "CART-012",
+          "variation": "signed-in-creator",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1731,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-012"
+        }
+      ]
+    }
+  ]
+}

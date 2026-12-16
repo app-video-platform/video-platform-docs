@@ -1,0 +1,51 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "2157e14189aa",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "JOURNEY-008",
+          "http-only": true
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": false,
+        "stages": {
+          "databaseMs": 1408,
+          "frontendMs": 0,
+          "backendMs": 7130,
+          "setupMs": 8706,
+          "testsMs": 2421,
+          "cleanupMs": 810,
+          "wallMs": 11938
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "JOURNEY-008",
+          "variation": "landing-settings-writes-respect-owner-and-admin-permissions",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 773,
+          "path": "e2e/specs/environment-journeys.spec.ts",
+          "rerun": "npm run qa:local -- --case JOURNEY-008 --http-only"
+        }
+      ]
+    }
+  ]
+}

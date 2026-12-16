@@ -1,0 +1,160 @@
+{
+  "tool": "Jest",
+  "revision": "4c381a86bfa1353dda131c80346736df31074d78",
+  "results": [
+    {
+      "path": "src/core/api/services/auth/auth-api.test.ts",
+      "name": "Auth API getNewAPI returns data when GET resolves",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed",
+      "durationMs": 2
+    },
+    {
+      "path": "src/core/api/services/auth/auth-api.test.ts",
+      "name": "Auth API getNewAPI rethrows when GET rejects and logs the error",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed",
+      "durationMs": 6
+    },
+    {
+      "path": "src/core/api/services/auth/auth-api.test.ts",
+      "name": "Auth API registerUser bootstraps CSRF then registers with credentials and the returned token",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed",
+      "durationMs": 1
+    },
+    {
+      "path": "src/core/api/services/auth/auth-api.test.ts",
+      "name": "Auth API registerUser does not register when the CSRF bootstrap request fails",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed",
+      "durationMs": 1
+    },
+    {
+      "path": "src/core/api/services/auth/auth-api.test.ts",
+      "name": "Auth API registerUser rejects an invalid CSRF token without registering (undefined)",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed",
+      "durationMs": 0
+    },
+    {
+      "path": "src/core/api/services/auth/auth-api.test.ts",
+      "name": "Auth API registerUser rejects an invalid CSRF token without registering (null)",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed",
+      "durationMs": 1
+    },
+    {
+      "path": "src/core/api/services/auth/auth-api.test.ts",
+      "name": "Auth API registerUser rejects an invalid CSRF token without registering ()",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed",
+      "durationMs": 0
+    },
+    {
+      "path": "src/core/api/services/auth/auth-api.test.ts",
+      "name": "Auth API registerUser rejects an invalid CSRF token without registering (   )",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed",
+      "durationMs": 0
+    },
+    {
+      "path": "src/core/api/services/auth/auth-api.test.ts",
+      "name": "Auth API registerUser rejects an invalid CSRF token without registering (7)",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed",
+      "durationMs": 1
+    },
+    {
+      "path": "src/core/api/services/auth/auth-api.test.ts",
+      "name": "Auth API registerUser propagates registration rejection without logging request headers",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed",
+      "durationMs": 0
+    },
+    {
+      "path": "src/core/api/services/auth/auth-api.test.ts",
+      "name": "Auth API verifyEmailApi calls GET with token and withCredentials:false",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed",
+      "durationMs": 1
+    },
+    {
+      "path": "src/core/api/services/auth/auth-api.test.ts",
+      "name": "Auth API signInUser posts credentials and returns data",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed",
+      "durationMs": 0
+    },
+    {
+      "path": "src/core/api/services/auth/auth-api.test.ts",
+      "name": "Auth API signInUser rethrows on error and logs",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed",
+      "durationMs": 0
+    },
+    {
+      "path": "src/core/api/services/auth/auth-api.test.ts",
+      "name": "Auth API logoutAPI posts to logout and returns data",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed",
+      "durationMs": 0
+    },
+    {
+      "path": "src/core/api/services/auth/auth-api.test.ts",
+      "name": "Auth API logoutAPI rethrows on error and logs",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed",
+      "durationMs": 0
+    },
+    {
+      "path": "src/core/api/services/auth/auth-api.test.ts",
+      "name": "Auth API googleAPI posts idToken and returns data",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed",
+      "durationMs": 0
+    },
+    {
+      "path": "src/core/api/services/auth/auth-api.test.ts",
+      "name": "Auth API googleAPI rethrows on error and logs",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed",
+      "durationMs": 0
+    },
+    {
+      "path": "src/core/api/services/auth/auth-api.test.ts",
+      "name": "Auth API forgotPasswordAPI posts email and returns data",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed",
+      "durationMs": 1
+    },
+    {
+      "path": "src/core/api/services/auth/auth-api.test.ts",
+      "name": "Auth API forgotPasswordAPI rethrows on error and logs",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed",
+      "durationMs": 0
+    },
+    {
+      "path": "src/domains/app/components/google-sign-in-button/google-sign-in-button.test.tsx",
+      "name": "GoogleSignInButton component initializes and renders google sign in button if window.google is available",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed",
+      "durationMs": 12
+    },
+    {
+      "path": "src/domains/app/components/google-sign-in-button/google-sign-in-button.test.tsx",
+      "name": "GoogleSignInButton component initializes google sign in button after gsi-loaded event if window.google was not initially available",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed",
+      "durationMs": 1
+    },
+    {
+      "path": "src/domains/app/components/google-sign-in-button/google-sign-in-button.test.tsx",
+      "name": "GoogleSignInButton component handles credential response and navigates to dashboard on success",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed",
+      "durationMs": 2
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "note": "The current UI moves the item through either normal action and persists both local collections. The historical navigation-only behavior was not reproduced.",
+  "runs": [
+    {
+      "run": {
+        "runId": "e3c9c5b7caa1",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "CART-018"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1413,
+          "backendMs": 7701,
+          "frontendMs": 27231,
+          "setupMs": 28842,
+          "testsMs": 3315,
+          "cleanupMs": 799,
+          "wallMs": 32958
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "CART-018",
+          "variation": "dropdown-add-and-library-move-both-update-collections-before-navigation",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1373,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-018"
+        }
+      ]
+    }
+  ]
+}

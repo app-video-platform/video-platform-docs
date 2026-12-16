@@ -1,0 +1,97 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "f90f2a1d0e6b",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "SEC-015"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1451,
+          "backendMs": 7936,
+          "frontendMs": 26212,
+          "setupMs": 27828,
+          "testsMs": 3905,
+          "cleanupMs": 801,
+          "wallMs": 32535
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "SEC-015",
+          "variation": "mocks-disabled-browser-uses-local-reporting-api",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1612,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-015"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "87e31c0d574d",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "SEC-015",
+          "ui-mocks": true
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1473,
+          "backendMs": 11634,
+          "frontendMs": 32076,
+          "setupMs": 33715,
+          "testsMs": 4017,
+          "cleanupMs": 802,
+          "wallMs": 38535
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "SEC-015",
+          "variation": "mocks-enabled-browser-uses-local-reporting-api",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1633,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-015 --ui-mocks"
+        }
+      ]
+    }
+  ]
+}

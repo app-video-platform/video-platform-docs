@@ -1,0 +1,335 @@
+{
+  "tool": "Jest",
+  "results": [
+    {
+      "path": "src/domains/app/components/notifications-dropdown/notifications-dropdown.component.test.tsx",
+      "name": "opens from the keyboard and distinguishes unread notifications",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/components/notifications-dropdown/notifications-dropdown.component.test.tsx",
+      "name": "shows the empty state",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/products/products-api.test.ts",
+      "name": "Products API createProductAPI POSTs payload with withCredentials:true and returns data",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/products/products-api.test.ts",
+      "name": "Products API createProductAPI rethrows and logs on error",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/products/products-api.test.ts",
+      "name": "Products API updateProductDetailsAPI PATCHes payload with withCredentials:true and returns data",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/products/products-api.test.ts",
+      "name": "Products API updateProductDetailsAPI rethrows and logs on error",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/products/products-api.test.ts",
+      "name": "Products API deleteProductAPI DELETEs the canonical product resource and returns the deleted id",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/products/products-api.test.ts",
+      "name": "Products API deleteProductAPI rethrows and logs on error",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/products/products-api.test.ts",
+      "name": "Products API Sections createSectionAPI posts with withCredentials:true",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/products/products-api.test.ts",
+      "name": "Products API Sections updateSectionDetailsAPI patches the canonical section endpoint",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/products/products-api.test.ts",
+      "name": "Products API Sections deleteSectionAPI deletes the canonical section resource",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/products/products-api.test.ts",
+      "name": "Products API Lessons createLessonAPI posts with withCredentials:true",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/products/products-api.test.ts",
+      "name": "Products API Lessons updateLessonDetailsAPI patches the canonical lesson resource",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/products/products-api.test.ts",
+      "name": "Products API Lessons deleteLessonAPI deletes the canonical lesson resource",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/products/products-api.test.ts",
+      "name": "Products API Queries getAllProductsByUserIdAPI GETs with userId query",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/products/products-api.test.ts",
+      "name": "Products API Queries getProductByIdAPI GETs with product id only",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/products/products-api.test.ts",
+      "name": "Products API Queries getProductByProductIdAPI delegates to the id-only endpoint",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/products/products-api.test.ts",
+      "name": "Products API Queries normalizes nested details.sections in getProductByProductIdAPI",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/products/products-api.test.ts",
+      "name": "Products API Queries normalizes nested details.sections in getAllProductsByUserIdAPI",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/products/products-api.test.ts",
+      "name": "Products API Queries normalizes nested details.consultationDetails in getProductByProductIdAPI",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/products/products-api.test.ts",
+      "name": "Products API Queries normalizes consultation details from direct details in getProductByProductIdAPI",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/products/products-api.test.ts",
+      "name": "Products API Queries normalizes nested details.consultationDetails in getAllProductsByUserIdAPI",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/products/products-api.test.ts",
+      "name": "Products API Queries normalizes consultation details from direct details in getAllProductsByUserIdAPI",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/products/products-api.test.ts",
+      "name": "Products API Queries leaves Membership product responses as shared product data",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/products/products-api.test.ts",
+      "name": "Products API Queries getAllProductsMinimalAPI GETs min list",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/products/products-api.test.ts",
+      "name": "Products API Queries fetchProducts builds query with default sort createdAt,desc",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/products/products-api.test.ts",
+      "name": "Products API Queries fetchProducts builds query with provided sort field + order",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/products/products-api.test.ts",
+      "name": "Products API Queries getAllProductsMinimalByUserAPI GETs with userId query",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/products/products-api.test.ts",
+      "name": "Products API Queries getProductsByOwnerAPI GETs summary cards by owner id",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/products/products-api.test.ts",
+      "name": "Products API Media & files addImageToProductAPI POSTs file with productId",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/products/products-api.test.ts",
+      "name": "Products API Media & files removeImageFromProductAPI DELETEs by productId",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/products/products-api.test.ts",
+      "name": "Products API Media & files Product gallery APIs use the backend-supported Product media paths",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/products/products-api.test.ts",
+      "name": "Products API Media & files Product promo video APIs use the backend-supported Product media paths",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/products/products-api.test.ts",
+      "name": "Products API Media & files getPresignedUrlAPI GETs with canonical product/section params",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/products/products-api.test.ts",
+      "name": "Products API Media & files uploadToPresignedUrl calls fetch PUT with file and returns response on ok",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/products/products-api.test.ts",
+      "name": "Products API Media & files uploadToPresignedUrl throws when response.ok is false and logs",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/products/products-api.test.ts",
+      "name": "Products API Media & files confirmFileUploadAPI POSTs payload with CSRF header and withCredentials:true",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/products/products-api.test.ts",
+      "name": "Products API Media & files confirmFileUploadAPI uses empty CSRF header when cookie missing and rethrows errors",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/products/products-api.test.ts",
+      "name": "Products API Media & files uploadDownloadSectionFileAPI runs presign, upload and confirm in order",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/products/products-api.test.ts",
+      "name": "Products API Media & files allows a confirmed retry after the presign step fails",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/products/products-api.test.ts",
+      "name": "Products API Media & files allows a confirmed retry after the storage step fails",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/products/products-api.test.ts",
+      "name": "Products API Media & files allows a confirmed retry after the confirmation step fails",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/products/products-api.test.ts",
+      "name": "Products API Error logging parity (spot checks) logs on getAllProductsMinimalAPI error",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/products/products-api.test.ts",
+      "name": "Products API Error logging parity (spot checks) logs on getPresignedUrlAPI error",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/store/listeners/product-listeners.test.ts",
+      "name": "product listeners dispatches success notifications for create and update product flows",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/store/listeners/product-listeners.test.ts",
+      "name": "product listeners starts a fresh session with no notifications and marks each new success as unread",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/store/listeners/product-listeners.test.ts",
+      "name": "product listeners keeps the prior notification when create Product fails",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/store/listeners/product-listeners.test.ts",
+      "name": "product listeners keeps the prior notification when update Product fails",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/store/listeners/product-listeners.test.ts",
+      "name": "product listeners keeps the prior notification when upload image fails",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/store/listeners/product-listeners.test.ts",
+      "name": "product listeners keeps the prior notification when create section fails",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/store/listeners/product-listeners.test.ts",
+      "name": "product listeners keeps the prior notification when update section fails",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/store/listeners/product-listeners.test.ts",
+      "name": "product listeners keeps the prior notification when create lesson fails",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/store/listeners/product-listeners.test.ts",
+      "name": "product listeners keeps the prior notification when update lesson fails",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/store/listeners/product-listeners.test.ts",
+      "name": "product listeners dispatches section notifications with the section title in both messages",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/store/listeners/product-listeners.test.ts",
+      "name": "product listeners dispatches lesson notifications with the lesson title in both messages",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    }
+  ]
+}

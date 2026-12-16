@@ -1,0 +1,144 @@
+{
+  "note": "Real migrated PostgreSQL and issued-session contracts for Download metadata and unsupported Reviews. S3Mock confirms local byte retention only.",
+  "runs": [
+    {
+      "run": {
+        "runId": "b29c69fc481c",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "FILE-010"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1138,
+          "storageMs": 1914,
+          "backendMs": 5877,
+          "frontendMs": 20896,
+          "setupMs": 24058,
+          "testsMs": 5722,
+          "cleanupMs": 805,
+          "wallMs": 30586
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "FILE-010",
+          "variation": "owner-confirmed-metadata-delete-keeps-sibling-and-independently-stored-bytes",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 733,
+          "path": "e2e/specs/download-file-deletion.spec.ts",
+          "rerun": "npm run qa:local -- --case FILE-010"
+        },
+        {
+          "caseId": "FILE-010",
+          "variation": "owner-browser-cancel-and-confirm-remove-only-the-selected-file",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1535,
+          "path": "e2e/specs/download-file-deletion.spec.ts",
+          "rerun": "npm run qa:local -- --case FILE-010"
+        },
+        {
+          "caseId": "FILE-010",
+          "variation": "admin-confirmed-metadata-delete-keeps-sibling-and-independently-stored-bytes",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 264,
+          "path": "e2e/specs/download-file-deletion.spec.ts",
+          "rerun": "npm run qa:local -- --case FILE-010"
+        },
+        {
+          "caseId": "FILE-010",
+          "variation": "admin-browser-cancel-and-confirm-remove-only-the-selected-file",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1467,
+          "path": "e2e/specs/download-file-deletion.spec.ts",
+          "rerun": "npm run qa:local -- --case FILE-010"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "30d293d64096",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "LOCAL-008",
+          "http-only": true
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": false,
+        "stages": {
+          "databaseMs": 1209,
+          "frontendMs": 0,
+          "backendMs": 5686,
+          "setupMs": 7041,
+          "testsMs": 2375,
+          "cleanupMs": 779,
+          "wallMs": 10196
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "LOCAL-008",
+          "variation": "creator-legacy-review-client-actions-have-no-server-handler-or-persistence",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 517,
+          "path": "e2e/specs/local-reviews.spec.ts",
+          "rerun": "npm run qa:local -- --case LOCAL-008 --http-only"
+        },
+        {
+          "caseId": "LOCAL-008",
+          "variation": "user-legacy-review-client-actions-have-no-server-handler-or-persistence",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 402,
+          "path": "e2e/specs/local-reviews.spec.ts",
+          "rerun": "npm run qa:local -- --case LOCAL-008 --http-only"
+        },
+        {
+          "caseId": "LOCAL-008",
+          "variation": "admin-legacy-review-client-actions-have-no-server-handler-or-persistence",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 289,
+          "path": "e2e/specs/local-reviews.spec.ts",
+          "rerun": "npm run qa:local -- --case LOCAL-008 --http-only"
+        }
+      ]
+    }
+  ]
+}

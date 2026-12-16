@@ -1,0 +1,243 @@
+{
+  "note": "Focused production and development cases. NAV-015 separates canonical marketplace navigation from the missing account Settings entry.",
+  "runs": [
+    {
+      "run": {
+        "runId": "f3b78281765b",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "NAV-014"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1280,
+          "backendMs": 6082,
+          "frontendMs": 19979,
+          "setupMs": 21390,
+          "testsMs": 3045,
+          "cleanupMs": 784,
+          "wallMs": 25219
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "NAV-014",
+          "variation": "creator-sidebar-links-reach-their-destinations-and-help-remains-disabled",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1379,
+          "path": "e2e/specs/navigation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-014"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "b039aab11df8",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "NAV-015"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1237,
+          "backendMs": 6289,
+          "frontendMs": 21686,
+          "setupMs": 23070,
+          "testsMs": 3466,
+          "cleanupMs": 779,
+          "wallMs": 27316
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "NAV-015",
+          "variation": "user-marketplace-links-from-product-search-and-library-child-use-canonical-paths",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1948,
+          "path": "e2e/specs/navigation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-015"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "8491ebe344eb",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "NAV-012"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1095,
+          "backendMs": 5680,
+          "frontendMs": 19522,
+          "setupMs": 20750,
+          "testsMs": 4807,
+          "cleanupMs": 775,
+          "wallMs": 26333
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "NAV-012",
+          "variation": "production-guest-public-dev-dashboard-and-mode-specific-route-inventory",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 585,
+          "path": "e2e/specs/navigation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-012"
+        },
+        {
+          "caseId": "NAV-012",
+          "variation": "production-user-public-dev-dashboard-and-mode-specific-route-inventory",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 939,
+          "path": "e2e/specs/navigation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-012"
+        },
+        {
+          "caseId": "NAV-012",
+          "variation": "production-creator-public-dev-dashboard-and-mode-specific-route-inventory",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 849,
+          "path": "e2e/specs/navigation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-012"
+        },
+        {
+          "caseId": "NAV-012",
+          "variation": "production-admin-public-dev-dashboard-and-mode-specific-route-inventory",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 864,
+          "path": "e2e/specs/navigation-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-012"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "99d32c8a2fa5",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "NAV-012"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "development",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1171,
+          "backendMs": 5880,
+          "frontendMs": 7037,
+          "setupMs": 8336,
+          "testsMs": 11120,
+          "cleanupMs": 775,
+          "wallMs": 20233
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "NAV-012",
+          "variation": "development-guest-public-dev-dashboard-and-mode-specific-route-inventory",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1921,
+          "path": "e2e/specs/navigation-browser.spec.ts",
+          "rerun": "QA_WEBPACK_MODE=development npm run qa:local -- --case NAV-012"
+        },
+        {
+          "caseId": "NAV-012",
+          "variation": "development-user-public-dev-dashboard-and-mode-specific-route-inventory",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2700,
+          "path": "e2e/specs/navigation-browser.spec.ts",
+          "rerun": "QA_WEBPACK_MODE=development npm run qa:local -- --case NAV-012"
+        },
+        {
+          "caseId": "NAV-012",
+          "variation": "development-creator-public-dev-dashboard-and-mode-specific-route-inventory",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2532,
+          "path": "e2e/specs/navigation-browser.spec.ts",
+          "rerun": "QA_WEBPACK_MODE=development npm run qa:local -- --case NAV-012"
+        },
+        {
+          "caseId": "NAV-012",
+          "variation": "development-admin-public-dev-dashboard-and-mode-specific-route-inventory",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2512,
+          "path": "e2e/specs/navigation-browser.spec.ts",
+          "rerun": "QA_WEBPACK_MODE=development npm run qa:local -- --case NAV-012"
+        }
+      ]
+    }
+  ]
+}

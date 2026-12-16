@@ -1,0 +1,469 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "99d8d2ffe9b0",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "batch": "B7",
+          "commerce": "fake-auto-success"
+        },
+        "commerce": "fake-auto-success",
+        "uiMode": "production",
+        "stages": {
+          "databaseMs": 6026,
+          "backendMs": 36373,
+          "frontendMs": 117462,
+          "setupMs": 124279,
+          "testsMs": 143432,
+          "cleanupMs": 981,
+          "wallMs": 268694
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "ADMIN-001",
+          "variation": "-app-tiles-open-management-pages",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 6178,
+          "path": "e2e/specs/admin-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-001"
+        },
+        {
+          "caseId": "ADMIN-001",
+          "variation": "-app-admin-tiles-open-management-pages",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 4698,
+          "path": "e2e/specs/admin-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-001"
+        },
+        {
+          "caseId": "ADMIN-002",
+          "variation": "browser-user-search-and-role-refinement-reset-pagination",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 5691,
+          "path": "e2e/specs/admin-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-002"
+        },
+        {
+          "caseId": "ADMIN-007",
+          "variation": "browser-product-pages-and-combined-owner-type-status-filters",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 5475,
+          "path": "e2e/specs/admin-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-007"
+        },
+        {
+          "caseId": "ADMIN-007",
+          "variation": "published-hidden-draft-and-description-owner-search",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3273,
+          "path": "e2e/specs/admin-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-007"
+        },
+        {
+          "caseId": "ADMIN-011",
+          "variation": "browser-audit-paging-and-case-insensitive-filters",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 5908,
+          "path": "e2e/specs/admin-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-011"
+        },
+        {
+          "caseId": "ADMIN-008",
+          "variation": "creator-assigned-course-draft-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 5215,
+          "path": "e2e/specs/admin-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-008"
+        },
+        {
+          "caseId": "ADMIN-008",
+          "variation": "creator-assigned-download-draft-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 4492,
+          "path": "e2e/specs/admin-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-008"
+        },
+        {
+          "caseId": "ADMIN-008",
+          "variation": "creator-assigned-consultation-draft-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 4641,
+          "path": "e2e/specs/admin-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-008"
+        },
+        {
+          "caseId": "ADMIN-008",
+          "variation": "creator-assigned-membership-draft-survives-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 5090,
+          "path": "e2e/specs/admin-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-008"
+        },
+        {
+          "caseId": "ADMIN-008",
+          "variation": "missing-and-noncreator-owner-cannot-create",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 5836,
+          "path": "e2e/specs/admin-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-008"
+        },
+        {
+          "caseId": "ADMIN-009",
+          "variation": "published-view-and-authorized-workspace",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 4170,
+          "path": "e2e/specs/admin-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-009"
+        },
+        {
+          "caseId": "ADMIN-009",
+          "variation": "draft-view-and-authorized-workspace",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 4311,
+          "path": "e2e/specs/admin-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-009"
+        },
+        {
+          "caseId": "ADMIN-010",
+          "variation": "cancel-delete-and-guarded-purchase-retain-correct-rows",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 4413,
+          "path": "e2e/specs/admin-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-010"
+        },
+        {
+          "caseId": "ADMIN-015",
+          "variation": "selector-is-limited-to-first-hundred-and-explicit-owner-still-works",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3689,
+          "path": "e2e/specs/admin-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-015"
+        },
+        {
+          "caseId": "ADMIN-002",
+          "variation": "user-search-and-role-filter-paginate",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 532,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-002"
+        },
+        {
+          "caseId": "ADMIN-003",
+          "variation": "role-replacement-persists-and-audits-each-transition",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 1494,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-003"
+        },
+        {
+          "caseId": "ADMIN-005",
+          "variation": "role-change-revokes-refresh-and-new-login-uses-new-role",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 783,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-005"
+        },
+        {
+          "caseId": "ADMIN-005",
+          "variation": "user-to-creator-old-jwt-and-current-profile",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 1306,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-005"
+        },
+        {
+          "caseId": "ADMIN-005",
+          "variation": "user-to-admin-old-jwt-and-current-profile",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 1273,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-005"
+        },
+        {
+          "caseId": "ADMIN-005",
+          "variation": "creator-to-user-old-jwt-and-current-profile",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 1292,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-005"
+        },
+        {
+          "caseId": "ADMIN-005",
+          "variation": "creator-to-admin-old-jwt-and-current-profile",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 1278,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-005"
+        },
+        {
+          "caseId": "ADMIN-005",
+          "variation": "admin-to-user-old-jwt-and-current-profile",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 1272,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-005"
+        },
+        {
+          "caseId": "ADMIN-005",
+          "variation": "admin-to-creator-old-jwt-and-current-profile",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 1296,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-005"
+        },
+        {
+          "caseId": "ADMIN-006",
+          "variation": "invalid-role-targets-and-payloads-do-not-mutate-users",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 809,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-006"
+        },
+        {
+          "caseId": "ADMIN-007",
+          "variation": "product-search-and-combined-filters-paginate",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 975,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-007"
+        },
+        {
+          "caseId": "ADMIN-011",
+          "variation": "audit-distinguishes-creator-and-admin-edits",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 578,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-011"
+        },
+        {
+          "caseId": "ADMIN-014",
+          "variation": "audit-distinguishes-creator-and-admin-edits",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 582,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-014"
+        },
+        {
+          "caseId": "ADMIN-004",
+          "variation": "final-admin-role-cannot-be-removed",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 302,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-004"
+        },
+        {
+          "caseId": "ADMIN-013",
+          "variation": "admin-read-routes-require-admin-role",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 1547,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-013"
+        },
+        {
+          "caseId": "SALES-011",
+          "variation": "order-list-and-detail-are-creator-scoped",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 935,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case SALES-011"
+        },
+        {
+          "caseId": "CUSTOM-012",
+          "variation": "customer-relationship-and-reporting-role-scope",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 1429,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case CUSTOM-012"
+        },
+        {
+          "caseId": "SALES-012",
+          "variation": "reporting-creator-role-gate",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 758,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case SALES-012"
+        },
+        {
+          "caseId": "ANALYTICS-008",
+          "variation": "reporting-creator-role-gate",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 769,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ANALYTICS-008"
+        },
+        {
+          "caseId": "ANALYTICS-013",
+          "variation": "reporting-creator-role-gate",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 737,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ANALYTICS-013"
+        },
+        {
+          "caseId": "ANALYTICS-014",
+          "variation": "paid-then-refunded-order-reconciles-reporting",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 917,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ANALYTICS-014"
+        },
+        {
+          "caseId": "SALES-010",
+          "variation": "rejects-invalid-filters-and-page-bounds",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 329,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case SALES-010"
+        },
+        {
+          "caseId": "CUSTOM-011",
+          "variation": "rejects-invalid-filters-and-page-bounds",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 364,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case CUSTOM-011"
+        },
+        {
+          "caseId": "SALES-012",
+          "variation": "guest-browser-cannot-mount-creator-sales",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1051,
+          "path": "e2e/specs/reporting-role-gates.spec.ts",
+          "rerun": "npm run qa:local -- --case SALES-012"
+        },
+        {
+          "caseId": "SALES-012",
+          "variation": "user-browser-cannot-mount-creator-sales",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2089,
+          "path": "e2e/specs/reporting-role-gates.spec.ts",
+          "rerun": "npm run qa:local -- --case SALES-012"
+        },
+        {
+          "caseId": "SALES-012",
+          "variation": "admin-browser-cannot-mount-creator-sales",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2274,
+          "path": "e2e/specs/reporting-role-gates.spec.ts",
+          "rerun": "npm run qa:local -- --case SALES-012"
+        },
+        {
+          "caseId": "ADMIN-010",
+          "variation": "guarded-deletion-provides-visible-rejection",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 8889,
+          "failedStep": "Show a visible rejection for the guarded Admin deletion",
+          "observations": {
+            "admin-delete-statuses": "409,1,0"
+          },
+          "issue": "QA-003",
+          "path": "e2e/specs/admin-browser.spec.ts",
+          "assertionLine": 477,
+          "rerun": "npm run qa:local -- --case ADMIN-010"
+        },
+        {
+          "caseId": "ADMIN-003",
+          "variation": "pending-failed-and-successful-role-replacement-match-persistence",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 4048,
+          "path": "e2e/specs/admin-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-003"
+        },
+        {
+          "caseId": "ADMIN-012",
+          "variation": "users-loading-empty-error-and-reload-recovery",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 3392,
+          "path": "e2e/specs/admin-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-012"
+        },
+        {
+          "caseId": "ADMIN-012",
+          "variation": "products-loading-empty-error-and-reload-recovery",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 2980,
+          "path": "e2e/specs/admin-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-012"
+        },
+        {
+          "caseId": "ADMIN-012",
+          "variation": "audit-loading-empty-error-and-reload-recovery",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 3211,
+          "path": "e2e/specs/admin-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-012"
+        },
+        {
+          "caseId": "ADMIN-015",
+          "variation": "selector-load-failure-retries-with-real-creators",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 2619,
+          "path": "e2e/specs/admin-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-015"
+        }
+      ]
+    }
+  ]
+}

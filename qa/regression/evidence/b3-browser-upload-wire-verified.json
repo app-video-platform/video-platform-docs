@@ -1,0 +1,123 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "b5e510ff9d12",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "MEDIA-003"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1248,
+          "storageMs": 2132,
+          "backendMs": 7493,
+          "frontendMs": 22912,
+          "setupMs": 26524,
+          "testsMs": 11380,
+          "cleanupMs": 820,
+          "wallMs": 38726
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "MEDIA-003",
+          "variation": "raw-mime-controls-and-readback",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 576,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-003"
+        },
+        {
+          "caseId": "MEDIA-003",
+          "variation": "owner-course-uploader-sends-file-bytes-and-mime-on-all-media-paths",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1251,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-003"
+        },
+        {
+          "caseId": "MEDIA-003",
+          "variation": "owner-download-uploader-sends-file-bytes-and-mime-on-all-media-paths",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1097,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-003"
+        },
+        {
+          "caseId": "MEDIA-003",
+          "variation": "owner-consultation-uploader-sends-file-bytes-and-mime-on-all-media-paths",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1015,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-003"
+        },
+        {
+          "caseId": "MEDIA-003",
+          "variation": "owner-membership-uploader-sends-file-bytes-and-mime-on-all-media-paths",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1029,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-003"
+        },
+        {
+          "caseId": "MEDIA-003",
+          "variation": "admin-course-uploader-sends-file-bytes-and-mime-on-all-media-paths",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1034,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-003"
+        },
+        {
+          "caseId": "MEDIA-003",
+          "variation": "admin-download-uploader-sends-file-bytes-and-mime-on-all-media-paths",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1006,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-003"
+        },
+        {
+          "caseId": "MEDIA-003",
+          "variation": "admin-consultation-uploader-sends-file-bytes-and-mime-on-all-media-paths",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1018,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-003"
+        },
+        {
+          "caseId": "MEDIA-003",
+          "variation": "admin-membership-uploader-sends-file-bytes-and-mime-on-all-media-paths",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1014,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-003"
+        }
+      ]
+    }
+  ]
+}

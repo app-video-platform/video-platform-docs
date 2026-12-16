@@ -1,0 +1,59 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "108471482601",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "ENV-013"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1549,
+          "backendMs": 11793,
+          "frontendMs": 39939,
+          "setupMs": 41646,
+          "testsMs": 6069,
+          "cleanupMs": 830,
+          "wallMs": 48547
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "ENV-013",
+          "variation": "admin-search-encodes-literal-text-and-omits-cleared-role",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1693,
+          "path": "e2e/specs/environment-journeys.spec.ts",
+          "rerun": "npm run qa:local -- --case ENV-013"
+        },
+        {
+          "caseId": "ENV-013",
+          "variation": "customer-search-and-all-product-filter-restore-the-server-defaults",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1852,
+          "path": "e2e/specs/environment-journeys.spec.ts",
+          "rerun": "npm run qa:local -- --case ENV-013"
+        }
+      ]
+    }
+  ]
+}

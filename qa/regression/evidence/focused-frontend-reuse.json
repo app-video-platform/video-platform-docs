@@ -1,0 +1,501 @@
+{
+  "revision": "4c381a86bfa1353dda131c80346736df31074d78",
+  "dirty": true,
+  "tool": "Jest",
+  "passed": 95,
+  "failed": 0,
+  "suites": 14,
+  "suitesRun": [
+    "src/core/store/auth-store/auth-session.integration.test.ts",
+    "src/core/store/shop-cart/shop-cart.slice.test.ts",
+    "src/core/store/wishlist/wishlist.slice.test.ts",
+    "src/domains/app/components/google-sign-in-button/google-sign-in-button.test.tsx",
+    "src/domains/app/components/notifications-dropdown/notifications-dropdown.component.test.tsx",
+    "src/domains/app/components/wishlist-dropdown/wishlist-dropdown.component.test.tsx",
+    "src/domains/app/features/settings/settings-tabs/settings-placeholder-validation.test.tsx",
+    "src/domains/app/features/smart-search/smart-search.component.test.tsx",
+    "src/domains/app/pages/normal-user-specific/cart/cart.component.test.tsx",
+    "src/domains/app/pages/search-page/search-page.component.test.tsx",
+    "src/domains/app/routes/app-router.test.tsx",
+    "src/domains/auth/pages/sign-in/sign-in.test.tsx",
+    "src/domains/marketing/shared/components/contact-form/contact-form.component.test.tsx",
+    "src/domains/marketing/widgets/nav/nav.test.tsx"
+  ],
+  "results": [
+    {
+      "path": "src/domains/app/pages/search-page/search-page.component.test.tsx",
+      "name": "SearchResultsPage URL state loads a deep-linked zero-based page and displays a one-based label",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/search-page/search-page.component.test.tsx",
+      "name": "SearchResultsPage URL state uses the URL page when navigating Back and Forward",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/search-page/search-page.component.test.tsx",
+      "name": "SearchResultsPage URL state starts a submitted new search on page zero and syncs heading and navbar",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/search-page/search-page.component.test.tsx",
+      "name": "SearchResultsPage URL state resets the page when submitting the same term from a later page",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/search-page/search-page.component.test.tsx",
+      "name": "SearchResultsPage URL state preserves encoded special characters as the search term",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/search-page/search-page.component.test.tsx",
+      "name": "SearchResultsPage URL state supports a direct empty-term search without displaying page zero",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/search-page/search-page.component.test.tsx",
+      "name": "SearchResultsPage URL state ignores a late response for the previous search term",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/search-page/search-page.component.test.tsx",
+      "name": "SearchResultsPage URL state normalizes malformed page -2 without adding history",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/search-page/search-page.component.test.tsx",
+      "name": "SearchResultsPage URL state normalizes malformed page nonsense without adding history",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/search-page/search-page.component.test.tsx",
+      "name": "SearchResultsPage URL state normalizes malformed page  without adding history",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/search-page/search-page.component.test.tsx",
+      "name": "SearchResultsPage URL state normalizes an empty result page label without claiming the backend has more pages",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/search-page/search-page.component.test.tsx",
+      "name": "SearchResultsPage URL state does not invent a page count for a deep link with no returned rows",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/smart-search/smart-search.component.test.tsx",
+      "name": "SmartSearch query freshness submits the current raw query after replacing a highlighted old suggestion",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/smart-search/smart-search.component.test.tsx",
+      "name": "SmartSearch query freshness keeps intentional current-query keyboard selection and synchronizes on history navigation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/smart-search/smart-search.component.test.tsx",
+      "name": "SmartSearch query freshness uses the highlighted suggestion only when it belongs to the current query",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/smart-search/smart-search.component.test.tsx",
+      "name": "SmartSearch query freshness uses the raw query when no suggestion is highlighted",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/smart-search/smart-search.component.test.tsx",
+      "name": "SmartSearch query freshness supports selecting a current suggestion with the mouse",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/smart-search/smart-search.component.test.tsx",
+      "name": "SmartSearch query freshness does not show an older asynchronous response after a newer query resolves",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/smart-search/smart-search.component.test.tsx",
+      "name": "SmartSearch query freshness clears selection on Escape and on clearing the query",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/auth/pages/sign-in/sign-in.test.tsx",
+      "name": "SignIn component renders the sign in form with email and password inputs and a submit button",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/auth/pages/sign-in/sign-in.test.tsx",
+      "name": "SignIn component shows validation errors for empty fields and invalid email format",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/auth/pages/sign-in/sign-in.test.tsx",
+      "name": "SignIn component keeps password guidance in a stable position and accepts the first pointer submit",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/auth/pages/sign-in/sign-in.test.tsx",
+      "name": "SignIn component submits from the password field with Enter",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/auth/pages/sign-in/sign-in.test.tsx",
+      "name": "SignIn component submits the form and navigates to dashboard when onboardingCompleted is true",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/auth/pages/sign-in/sign-in.test.tsx",
+      "name": "SignIn component submits the form with valid data and navigates to onboarding if onboardingCompleted is false",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/auth/pages/sign-in/sign-in.test.tsx",
+      "name": "SignIn component does not submit the form when validation fails",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/components/wishlist-dropdown/wishlist-dropdown.component.test.tsx",
+      "name": "WishlistDropdown Add to cart adds the product, updates total, removes it from Wishlist, and supports Enter",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/components/wishlist-dropdown/wishlist-dropdown.component.test.tsx",
+      "name": "WishlistDropdown Add to cart does not duplicate a cart item when Add to cart is activated again",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/components/wishlist-dropdown/wishlist-dropdown.component.test.tsx",
+      "name": "WishlistDropdown Add to cart does not navigate when an item has no valid Cart price",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/normal-user-specific/cart/cart.component.test.tsx",
+      "name": "<Cart /> Commerce checkout keeps free enrollment out of paid Commerce checkout",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/normal-user-specific/cart/cart.component.test.tsx",
+      "name": "<Cart /> Commerce checkout takes a Creator to the shared Library after successful free enrollment",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/normal-user-specific/cart/cart.component.test.tsx",
+      "name": "<Cart /> Commerce checkout rejects mixed free and paid carts in the UI",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/normal-user-specific/cart/cart.component.test.tsx",
+      "name": "<Cart /> Commerce checkout clears the cart only after a paid order is confirmed",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/normal-user-specific/cart/cart.component.test.tsx",
+      "name": "<Cart /> Commerce checkout retains the cart while a paid order is pending",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/normal-user-specific/cart/cart.component.test.tsx",
+      "name": "<Cart /> Commerce checkout retains the cart for a FAILED paid order",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/normal-user-specific/cart/cart.component.test.tsx",
+      "name": "<Cart /> Commerce checkout retains the cart for a EXPIRED paid order",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/normal-user-specific/cart/cart.component.test.tsx",
+      "name": "<Cart /> Commerce checkout retains the cart for a REFUNDED paid order",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/marketing/widgets/nav/nav.test.tsx",
+      "name": "Navigation component renders navigation links and Register/Sign In buttons when no user is present",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/marketing/widgets/nav/nav.test.tsx",
+      "name": "Navigation component opens and dismisses navigation with Escape, restoring focus",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/marketing/widgets/nav/nav.test.tsx",
+      "name": "Navigation component does not show guest actions while the session is resolving",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/marketing/widgets/nav/nav.test.tsx",
+      "name": "Navigation component renders user profile dropdown when a user is present",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/marketing/widgets/nav/nav.test.tsx",
+      "name": "Navigation component calls navigate with \"/auth/signup\" when Register button is clicked",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/marketing/widgets/nav/nav.test.tsx",
+      "name": "Navigation component calls navigate with \"/auth/login\" when Sign In button is clicked",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/settings/settings-tabs/settings-placeholder-validation.test.tsx",
+      "name": "Subscriptions placeholder validation validates on blur, associates the message, and clears it after correction",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/settings/settings-tabs/settings-placeholder-validation.test.tsx",
+      "name": "Privacy placeholder validation validates on blur, associates the message, and clears it after correction",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/settings/settings-tabs/settings-placeholder-validation.test.tsx",
+      "name": "Notifications placeholder validation validates on blur, associates the message, and clears it after correction",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/components/notifications-dropdown/notifications-dropdown.component.test.tsx",
+      "name": "opens from the keyboard and distinguishes unread notifications",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/components/notifications-dropdown/notifications-dropdown.component.test.tsx",
+      "name": "shows the empty state",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/marketing/shared/components/contact-form/contact-form.component.test.tsx",
+      "name": "keeps the agreement checkbox in sync when toggled on and off",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/marketing/shared/components/contact-form/contact-form.component.test.tsx",
+      "name": "supports Tab and Space while keeping the visual state synchronized",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "AppRouter role routing resolves / to the admin dashboard for admins",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "AppRouter role routing resolves / to the creator dashboard for creators",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "AppRouter role routing resolves / to normal home for users",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "AppRouter role routing preserves the app-prefixed onboarding entry for CREATOR",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "AppRouter role routing preserves the app-prefixed onboarding entry for USER",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "AppRouter role routing preserves the app-prefixed onboarding entry for ADMIN",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "AppRouter role routing renders admin user management for admins",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "AppRouter role routing allows USER to reach the shared server-backed Library route",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "AppRouter role routing allows CREATOR to reach the shared server-backed Library route",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "AppRouter role routing allows ADMIN to reach the shared server-backed Library route",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "AppRouter role routing renders creator customer routes for creators",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "AppRouter role routing does not render Creator-only /customers route for admins",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "AppRouter role routing does not render Creator-only /customers/cust-1 route for admins",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "AppRouter role routing does not render Creator-only /sales route for admins",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "AppRouter role routing does not render Creator-only /analytics route for admins",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "AppRouter role routing does not render Creator-only /storefront route for admins",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "AppRouter role routing renders the Product Overview route without colliding with Product Workspace routes",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "AppRouter role routing renders the Creator Storefront route and redirects the legacy preview route",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "AppRouter role routing keeps the public Storefront route available to null",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "AppRouter role routing keeps the public Storefront route available to [ 'USER' ]",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "AppRouter role routing keeps the public Storefront route available to [ 'CREATOR' ]",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "AppRouter role routing keeps the public Storefront route available to [ 'ADMIN' ]",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/store/auth-store/auth-session.integration.test.ts",
+      "name": "session lifecycle through real thunks and HTTP interceptors signs in, establishes the profile, then logs out locally before the server completes",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/store/auth-store/auth-session.integration.test.ts",
+      "name": "session lifecycle through real thunks and HTTP interceptors ignores late sign-in completion after explicit logout and never fetches its profile",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/store/auth-store/auth-session.integration.test.ts",
+      "name": "session lifecycle through real thunks and HTTP interceptors uses a recoverable outage for refresh 503 and invalidates for refresh 401",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/store/wishlist/wishlist.slice.test.ts",
+      "name": "Wishlist persistence boundary hydrates valid saved products, drops invalid entries and deduplicates ids",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/store/wishlist/wishlist.slice.test.ts",
+      "name": "Wishlist persistence boundary resets wrong wishlist roots (null)",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/store/wishlist/wishlist.slice.test.ts",
+      "name": "Wishlist persistence boundary resets wrong wishlist roots ({})",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/store/wishlist/wishlist.slice.test.ts",
+      "name": "Wishlist persistence boundary resets wrong wishlist roots (\"wrong-root\")",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/store/wishlist/wishlist.slice.test.ts",
+      "name": "Wishlist persistence boundary repairs malformed JSON and preserves data if storage access throws",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/store/wishlist/wishlist.slice.test.ts",
+      "name": "Wishlist persistence boundary rejects invalid action ingress and moves valid products to cart once",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/store/wishlist/wishlist.slice.test.ts",
+      "name": "Wishlist persistence boundary keeps an item in wishlist when it lacks the required cart price",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/store/shop-cart/shop-cart.slice.test.ts",
+      "name": "Shop Cart persistence boundary hydrates valid arrays, deduplicates ids and recomputes derived state",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/store/shop-cart/shop-cart.slice.test.ts",
+      "name": "Shop Cart persistence boundary safely resets wrong root or missing product arrays (null)",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/store/shop-cart/shop-cart.slice.test.ts",
+      "name": "Shop Cart persistence boundary safely resets wrong root or missing product arrays ([])",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/store/shop-cart/shop-cart.slice.test.ts",
+      "name": "Shop Cart persistence boundary safely resets wrong root or missing product arrays (\"wrong-root\")",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/store/shop-cart/shop-cart.slice.test.ts",
+      "name": "Shop Cart persistence boundary safely resets wrong root or missing product arrays ({\"total\": 12})",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/store/shop-cart/shop-cart.slice.test.ts",
+      "name": "Shop Cart persistence boundary drops null, missing-id, invalid-price and unsupported-quantity entries",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/store/shop-cart/shop-cart.slice.test.ts",
+      "name": "Shop Cart persistence boundary repairs malformed JSON and continues with an empty cart",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/store/shop-cart/shop-cart.slice.test.ts",
+      "name": "Shop Cart persistence boundary preserves storage when browser storage reads are unavailable",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/store/shop-cart/shop-cart.slice.test.ts",
+      "name": "Shop Cart persistence boundary does not throw when browser storage writes are unavailable",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/store/shop-cart/shop-cart.slice.test.ts",
+      "name": "Shop Cart persistence boundary rejects malformed action ingress and keeps valid remove/add flows",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/components/google-sign-in-button/google-sign-in-button.test.tsx",
+      "name": "GoogleSignInButton component initializes and renders google sign in button if window.google is available",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/components/google-sign-in-button/google-sign-in-button.test.tsx",
+      "name": "GoogleSignInButton component initializes google sign in button after gsi-loaded event if window.google was not initially available",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/components/google-sign-in-button/google-sign-in-button.test.tsx",
+      "name": "GoogleSignInButton component handles credential response and navigates to dashboard on success",
+      "outcome": "passed"
+    }
+  ]
+}

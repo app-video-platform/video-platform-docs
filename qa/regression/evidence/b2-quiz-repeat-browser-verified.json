@@ -1,0 +1,59 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "1d940472a589",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "QUIZ-015"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1243,
+          "backendMs": 6277,
+          "frontendMs": 21413,
+          "setupMs": 22834,
+          "testsMs": 4468,
+          "cleanupMs": 783,
+          "wallMs": 28087
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "QUIZ-015",
+          "variation": "learner-wire-and-persistence-contract",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 762,
+          "path": "e2e/specs/quiz-http.spec.ts",
+          "rerun": "npm run qa:local -- --case QUIZ-015"
+        },
+        {
+          "caseId": "QUIZ-015",
+          "variation": "two-identical-attempts-persist-across-product-and-library-reloads",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1672,
+          "path": "e2e/specs/quiz-http.spec.ts",
+          "rerun": "npm run qa:local -- --case QUIZ-015"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,354 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "47d9febcf4a7",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "PROD-030"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1102,
+          "storageMs": 1893,
+          "backendMs": 5677,
+          "frontendMs": 18880,
+          "setupMs": 21981,
+          "testsMs": 5387,
+          "cleanupMs": 803,
+          "wallMs": 28172
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "PROD-030",
+          "variation": "course-published-workspace-controls-after-edit-and-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1355,
+          "path": "e2e/specs/product-publication.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-030"
+        },
+        {
+          "caseId": "PROD-030",
+          "variation": "download-published-workspace-controls-after-edit-and-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1268,
+          "path": "e2e/specs/product-publication.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-030"
+        },
+        {
+          "caseId": "PROD-030",
+          "variation": "consultation-published-workspace-controls-after-edit-and-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1003,
+          "path": "e2e/specs/product-publication.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-030"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "c94d72d447e3",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "PROD-033"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1269,
+          "storageMs": 2178,
+          "backendMs": 6481,
+          "frontendMs": 22577,
+          "setupMs": 26250,
+          "testsMs": 25514,
+          "cleanupMs": 821,
+          "wallMs": 52586
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "PROD-033",
+          "variation": "name-readiness-route-correction-and-retry",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 4333,
+          "path": "e2e/specs/product-publication.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-033"
+        },
+        {
+          "caseId": "PROD-033",
+          "variation": "price-readiness-route-correction-and-retry",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 3990,
+          "path": "e2e/specs/product-publication.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-033"
+        },
+        {
+          "caseId": "PROD-033",
+          "variation": "details-sections-readiness-route-correction-and-retry",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1889,
+          "path": "e2e/specs/product-publication.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-033"
+        },
+        {
+          "caseId": "PROD-033",
+          "variation": "details-lessons-readiness-route-correction-and-retry",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 3398,
+          "path": "e2e/specs/product-publication.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-033"
+        },
+        {
+          "caseId": "PROD-033",
+          "variation": "details-files-readiness-route-correction-and-retry",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1417,
+          "path": "e2e/specs/product-publication.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-033"
+        },
+        {
+          "caseId": "PROD-033",
+          "variation": "details-durationminutes-readiness-route-correction-and-retry",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 3841,
+          "path": "e2e/specs/product-publication.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-033"
+        },
+        {
+          "caseId": "PROD-033",
+          "variation": "details-weeklyavailability-readiness-route-correction-and-retry",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 3173,
+          "path": "e2e/specs/product-publication.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-033"
+        },
+        {
+          "caseId": "PROD-033",
+          "variation": "details-unrecognisedqafield-readiness-route-correction-and-retry",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1833,
+          "path": "e2e/specs/product-publication.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-033"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "12f905d675b4",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "PROD-031"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1182,
+          "storageMs": 2410,
+          "backendMs": 5876,
+          "frontendMs": 21263,
+          "setupMs": 25015,
+          "testsMs": 15565,
+          "cleanupMs": 803,
+          "wallMs": 41384
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "PROD-031",
+          "variation": "course-detail-string-summary-number-price-survives-management-reload-and-preview",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2019,
+          "path": "e2e/specs/management-overview.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-031"
+        },
+        {
+          "caseId": "PROD-031",
+          "variation": "download-detail-string-summary-number-price-survives-management-reload-and-preview",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1841,
+          "path": "e2e/specs/management-overview.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-031"
+        },
+        {
+          "caseId": "PROD-031",
+          "variation": "consultation-detail-string-summary-number-price-survives-management-reload-and-preview",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1858,
+          "path": "e2e/specs/management-overview.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-031"
+        },
+        {
+          "caseId": "PROD-031",
+          "variation": "membership-detail-string-summary-number-price-survives-management-reload-and-preview",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1589,
+          "path": "e2e/specs/management-overview.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-031"
+        },
+        {
+          "caseId": "PROD-031",
+          "variation": "course-canonical-public-reload-preserves-price-through-session-startup",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1404,
+          "failedStep": "Published Product and price remain visible after the session resolves",
+          "observations": {
+            "public-product-bootstrap": "200,1,1,0,1"
+          },
+          "issue": "QA-007",
+          "path": "e2e/specs/public-product-navigation.spec.ts",
+          "assertionLine": 67,
+          "rerun": "npm run qa:local -- --case PROD-031"
+        },
+        {
+          "caseId": "PROD-031",
+          "variation": "download-canonical-public-reload-preserves-price-through-session-startup",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1330,
+          "failedStep": "Published Product and price remain visible after the session resolves",
+          "observations": {
+            "public-product-bootstrap": "200,1,1,0,1"
+          },
+          "issue": "QA-007",
+          "path": "e2e/specs/public-product-navigation.spec.ts",
+          "assertionLine": 67,
+          "rerun": "npm run qa:local -- --case PROD-031"
+        },
+        {
+          "caseId": "PROD-031",
+          "variation": "consultation-canonical-public-reload-preserves-price-through-session-startup",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1253,
+          "failedStep": "Published Product and price remain visible after the session resolves",
+          "observations": {
+            "public-product-bootstrap": "200,1,1,0,1"
+          },
+          "issue": "QA-007",
+          "path": "e2e/specs/public-product-navigation.spec.ts",
+          "assertionLine": 67,
+          "rerun": "npm run qa:local -- --case PROD-031"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "16c541ed54e8",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "FILE-001"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1134,
+          "storageMs": 1949,
+          "backendMs": 7281,
+          "frontendMs": 19612,
+          "setupMs": 22864,
+          "testsMs": 3767,
+          "cleanupMs": 808,
+          "wallMs": 27440
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "FILE-001",
+          "variation": "owner-confirmed-upload-persists-after-reload-without-exposing-a-url",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1285,
+          "path": "e2e/specs/download-upload-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case FILE-001"
+        },
+        {
+          "caseId": "FILE-001",
+          "variation": "admin-confirmed-upload-persists-after-reload-without-exposing-a-url",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 975,
+          "path": "e2e/specs/download-upload-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case FILE-001"
+        }
+      ]
+    }
+  ]
+}

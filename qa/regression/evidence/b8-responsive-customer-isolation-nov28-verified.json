@@ -1,0 +1,50 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "4aa1a706d0da",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "UX-010"
+        },
+        "commerce": "fake-auto-success",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1494,
+          "backendMs": 10368,
+          "frontendMs": 32826,
+          "setupMs": 34474,
+          "testsMs": 4530,
+          "cleanupMs": 803,
+          "wallMs": 39808
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "UX-010",
+          "variation": "customer-card-and-detail-preserve-purchase-and-access-across-widths",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2360,
+          "path": "e2e/specs/responsive-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-010"
+        }
+      ]
+    }
+  ]
+}

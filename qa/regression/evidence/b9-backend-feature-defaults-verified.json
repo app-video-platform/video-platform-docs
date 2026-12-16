@@ -1,0 +1,17 @@
+{
+  "tool": "Maven Surefire",
+  "results": [
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/configs/ApplicationFeatureDefaultsTest.java",
+      "name": "normalConfigurationDisablesCommerceAndDocsAndEnablesDevelopmentRoleSwitch",
+      "environment": "local-backend-configuration",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/configs/ApplicationFeatureDefaultsTest.java",
+      "name": "explicitDocsProfileEnablesDocsWithoutEnablingCommerce",
+      "environment": "local-backend-configuration",
+      "outcome": "passed"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "tool": "Jest",
+  "passed": 8,
+  "revision": "4c381a86bfa1353dda131c80346736df31074d78",
+  "workingTree": true,
+  "results": [
+    {
+      "path": "src/domains/app/features/smart-search/smart-search.component.test.tsx",
+      "name": "SmartSearch query freshness debounces two trimmed characters for 250ms and cancels a cleared pending query",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/smart-search/smart-search.component.test.tsx",
+      "name": "SmartSearch query freshness submits the current raw query after replacing a highlighted old suggestion",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/smart-search/smart-search.component.test.tsx",
+      "name": "SmartSearch query freshness keeps intentional current-query keyboard selection and synchronizes on history navigation",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/smart-search/smart-search.component.test.tsx",
+      "name": "SmartSearch query freshness uses the highlighted suggestion only when it belongs to the current query",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/smart-search/smart-search.component.test.tsx",
+      "name": "SmartSearch query freshness uses the raw query when no suggestion is highlighted",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/smart-search/smart-search.component.test.tsx",
+      "name": "SmartSearch query freshness supports selecting a current suggestion with the mouse",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/smart-search/smart-search.component.test.tsx",
+      "name": "SmartSearch query freshness does not show an older asynchronous response after a newer query resolves",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/smart-search/smart-search.component.test.tsx",
+      "name": "SmartSearch query freshness clears selection on Escape and on clearing the query",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    }
+  ]
+}

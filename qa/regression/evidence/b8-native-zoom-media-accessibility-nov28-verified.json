@@ -1,0 +1,114 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "6ee2a7ff0db2",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "UX-018"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1996,
+          "storageMs": 5438,
+          "backendMs": 12774,
+          "frontendMs": 38779,
+          "setupMs": 46500,
+          "testsMs": 20171,
+          "cleanupMs": 958,
+          "wallMs": 67630
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "UX-018",
+          "variation": "guest-public-media-has-image-alternatives-and-named-native-controls",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1750,
+          "path": "e2e/specs/media-accessibility.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-018"
+        },
+        {
+          "caseId": "UX-018",
+          "variation": "guest-public-media-keyboard-at-native-200-percent-zoom",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2538,
+          "path": "e2e/specs/media-accessibility.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-018"
+        },
+        {
+          "caseId": "UX-018",
+          "variation": "user-public-media-has-image-alternatives-and-named-native-controls",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1282,
+          "path": "e2e/specs/media-accessibility.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-018"
+        },
+        {
+          "caseId": "UX-018",
+          "variation": "user-public-media-keyboard-at-native-200-percent-zoom",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3142,
+          "path": "e2e/specs/media-accessibility.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-018"
+        },
+        {
+          "caseId": "UX-018",
+          "variation": "creator-public-media-has-image-alternatives-and-named-native-controls",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1618,
+          "path": "e2e/specs/media-accessibility.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-018"
+        },
+        {
+          "caseId": "UX-018",
+          "variation": "creator-public-media-keyboard-at-native-200-percent-zoom",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3262,
+          "path": "e2e/specs/media-accessibility.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-018"
+        },
+        {
+          "caseId": "UX-018",
+          "variation": "admin-public-media-has-image-alternatives-and-named-native-controls",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1273,
+          "path": "e2e/specs/media-accessibility.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-018"
+        },
+        {
+          "caseId": "UX-018",
+          "variation": "admin-public-media-keyboard-at-native-200-percent-zoom",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2955,
+          "path": "e2e/specs/media-accessibility.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-018"
+        }
+      ]
+    }
+  ]
+}

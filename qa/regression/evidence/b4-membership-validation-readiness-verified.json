@@ -1,0 +1,343 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "5a2dca2905c6",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "MEM-005"
+        },
+        "commerce": "disabled",
+        "uiMode": "production",
+        "stages": {
+          "databaseMs": 1065,
+          "backendMs": 5902,
+          "frontendMs": 19483,
+          "setupMs": 20664,
+          "testsMs": 50773,
+          "cleanupMs": 775,
+          "wallMs": 72212
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "MEM-005",
+          "variation": "owner-draft-post-required-data-and-selection-correct-before-persistence",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2460,
+          "path": "e2e/specs/membership-validation.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-005"
+        },
+        {
+          "caseId": "MEM-005",
+          "variation": "owner-draft-video-required-data-and-selection-correct-before-persistence",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2278,
+          "path": "e2e/specs/membership-validation.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-005"
+        },
+        {
+          "caseId": "MEM-005",
+          "variation": "owner-draft-resource-required-data-and-selection-correct-before-persistence",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 7730,
+          "path": "e2e/specs/membership-validation.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-005"
+        },
+        {
+          "caseId": "MEM-005",
+          "variation": "owner-hidden-post-required-data-and-selection-correct-before-persistence",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2362,
+          "path": "e2e/specs/membership-validation.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-005"
+        },
+        {
+          "caseId": "MEM-005",
+          "variation": "owner-hidden-video-required-data-and-selection-correct-before-persistence",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2263,
+          "path": "e2e/specs/membership-validation.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-005"
+        },
+        {
+          "caseId": "MEM-005",
+          "variation": "owner-hidden-resource-required-data-and-selection-correct-before-persistence",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 7728,
+          "path": "e2e/specs/membership-validation.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-005"
+        },
+        {
+          "caseId": "MEM-005",
+          "variation": "admin-draft-post-required-data-and-selection-correct-before-persistence",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2178,
+          "path": "e2e/specs/membership-validation.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-005"
+        },
+        {
+          "caseId": "MEM-005",
+          "variation": "admin-draft-video-required-data-and-selection-correct-before-persistence",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2346,
+          "path": "e2e/specs/membership-validation.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-005"
+        },
+        {
+          "caseId": "MEM-005",
+          "variation": "admin-draft-resource-required-data-and-selection-correct-before-persistence",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 7727,
+          "path": "e2e/specs/membership-validation.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-005"
+        },
+        {
+          "caseId": "MEM-005",
+          "variation": "admin-hidden-post-required-data-and-selection-correct-before-persistence",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2309,
+          "path": "e2e/specs/membership-validation.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-005"
+        },
+        {
+          "caseId": "MEM-005",
+          "variation": "admin-hidden-video-required-data-and-selection-correct-before-persistence",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2243,
+          "path": "e2e/specs/membership-validation.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-005"
+        },
+        {
+          "caseId": "MEM-005",
+          "variation": "admin-hidden-resource-required-data-and-selection-correct-before-persistence",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 7706,
+          "path": "e2e/specs/membership-validation.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-005"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "c32c0bba95ed",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "MEM-023"
+        },
+        "commerce": "disabled",
+        "uiMode": "production",
+        "stages": {
+          "databaseMs": 1037,
+          "backendMs": 5697,
+          "frontendMs": 18972,
+          "setupMs": 20116,
+          "testsMs": 24186,
+          "cleanupMs": 778,
+          "wallMs": 45081
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "MEM-023",
+          "variation": "owner-draft-authoring-readiness-changes-with-publish-disabled",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 5729,
+          "path": "e2e/specs/membership-readiness.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-023"
+        },
+        {
+          "caseId": "MEM-023",
+          "variation": "owner-hidden-authoring-readiness-changes-with-publish-disabled",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 5903,
+          "path": "e2e/specs/membership-readiness.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-023"
+        },
+        {
+          "caseId": "MEM-023",
+          "variation": "admin-draft-authoring-readiness-changes-with-publish-disabled",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 5836,
+          "path": "e2e/specs/membership-readiness.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-023"
+        },
+        {
+          "caseId": "MEM-023",
+          "variation": "admin-hidden-authoring-readiness-changes-with-publish-disabled",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 5319,
+          "path": "e2e/specs/membership-readiness.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-023"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "03cc70766b28",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "MEM-007"
+        },
+        "commerce": "disabled",
+        "uiMode": "production",
+        "stages": {
+          "databaseMs": 1050,
+          "backendMs": 5500,
+          "frontendMs": 18941,
+          "setupMs": 20112,
+          "testsMs": 9021,
+          "cleanupMs": 775,
+          "wallMs": 29909
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "MEM-007",
+          "variation": "owner-draft-generic-api-mime-and-video-picker-boundary",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2057,
+          "path": "e2e/specs/membership-mime.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-007"
+        },
+        {
+          "caseId": "MEM-007",
+          "variation": "owner-hidden-generic-api-mime-and-video-picker-boundary",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1852,
+          "path": "e2e/specs/membership-mime.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-007"
+        },
+        {
+          "caseId": "MEM-007",
+          "variation": "admin-draft-generic-api-mime-and-video-picker-boundary",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1822,
+          "path": "e2e/specs/membership-mime.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-007"
+        },
+        {
+          "caseId": "MEM-007",
+          "variation": "admin-hidden-generic-api-mime-and-video-picker-boundary",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1827,
+          "path": "e2e/specs/membership-mime.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-007"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "58bffdd72d92",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "fixture": "F1"
+        },
+        "commerce": "disabled",
+        "uiMode": "production",
+        "stages": {
+          "databaseMs": 1033,
+          "storageMs": 1742,
+          "backendMs": 6498,
+          "frontendMs": 18034,
+          "setupMs": 20915,
+          "testsMs": 1602,
+          "cleanupMs": 800,
+          "wallMs": 23318
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "F1",
+          "variation": "confirmed-download-and-authorized-bytes",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 580,
+          "path": "e2e/specs/storage-fixture.spec.ts",
+          "rerun": "npm run qa:local -- --fixture F1"
+        },
+        {
+          "caseId": "F1",
+          "variation": "raw-thumbnail-and-readback",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 131,
+          "path": "e2e/specs/storage-fixture.spec.ts",
+          "rerun": "npm run qa:local -- --fixture F1"
+        }
+      ]
+    }
+  ]
+}

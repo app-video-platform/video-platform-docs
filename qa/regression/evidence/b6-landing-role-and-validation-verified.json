@@ -1,0 +1,216 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "e223b9ea55d7",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "LAND-001"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1388,
+          "backendMs": 7935,
+          "frontendMs": 26305,
+          "setupMs": 27848,
+          "testsMs": 7194,
+          "cleanupMs": 798,
+          "wallMs": 35841
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "LAND-001",
+          "variation": "landing-defaults-do-not-persist-a-row",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 525,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-001"
+        },
+        {
+          "caseId": "LAND-001",
+          "variation": "owner-draft-builders-display-defaults-without-creating-a-row",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2286,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-001"
+        },
+        {
+          "caseId": "LAND-001",
+          "variation": "admin-draft-builders-display-defaults-without-creating-a-row",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2164,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-001"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "e5d7c4d80237",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "LAND-005",
+          "http-only": true
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": false,
+        "stages": {
+          "databaseMs": 1378,
+          "frontendMs": 0,
+          "backendMs": 6924,
+          "setupMs": 8467,
+          "testsMs": 3493,
+          "cleanupMs": 818,
+          "wallMs": 12778
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "LAND-005",
+          "variation": "invalid-section-permutations-preserve-config",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 481,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-005 --http-only"
+        },
+        {
+          "caseId": "LAND-005",
+          "variation": "owner-all-product-types-accept-empty-visibility-and-reject-invalid-lists-atomically",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 841,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-005 --http-only"
+        },
+        {
+          "caseId": "LAND-005",
+          "variation": "admin-all-product-types-accept-empty-visibility-and-reject-invalid-lists-atomically",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 664,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-005 --http-only"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "88d8f4335c66",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "LAND-007",
+          "http-only": true
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": false,
+        "stages": {
+          "databaseMs": 1388,
+          "frontendMs": 0,
+          "backendMs": 6925,
+          "setupMs": 8465,
+          "testsMs": 4653,
+          "cleanupMs": 808,
+          "wallMs": 13927
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "LAND-007",
+          "variation": "landing-manager-role-and-owner-gates",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 883,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-007 --http-only"
+        },
+        {
+          "caseId": "LAND-007",
+          "variation": "course-manager-role-matrix-preserves-other-creator-config",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 626,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-007 --http-only"
+        },
+        {
+          "caseId": "LAND-007",
+          "variation": "download-manager-role-matrix-preserves-other-creator-config",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 521,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-007 --http-only"
+        },
+        {
+          "caseId": "LAND-007",
+          "variation": "consultation-manager-role-matrix-preserves-other-creator-config",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 570,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-007 --http-only"
+        },
+        {
+          "caseId": "LAND-007",
+          "variation": "membership-manager-role-matrix-preserves-other-creator-config",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 524,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-007 --http-only"
+        }
+      ]
+    }
+  ]
+}

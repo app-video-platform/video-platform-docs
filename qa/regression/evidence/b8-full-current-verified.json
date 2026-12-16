@@ -1,0 +1,672 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "7e452bf6c783",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "batch": "B8"
+        },
+        "commerce": "fake-auto-success",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1483,
+          "storageMs": 2787,
+          "backendMs": 8540,
+          "frontendMs": 27797,
+          "setupMs": 32334,
+          "testsMs": 137293,
+          "cleanupMs": 954,
+          "wallMs": 170583
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "MKT-001",
+          "variation": "guest-marketing-direct-reload-and-history",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 977,
+          "path": "e2e/specs/browser-surfaces.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-001"
+        },
+        {
+          "caseId": "MKT-002",
+          "variation": "guest-marketing-direct-reload-and-history",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 757,
+          "path": "e2e/specs/browser-surfaces.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-002"
+        },
+        {
+          "caseId": "MKT-003",
+          "variation": "guest-marketing-direct-reload-and-history",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 713,
+          "path": "e2e/specs/browser-surfaces.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-003"
+        },
+        {
+          "caseId": "MKT-004",
+          "variation": "guest-marketing-direct-reload-and-history",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 751,
+          "path": "e2e/specs/browser-surfaces.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-004"
+        },
+        {
+          "caseId": "MKT-005",
+          "variation": "guest-marketing-direct-reload-and-history",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 721,
+          "path": "e2e/specs/browser-surfaces.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-005"
+        },
+        {
+          "caseId": "MKT-006",
+          "variation": "guest-marketing-direct-reload-and-history",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 722,
+          "path": "e2e/specs/browser-surfaces.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-006"
+        },
+        {
+          "caseId": "MKT-007",
+          "variation": "guest-marketing-direct-reload-and-history",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 712,
+          "path": "e2e/specs/browser-surfaces.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-007"
+        },
+        {
+          "caseId": "MKT-008",
+          "variation": "guest-marketing-direct-reload-and-history",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 703,
+          "path": "e2e/specs/browser-surfaces.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-008"
+        },
+        {
+          "caseId": "MKT-015",
+          "variation": "contact-faq-pointer-keyboard-and-defaults",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 890,
+          "path": "e2e/specs/browser-surfaces.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-015"
+        },
+        {
+          "caseId": "UX-002",
+          "variation": "collapsed-sidebar-preserves-link-names",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 800,
+          "path": "e2e/specs/browser-surfaces.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-002"
+        },
+        {
+          "caseId": "UX-003",
+          "variation": "creator-mobile-navigation-closes-on-selection",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 737,
+          "path": "e2e/specs/browser-surfaces.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-003"
+        },
+        {
+          "caseId": "UX-006",
+          "variation": "marketplace-account-cart-and-wishlist-keyboard-dismissal",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 875,
+          "path": "e2e/specs/keyboard-management.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-006"
+        },
+        {
+          "caseId": "UX-006",
+          "variation": "creator-published-product-overflow-keyboard-dismissal",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1049,
+          "path": "e2e/specs/keyboard-management.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-006"
+        },
+        {
+          "caseId": "UX-007",
+          "variation": "user-settings-tabs-select-by-enter-and-expose-current-keyboard-semantics",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 882,
+          "path": "e2e/specs/keyboard-management.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-007"
+        },
+        {
+          "caseId": "UX-007",
+          "variation": "creator-settings-tabs-select-by-enter-and-expose-current-keyboard-semantics",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 879,
+          "path": "e2e/specs/keyboard-management.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-007"
+        },
+        {
+          "caseId": "UX-007",
+          "variation": "admin-settings-tabs-select-by-enter-and-expose-current-keyboard-semantics",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 999,
+          "path": "e2e/specs/keyboard-management.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-007"
+        },
+        {
+          "caseId": "UX-007",
+          "variation": "course-workspace-tabs-activate-and-link-to-the-current-panel",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1114,
+          "path": "e2e/specs/keyboard-management.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-007"
+        },
+        {
+          "caseId": "UX-009",
+          "variation": "creator-product-row-filters-and-actions-at-375px",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1004,
+          "path": "e2e/specs/keyboard-management.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-009"
+        },
+        {
+          "caseId": "UX-009",
+          "variation": "creator-product-row-filters-and-actions-at-768px",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1012,
+          "path": "e2e/specs/keyboard-management.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-009"
+        },
+        {
+          "caseId": "UX-009",
+          "variation": "creator-product-row-filters-and-actions-at-1024px",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 994,
+          "path": "e2e/specs/keyboard-management.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-009"
+        },
+        {
+          "caseId": "UX-009",
+          "variation": "creator-product-row-filters-and-actions-at-1440px",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 994,
+          "path": "e2e/specs/keyboard-management.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-009"
+        },
+        {
+          "caseId": "UX-009",
+          "variation": "free-and-recurring-rows-retain-status-and-actions-at-all-widths",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2245,
+          "path": "e2e/specs/keyboard-management.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-009"
+        },
+        {
+          "caseId": "LOCAL-008",
+          "variation": "creator-legacy-review-client-actions-have-no-server-handler-or-persistence",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 398,
+          "path": "e2e/specs/local-reviews.spec.ts",
+          "rerun": "npm run qa:local -- --case LOCAL-008"
+        },
+        {
+          "caseId": "LOCAL-008",
+          "variation": "user-legacy-review-client-actions-have-no-server-handler-or-persistence",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 385,
+          "path": "e2e/specs/local-reviews.spec.ts",
+          "rerun": "npm run qa:local -- --case LOCAL-008"
+        },
+        {
+          "caseId": "LOCAL-008",
+          "variation": "admin-legacy-review-client-actions-have-no-server-handler-or-persistence",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 375,
+          "path": "e2e/specs/local-reviews.spec.ts",
+          "rerun": "npm run qa:local -- --case LOCAL-008"
+        },
+        {
+          "caseId": "LOCAL-008",
+          "variation": "creator-review-management-paths-fall-back-with-no-reviews-link",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 976,
+          "path": "e2e/specs/local-reviews.spec.ts",
+          "rerun": "npm run qa:local -- --case LOCAL-008"
+        },
+        {
+          "caseId": "MKT-009",
+          "variation": "guest-contact-form-submission-stays-local",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 593,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-009"
+        },
+        {
+          "caseId": "MKT-010",
+          "variation": "guest-contact-form-submission-stays-local",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 631,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-010"
+        },
+        {
+          "caseId": "MKT-011",
+          "variation": "guest-demo-switches-local-previews",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 549,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-011"
+        },
+        {
+          "caseId": "MKT-012",
+          "variation": "guest-footer-known-routes-and-placeholder-destinations",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 4074,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-012"
+        },
+        {
+          "caseId": "MKT-013",
+          "variation": "guest-header-links-and-home-actions-route",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1553,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-013"
+        },
+        {
+          "caseId": "MKT-014",
+          "variation": "guest-help-search-and-articles-remain-static",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 595,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-014"
+        },
+        {
+          "caseId": "MKT-016",
+          "variation": "guest-pricing-selects-wraps-and-resets",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 5214,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-016"
+        },
+        {
+          "caseId": "MKT-009",
+          "variation": "user-contact-form-submission-stays-local",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1051,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-009"
+        },
+        {
+          "caseId": "MKT-010",
+          "variation": "user-contact-form-submission-stays-local",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 945,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-010"
+        },
+        {
+          "caseId": "MKT-011",
+          "variation": "user-demo-switches-local-previews",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 820,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-011"
+        },
+        {
+          "caseId": "MKT-012",
+          "variation": "user-footer-known-routes-and-placeholder-destinations",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3948,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-012"
+        },
+        {
+          "caseId": "MKT-013",
+          "variation": "user-header-links-and-home-actions-route",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1840,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-013"
+        },
+        {
+          "caseId": "MKT-014",
+          "variation": "user-help-search-and-articles-remain-static",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1139,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-014"
+        },
+        {
+          "caseId": "MKT-016",
+          "variation": "user-pricing-selects-wraps-and-resets",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 5068,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-016"
+        },
+        {
+          "caseId": "MKT-009",
+          "variation": "creator-contact-form-submission-stays-local",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1079,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-009"
+        },
+        {
+          "caseId": "MKT-010",
+          "variation": "creator-contact-form-submission-stays-local",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1136,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-010"
+        },
+        {
+          "caseId": "MKT-011",
+          "variation": "creator-demo-switches-local-previews",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 835,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-011"
+        },
+        {
+          "caseId": "MKT-012",
+          "variation": "creator-footer-known-routes-and-placeholder-destinations",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3657,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-012"
+        },
+        {
+          "caseId": "MKT-013",
+          "variation": "creator-header-links-and-home-actions-route",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1873,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-013"
+        },
+        {
+          "caseId": "MKT-014",
+          "variation": "creator-help-search-and-articles-remain-static",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1248,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-014"
+        },
+        {
+          "caseId": "MKT-016",
+          "variation": "creator-pricing-selects-wraps-and-resets",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 5111,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-016"
+        },
+        {
+          "caseId": "MKT-009",
+          "variation": "admin-contact-form-submission-stays-local",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 961,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-009"
+        },
+        {
+          "caseId": "MKT-010",
+          "variation": "admin-contact-form-submission-stays-local",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1089,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-010"
+        },
+        {
+          "caseId": "MKT-011",
+          "variation": "admin-demo-switches-local-previews",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 853,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-011"
+        },
+        {
+          "caseId": "MKT-012",
+          "variation": "admin-footer-known-routes-and-placeholder-destinations",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 5447,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-012"
+        },
+        {
+          "caseId": "MKT-013",
+          "variation": "admin-header-links-and-home-actions-route",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1841,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-013"
+        },
+        {
+          "caseId": "MKT-014",
+          "variation": "admin-help-search-and-articles-remain-static",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1129,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-014"
+        },
+        {
+          "caseId": "MKT-016",
+          "variation": "admin-pricing-selects-wraps-and-resets",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 5064,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-016"
+        },
+        {
+          "caseId": "LOCAL-001",
+          "variation": "creator-real-authoring-notifications-are-unread-and-clear-on-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3716,
+          "path": "e2e/specs/notification-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LOCAL-001"
+        },
+        {
+          "caseId": "LOCAL-001",
+          "variation": "admin-real-authoring-notifications-are-unread-and-clear-on-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3936,
+          "path": "e2e/specs/notification-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LOCAL-001"
+        },
+        {
+          "caseId": "LOCAL-001",
+          "variation": "creator-section-and-lesson-notifications-follow-confirmed-saves",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 8307,
+          "path": "e2e/specs/notification-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LOCAL-001"
+        },
+        {
+          "caseId": "LOCAL-001",
+          "variation": "admin-section-and-lesson-notifications-follow-confirmed-saves",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 8033,
+          "path": "e2e/specs/notification-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LOCAL-001"
+        },
+        {
+          "caseId": "UX-001",
+          "variation": "creator-sidebar-retains-context-across-routes-and-resets-on-products-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 4062,
+          "path": "e2e/specs/responsive-builders.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-001"
+        },
+        {
+          "caseId": "UX-013",
+          "variation": "storefront-customization-moves-to-drawer-and-saves-across-640px",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1652,
+          "path": "e2e/specs/responsive-builders.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-013"
+        },
+        {
+          "caseId": "UX-013",
+          "variation": "product-landing-controls-move-to-drawer-and-save-at-768px",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1485,
+          "path": "e2e/specs/responsive-builders.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-013"
+        },
+        {
+          "caseId": "UX-010",
+          "variation": "customer-card-and-detail-preserve-purchase-and-access-across-widths",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1829,
+          "path": "e2e/specs/responsive-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-010"
+        },
+        {
+          "caseId": "UX-011",
+          "variation": "sales-filters-persist-through-resize-and-keep-keyboard-order-detail",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1665,
+          "path": "e2e/specs/responsive-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-011"
+        },
+        {
+          "caseId": "UX-012",
+          "variation": "dashboard-and-analytics-keep-visible-metrics-and-text-insights-across-widths",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2314,
+          "path": "e2e/specs/responsive-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-012"
+        },
+        {
+          "caseId": "LOCAL-003",
+          "variation": "creator-rejected-thumbnail-does-not-append-a-success",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 3087,
+          "path": "e2e/specs/notification-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LOCAL-003"
+        },
+        {
+          "caseId": "LOCAL-003",
+          "variation": "admin-rejected-thumbnail-does-not-append-a-success",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 3085,
+          "path": "e2e/specs/notification-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LOCAL-003"
+        },
+        {
+          "caseId": "LOCAL-004",
+          "variation": "dashboard-fixture-values-disappear-on-real-server-without-persistence",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 2164,
+          "path": "e2e/specs/reporting-local-fixtures.spec.ts",
+          "rerun": "npm run qa:local -- --case LOCAL-004"
+        },
+        {
+          "caseId": "LOCAL-005",
+          "variation": "customers-fixture-values-disappear-on-real-server-without-persistence",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1884,
+          "path": "e2e/specs/reporting-local-fixtures.spec.ts",
+          "rerun": "npm run qa:local -- --case LOCAL-005"
+        },
+        {
+          "caseId": "LOCAL-006",
+          "variation": "sales-fixture-values-disappear-on-real-server-without-persistence",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 2106,
+          "path": "e2e/specs/reporting-local-fixtures.spec.ts",
+          "rerun": "npm run qa:local -- --case LOCAL-006"
+        },
+        {
+          "caseId": "LOCAL-007",
+          "variation": "analytics-fixture-values-disappear-on-real-server-without-persistence",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 2479,
+          "path": "e2e/specs/reporting-local-fixtures.spec.ts",
+          "rerun": "npm run qa:local -- --case LOCAL-007"
+        }
+      ]
+    }
+  ]
+}

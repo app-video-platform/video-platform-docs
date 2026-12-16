@@ -1,0 +1,515 @@
+{
+  "note": "Controlled browser storage exercises collection behavior. Orders and Product revalidation use real persisted application state with isolated fixtures.",
+  "runs": [
+    {
+      "run": {
+        "runId": "c15dab61f6f0",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "CART-005"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1451,
+          "backendMs": 8511,
+          "frontendMs": 26798,
+          "setupMs": 28418,
+          "testsMs": 19701,
+          "cleanupMs": 798,
+          "wallMs": 48917
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "CART-005",
+          "variation": "user-malformed-json-collections-recover-or-continue-in-memory",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1679,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-005"
+        },
+        {
+          "caseId": "CART-005",
+          "variation": "user-wrong-shape-collections-recover-or-continue-in-memory",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1473,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-005"
+        },
+        {
+          "caseId": "CART-005",
+          "variation": "user-read-denied-collections-recover-or-continue-in-memory",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1258,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-005"
+        },
+        {
+          "caseId": "CART-005",
+          "variation": "user-write-denied-collections-recover-or-continue-in-memory",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1213,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-005"
+        },
+        {
+          "caseId": "CART-005",
+          "variation": "creator-malformed-json-collections-recover-or-continue-in-memory",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1494,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-005"
+        },
+        {
+          "caseId": "CART-005",
+          "variation": "creator-wrong-shape-collections-recover-or-continue-in-memory",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1638,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-005"
+        },
+        {
+          "caseId": "CART-005",
+          "variation": "creator-read-denied-collections-recover-or-continue-in-memory",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1437,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-005"
+        },
+        {
+          "caseId": "CART-005",
+          "variation": "creator-write-denied-collections-recover-or-continue-in-memory",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1614,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-005"
+        },
+        {
+          "caseId": "CART-005",
+          "variation": "admin-malformed-json-collections-recover-or-continue-in-memory",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1660,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-005"
+        },
+        {
+          "caseId": "CART-005",
+          "variation": "admin-wrong-shape-collections-recover-or-continue-in-memory",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1551,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-005"
+        },
+        {
+          "caseId": "CART-005",
+          "variation": "admin-read-denied-collections-recover-or-continue-in-memory",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1348,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-005"
+        },
+        {
+          "caseId": "CART-005",
+          "variation": "admin-write-denied-collections-recover-or-continue-in-memory",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1236,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-005"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "394f1b075b34",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "CART-003"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1473,
+          "backendMs": 8099,
+          "frontendMs": 27342,
+          "setupMs": 28993,
+          "testsMs": 8657,
+          "cleanupMs": 796,
+          "wallMs": 38448
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "CART-003",
+          "variation": "user-explore-heart-toggles-and-library-removal-survive-reload",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1799,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-003"
+        },
+        {
+          "caseId": "CART-003",
+          "variation": "creator-explore-heart-toggles-and-library-removal-survive-reload",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1604,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-003"
+        },
+        {
+          "caseId": "CART-003",
+          "variation": "admin-explore-heart-toggles-and-library-removal-survive-reload",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1578,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-003"
+        },
+        {
+          "caseId": "CART-003",
+          "variation": "guest-explore-heart-toggles-and-library-removal-survive-reload",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1595,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-003"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "fad5b8a668f5",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "batch": "B5",
+          "commerce": "fake-pending"
+        },
+        "commerce": "fake-pending",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1456,
+          "backendMs": 8707,
+          "frontendMs": 27365,
+          "setupMs": 28996,
+          "testsMs": 32266,
+          "cleanupMs": 835,
+          "wallMs": 62098
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "CART-011",
+          "variation": "user-pending-real-order-replay-retains-cart-without-new-grant",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1796,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-011 --commerce fake-pending"
+        },
+        {
+          "caseId": "CART-013",
+          "variation": "user-failed-real-order-replay-retains-cart-without-new-grant",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1484,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-013 --commerce fake-pending"
+        },
+        {
+          "caseId": "CART-013",
+          "variation": "user-expired-real-order-replay-retains-cart-without-new-grant",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1554,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-013 --commerce fake-pending"
+        },
+        {
+          "caseId": "CART-013",
+          "variation": "user-refunded-real-order-replay-retains-cart-without-new-grant",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1486,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-013 --commerce fake-pending"
+        },
+        {
+          "caseId": "CART-011",
+          "variation": "creator-pending-real-order-replay-retains-cart-without-new-grant",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1459,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-011 --commerce fake-pending"
+        },
+        {
+          "caseId": "CART-013",
+          "variation": "creator-failed-real-order-replay-retains-cart-without-new-grant",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1441,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-013 --commerce fake-pending"
+        },
+        {
+          "caseId": "CART-013",
+          "variation": "creator-expired-real-order-replay-retains-cart-without-new-grant",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1552,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-013 --commerce fake-pending"
+        },
+        {
+          "caseId": "CART-013",
+          "variation": "creator-refunded-real-order-replay-retains-cart-without-new-grant",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1428,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-013 --commerce fake-pending"
+        },
+        {
+          "caseId": "CART-011",
+          "variation": "admin-pending-real-order-replay-retains-cart-without-new-grant",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1384,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-011 --commerce fake-pending"
+        },
+        {
+          "caseId": "CART-013",
+          "variation": "admin-failed-real-order-replay-retains-cart-without-new-grant",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1369,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-013 --commerce fake-pending"
+        },
+        {
+          "caseId": "CART-013",
+          "variation": "admin-expired-real-order-replay-retains-cart-without-new-grant",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1398,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-013 --commerce fake-pending"
+        },
+        {
+          "caseId": "CART-013",
+          "variation": "admin-refunded-real-order-replay-retains-cart-without-new-grant",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1318,
+          "path": "e2e/specs/cart-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-013 --commerce fake-pending"
+        },
+        {
+          "caseId": "PAY-016",
+          "variation": "pending-to-paid-grants-each-persisted-order-item",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 867,
+          "path": "e2e/specs/commerce-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAY-016 --commerce fake-pending"
+        },
+        {
+          "caseId": "PAY-017",
+          "variation": "failed-pending-order-grants-no-access",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 391,
+          "path": "e2e/specs/commerce-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAY-017 --commerce fake-pending"
+        },
+        {
+          "caseId": "PAY-020",
+          "variation": "pending-denies-incompatible-outcome",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 874,
+          "path": "e2e/specs/commerce-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAY-020 --commerce fake-pending"
+        },
+        {
+          "caseId": "PAY-020",
+          "variation": "failed-denies-incompatible-outcome",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 962,
+          "path": "e2e/specs/commerce-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAY-020 --commerce fake-pending"
+        },
+        {
+          "caseId": "PAY-020",
+          "variation": "expired-denies-incompatible-outcome",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 1054,
+          "path": "e2e/specs/commerce-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAY-020 --commerce fake-pending"
+        },
+        {
+          "caseId": "PAY-020",
+          "variation": "refunded-denies-incompatible-outcome",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 1038,
+          "path": "e2e/specs/commerce-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAY-020 --commerce fake-pending"
+        },
+        {
+          "caseId": "PAY-021",
+          "variation": "read-expires-original-pending-order",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 897,
+          "path": "e2e/specs/commerce-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAY-021 --commerce fake-pending"
+        },
+        {
+          "caseId": "PAY-021",
+          "variation": "idempotent-replay-expires-original-pending-order",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 927,
+          "path": "e2e/specs/commerce-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAY-021 --commerce fake-pending"
+        },
+        {
+          "caseId": "PAY-022",
+          "variation": "scheduled-expiry-changes-only-overdue-pending-orders",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 4807,
+          "path": "e2e/specs/commerce-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAY-022 --commerce fake-pending"
+        },
+        {
+          "caseId": "PAY-023",
+          "variation": "enabled-simulator-requires-admin-and-valid-outcome",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 640,
+          "path": "e2e/specs/commerce-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAY-023 --commerce fake-pending"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "367ada49226b",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "PROD-028"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1533,
+          "storageMs": 3226,
+          "backendMs": 9314,
+          "frontendMs": 29523,
+          "setupMs": 34441,
+          "testsMs": 9401,
+          "cleanupMs": 839,
+          "wallMs": 44683
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "PROD-028",
+          "variation": "course-published-edit-and-final-deliverable-deletion-are-atomic",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3702,
+          "path": "e2e/specs/product-autosave.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-028"
+        },
+        {
+          "caseId": "PROD-028",
+          "variation": "download-published-edit-and-final-deliverable-deletion-are-atomic",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3635,
+          "path": "e2e/specs/product-autosave.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-028"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,667 @@
+{
+  "note": "Initial Google deadline checks hit the browser request budget before the real client timeout. With an explicit 30-second request budget, all 32 checks pass; Google deadline observations are approximately 10 seconds. Microsoft reset checks prove a network failure, not a client deadline. Live consent remains separately blocked.",
+  "runs": [
+    {
+      "run": {
+        "runId": "aa5dbf927e5f",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "CAL-007",
+          "http-only": true
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": false,
+        "stages": {
+          "databaseMs": 1226,
+          "frontendMs": 0,
+          "backendMs": 5687,
+          "setupMs": 7028,
+          "testsMs": 21246,
+          "cleanupMs": 808,
+          "wallMs": 29084
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 1
+      },
+      "results": [
+        {
+          "caseId": "CAL-007",
+          "variation": "creator-google-missing-access-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 386,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "creator-google-blank-access-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 113,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "creator-google-malformed-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 112,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "creator-google-denial-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 104,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "creator-google-server-error-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 100,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "creator-google-text-denial-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 99,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "creator-google-reset-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 100,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "creator-microsoft-missing-access-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 102,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "creator-microsoft-blank-access-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 98,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "creator-microsoft-malformed-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 94,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "creator-microsoft-denial-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 107,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "creator-microsoft-server-error-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 106,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "creator-microsoft-text-denial-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 99,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "creator-microsoft-reset-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 96,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "creator-microsoft-typed-access-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 101,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "creator-google-actual-client-deadline-rejects-stalled-local-token-transport",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "FAILED",
+          "durationMs": 8099,
+          "failedStep": "Assertion at line 19",
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "assertionLine": 19,
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "admin-google-missing-access-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 145,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "admin-google-blank-access-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 110,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "admin-google-malformed-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 108,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "admin-google-denial-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 105,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "admin-google-server-error-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 103,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "admin-google-text-denial-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 102,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "admin-google-reset-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 102,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "admin-microsoft-missing-access-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 99,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "admin-microsoft-blank-access-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 97,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "admin-microsoft-malformed-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 95,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "admin-microsoft-denial-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 96,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "admin-microsoft-server-error-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 94,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "admin-microsoft-text-denial-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 99,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "admin-microsoft-reset-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 99,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "admin-microsoft-typed-access-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 98,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "admin-google-actual-client-deadline-rejects-stalled-local-token-transport",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "FAILED",
+          "durationMs": 8096,
+          "failedStep": "Assertion at line 19",
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "assertionLine": 19,
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "0f7908ec725b",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "CAL-007",
+          "http-only": true
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": false,
+        "stages": {
+          "databaseMs": 1045,
+          "frontendMs": 0,
+          "backendMs": 4863,
+          "setupMs": 6002,
+          "testsMs": 24016,
+          "cleanupMs": 782,
+          "wallMs": 30802
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "CAL-007",
+          "variation": "creator-google-missing-access-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 335,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "creator-google-blank-access-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 101,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "creator-google-malformed-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 97,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "creator-google-denial-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 92,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "creator-google-server-error-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 90,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "creator-google-text-denial-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 92,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "creator-google-reset-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 91,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "creator-microsoft-missing-access-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 87,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "creator-microsoft-blank-access-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 86,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "creator-microsoft-malformed-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 84,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "creator-microsoft-denial-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 88,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "creator-microsoft-server-error-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 83,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "creator-microsoft-text-denial-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 85,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "creator-microsoft-reset-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 83,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "creator-microsoft-typed-access-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 84,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "creator-google-actual-client-deadline-rejects-stalled-local-token-transport",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 10105,
+          "observations": {
+            "google-token-timeout-ms": "10015"
+          },
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "admin-google-missing-access-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 99,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "admin-google-blank-access-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 85,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "admin-google-malformed-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 88,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "admin-google-denial-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 81,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "admin-google-server-error-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 81,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "admin-google-text-denial-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 83,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "admin-google-reset-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 82,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "admin-microsoft-missing-access-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 86,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "admin-microsoft-blank-access-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 83,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "admin-microsoft-malformed-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 81,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "admin-microsoft-denial-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 81,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "admin-microsoft-server-error-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 80,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "admin-microsoft-text-denial-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 79,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "admin-microsoft-reset-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 79,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "admin-microsoft-typed-access-rejects-without-persisting",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 80,
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        },
+        {
+          "caseId": "CAL-007",
+          "variation": "admin-google-actual-client-deadline-rejects-stalled-local-token-transport",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 10088,
+          "observations": {
+            "google-token-timeout-ms": "10008"
+          },
+          "path": "e2e/specs/calendar-provider.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-007 --http-only"
+        }
+      ]
+    }
+  ]
+}

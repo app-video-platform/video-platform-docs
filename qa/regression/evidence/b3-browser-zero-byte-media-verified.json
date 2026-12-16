@@ -1,0 +1,69 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "6c33056c9ea0",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "MEDIA-016"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1598,
+          "storageMs": 4008,
+          "backendMs": 12591,
+          "frontendMs": 32461,
+          "setupMs": 38309,
+          "testsMs": 5630,
+          "cleanupMs": 844,
+          "wallMs": 44784
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "MEDIA-016",
+          "variation": "zero-byte-payloads-do-not-create-media",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 408,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-016"
+        },
+        {
+          "caseId": "MEDIA-016",
+          "variation": "owner-zero-byte-browser-selection-preserves-existing-media",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1680,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-016"
+        },
+        {
+          "caseId": "MEDIA-016",
+          "variation": "admin-zero-byte-browser-selection-preserves-existing-media",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1551,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-016"
+        }
+      ]
+    }
+  ]
+}

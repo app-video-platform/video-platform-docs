@@ -1,0 +1,95 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "162ef1925f54",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "UX-006"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1547,
+          "backendMs": 9933,
+          "frontendMs": 30103,
+          "setupMs": 31814,
+          "testsMs": 7747,
+          "cleanupMs": 802,
+          "wallMs": 40364
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "UX-006",
+          "variation": "guest-dropdown-availability-and-shared-keyboard-focus",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 515,
+          "path": "e2e/specs/dropdown-keyboard.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-006"
+        },
+        {
+          "caseId": "UX-006",
+          "variation": "user-dropdown-availability-and-shared-keyboard-focus",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1098,
+          "path": "e2e/specs/dropdown-keyboard.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-006"
+        },
+        {
+          "caseId": "UX-006",
+          "variation": "creator-dropdown-availability-and-shared-keyboard-focus",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1185,
+          "path": "e2e/specs/dropdown-keyboard.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-006"
+        },
+        {
+          "caseId": "UX-006",
+          "variation": "admin-dropdown-availability-and-shared-keyboard-focus",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 881,
+          "path": "e2e/specs/dropdown-keyboard.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-006"
+        },
+        {
+          "caseId": "UX-006",
+          "variation": "marketplace-account-cart-and-wishlist-keyboard-dismissal",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 893,
+          "path": "e2e/specs/keyboard-management.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-006"
+        },
+        {
+          "caseId": "UX-006",
+          "variation": "creator-published-product-overflow-keyboard-dismissal",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 990,
+          "path": "e2e/specs/keyboard-management.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-006"
+        }
+      ]
+    }
+  ]
+}

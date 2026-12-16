@@ -1,0 +1,196 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "fb1c1683c68f",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "UX-002"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1121,
+          "backendMs": 6280,
+          "frontendMs": 20553,
+          "setupMs": 21808,
+          "testsMs": 3425,
+          "cleanupMs": 778,
+          "wallMs": 26012
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "UX-002",
+          "variation": "creator-collapsed-sidebar-keeps-names-tab-order-and-current-page",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 871,
+          "path": "e2e/specs/browser-surfaces.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-002"
+        },
+        {
+          "caseId": "UX-002",
+          "variation": "admin-collapsed-sidebar-keeps-names-tab-order-and-current-page",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 526,
+          "path": "e2e/specs/browser-surfaces.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-002"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "fb6d9e95bdd0",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "UX-003"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1223,
+          "backendMs": 6081,
+          "frontendMs": 20823,
+          "setupMs": 22238,
+          "testsMs": 9925,
+          "cleanupMs": 779,
+          "wallMs": 32943
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "UX-003",
+          "variation": "creator-mobile-management-drawer-and-desktop-transition",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1887,
+          "observations": {
+            "mobile-navigation-state": "[[375,1,1,1],[480,1,1,1],[768,1,1,1]]"
+          },
+          "path": "e2e/specs/browser-surfaces.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-003"
+        },
+        {
+          "caseId": "UX-003",
+          "variation": "admin-mobile-management-drawer-and-desktop-transition",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1625,
+          "observations": {
+            "mobile-navigation-state": "[[375,1,1,1],[480,1,1,1],[768,1,1,1]]"
+          },
+          "path": "e2e/specs/browser-surfaces.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-003"
+        },
+        {
+          "caseId": "UX-003",
+          "variation": "creator-long-name-keeps-account-control-inside-mobile-topbar",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1993,
+          "failedStep": "Long display name leaves the full account control in the viewport",
+          "observations": {
+            "mobile-account-right-edges": "[[359,464,752],[808,808,808]]"
+          },
+          "issue": "QA-009",
+          "path": "e2e/specs/browser-surfaces.spec.ts",
+          "assertionLine": 243,
+          "rerun": "npm run qa:local -- --case UX-003"
+        },
+        {
+          "caseId": "UX-003",
+          "variation": "admin-long-name-keeps-account-control-inside-mobile-topbar",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1867,
+          "failedStep": "Long display name leaves the full account control in the viewport",
+          "observations": {
+            "mobile-account-right-edges": "[[359,464,752],[808,808,808]]"
+          },
+          "issue": "QA-009",
+          "path": "e2e/specs/browser-surfaces.spec.ts",
+          "assertionLine": 243,
+          "rerun": "npm run qa:local -- --case UX-003"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "88d649c56f26",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "LOCAL-002"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1167,
+          "backendMs": 5876,
+          "frontendMs": 19986,
+          "setupMs": 21289,
+          "testsMs": 5006,
+          "cleanupMs": 776,
+          "wallMs": 27072
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "LOCAL-002",
+          "variation": "browser-empty-unread-and-no-read-state-action",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3255,
+          "path": "e2e/specs/notification-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LOCAL-002"
+        }
+      ]
+    }
+  ]
+}

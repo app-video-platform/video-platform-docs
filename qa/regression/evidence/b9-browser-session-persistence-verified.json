@@ -1,0 +1,51 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "b823c5504542",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "ENV-007"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1414,
+          "storageMs": 2918,
+          "backendMs": 7931,
+          "frontendMs": 27139,
+          "setupMs": 31652,
+          "testsMs": 9542,
+          "cleanupMs": 847,
+          "wallMs": 42042
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "ENV-007",
+          "variation": "fresh-browser-sessions-restore-server-authoring-and-library-without-local-collections",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 7098,
+          "path": "e2e/specs/environment-journeys.spec.ts",
+          "rerun": "npm run qa:local -- --case ENV-007"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "bfdab2e24543",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "CAL-004"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1486,
+          "backendMs": 10128,
+          "frontendMs": 28995,
+          "setupMs": 30712,
+          "testsMs": 9513,
+          "cleanupMs": 799,
+          "wallMs": 41025
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "CAL-004",
+          "variation": "creator-google-native-popup-opens-isolated-without-consent",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 1273,
+          "path": "e2e/specs/calendar-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-004"
+        },
+        {
+          "caseId": "CAL-004",
+          "variation": "creator-microsoft-native-popup-opens-isolated-without-consent",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 931,
+          "path": "e2e/specs/calendar-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-004"
+        },
+        {
+          "caseId": "CAL-004",
+          "variation": "admin-google-native-popup-opens-isolated-without-consent",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 925,
+          "path": "e2e/specs/calendar-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-004"
+        },
+        {
+          "caseId": "CAL-004",
+          "variation": "admin-microsoft-native-popup-opens-isolated-without-consent",
+          "environment": "local-controlled-provider-integration",
+          "outcome": "PASS",
+          "durationMs": 929,
+          "path": "e2e/specs/calendar-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-004"
+        },
+        {
+          "caseId": "CAL-004",
+          "variation": "creator-selection-inflight-popup-block-and-retry",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1195,
+          "path": "e2e/specs/calendar-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-004"
+        },
+        {
+          "caseId": "CAL-004",
+          "variation": "admin-selection-inflight-popup-block-and-retry",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1110,
+          "path": "e2e/specs/calendar-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-004"
+        }
+      ]
+    }
+  ]
+}

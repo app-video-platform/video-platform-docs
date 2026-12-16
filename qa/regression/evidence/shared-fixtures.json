@@ -1,0 +1,107 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "0f6cef2f7b48",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "fixture": "F1"
+        },
+        "commerce": "disabled",
+        "stages": {
+          "databaseMs": 1554,
+          "storageMs": 3413,
+          "backendMs": 7927,
+          "frontendMs": 9531,
+          "setupMs": 14677,
+          "testsMs": 2353,
+          "cleanupMs": 839,
+          "wallMs": 17871
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "F1",
+          "variation": "confirmed-download-and-authorized-bytes",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 840,
+          "path": "e2e/specs/storage-fixture.spec.ts",
+          "rerun": "npm run qa:local -- --fixture F1"
+        },
+        {
+          "caseId": "F1",
+          "variation": "raw-thumbnail-and-readback",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 191,
+          "path": "e2e/specs/storage-fixture.spec.ts",
+          "rerun": "npm run qa:local -- --fixture F1"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "cd1dec0849e9",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "fixture": "F2"
+        },
+        "commerce": "disabled",
+        "stages": {
+          "databaseMs": 1347,
+          "backendMs": 7330,
+          "frontendMs": 8729,
+          "setupMs": 10245,
+          "testsMs": 1941,
+          "cleanupMs": 798,
+          "wallMs": 12985
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "F2",
+          "variation": "consultation-round-trip",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 351,
+          "rerun": "npm run qa:local -- --fixture F2"
+        },
+        {
+          "caseId": "F2",
+          "variation": "membership-aggregate-and-publication-guard",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 258,
+          "rerun": "npm run qa:local -- --fixture F2"
+        }
+      ]
+    }
+  ]
+}

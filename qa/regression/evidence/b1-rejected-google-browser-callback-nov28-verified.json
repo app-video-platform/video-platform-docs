@@ -1,0 +1,53 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "ff440dd70aa2",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "AUTH-021"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1455,
+          "backendMs": 12222,
+          "frontendMs": 34271,
+          "setupMs": 35864,
+          "testsMs": 3694,
+          "cleanupMs": 863,
+          "wallMs": 40424
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "AUTH-021",
+          "variation": "rejected-google-callback-does-not-attempt-dashboard-navigation",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 896,
+          "failedStep": "Rejected credential never attempts to enter the dashboard",
+          "issue": "QA-013",
+          "path": "e2e/specs/auth-browser.spec.ts",
+          "assertionLine": 190,
+          "rerun": "npm run qa:local -- --case AUTH-021"
+        }
+      ]
+    }
+  ]
+}

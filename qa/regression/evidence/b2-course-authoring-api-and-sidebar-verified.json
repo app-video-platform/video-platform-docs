@@ -1,0 +1,1685 @@
+{
+  "note": "The HTTP selection passed 155 checks. Parent mismatch and the sidebar continuation were verified separately on fresh fixtures.",
+  "runs": [
+    {
+      "run": {
+        "runId": "63d327e65cd7",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "batch": "B2",
+          "http-only": true
+        },
+        "commerce": "fake-auto-success",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": false,
+        "stages": {
+          "databaseMs": 1349,
+          "storageMs": 2626,
+          "frontendMs": 0,
+          "backendMs": 6709,
+          "setupMs": 10818,
+          "testsMs": 50305,
+          "cleanupMs": 854,
+          "wallMs": 61978
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "CONTENT-010",
+          "variation": "owner-lesson-type-changes-clear-incompatible-fields-but-retain-quiz",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 699,
+          "path": "e2e/specs/course-lesson-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-010 --http-only"
+        },
+        {
+          "caseId": "CONTENT-011",
+          "variation": "owner-article-title-only-preserves-content-but-explicit-type-clears-it",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 279,
+          "path": "e2e/specs/course-lesson-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-011 --http-only"
+        },
+        {
+          "caseId": "CONTENT-011",
+          "variation": "owner-video-title-only-preserves-content-but-explicit-type-clears-it",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 273,
+          "path": "e2e/specs/course-lesson-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-011 --http-only"
+        },
+        {
+          "caseId": "CONTENT-010",
+          "variation": "admin-lesson-type-changes-clear-incompatible-fields-but-retain-quiz",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 350,
+          "path": "e2e/specs/course-lesson-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-010 --http-only"
+        },
+        {
+          "caseId": "CONTENT-011",
+          "variation": "admin-article-title-only-preserves-content-but-explicit-type-clears-it",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 260,
+          "path": "e2e/specs/course-lesson-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-011 --http-only"
+        },
+        {
+          "caseId": "CONTENT-011",
+          "variation": "admin-video-title-only-preserves-content-but-explicit-type-clears-it",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 257,
+          "path": "e2e/specs/course-lesson-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-011 --http-only"
+        },
+        {
+          "caseId": "CONTENT-008",
+          "variation": "owner-create-and-update-validation-boundaries",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 416,
+          "path": "e2e/specs/course-lesson-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-008 --http-only"
+        },
+        {
+          "caseId": "CONTENT-008",
+          "variation": "admin-create-and-update-validation-boundaries",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 393,
+          "path": "e2e/specs/course-lesson-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-008 --http-only"
+        },
+        {
+          "caseId": "LEG-001",
+          "variation": "owner-section-create-replace-and-delete-update-canonical-product",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 403,
+          "path": "e2e/specs/legacy-course-authoring.spec.ts",
+          "rerun": "npm run qa:local -- --case LEG-001 --http-only"
+        },
+        {
+          "caseId": "LEG-002",
+          "variation": "owner-article-legacy-lesson-lifecycle-persists-type-specific-fields",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 389,
+          "path": "e2e/specs/legacy-course-authoring.spec.ts",
+          "rerun": "npm run qa:local -- --case LEG-002 --http-only"
+        },
+        {
+          "caseId": "LEG-002",
+          "variation": "owner-video-legacy-lesson-lifecycle-persists-type-specific-fields",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 371,
+          "path": "e2e/specs/legacy-course-authoring.spec.ts",
+          "rerun": "npm run qa:local -- --case LEG-002 --http-only"
+        },
+        {
+          "caseId": "LEG-002",
+          "variation": "owner-quiz-legacy-lesson-lifecycle-persists-type-specific-fields",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 371,
+          "path": "e2e/specs/legacy-course-authoring.spec.ts",
+          "rerun": "npm run qa:local -- --case LEG-002 --http-only"
+        },
+        {
+          "caseId": "LEG-001",
+          "variation": "admin-section-create-replace-and-delete-update-canonical-product",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 373,
+          "path": "e2e/specs/legacy-course-authoring.spec.ts",
+          "rerun": "npm run qa:local -- --case LEG-001 --http-only"
+        },
+        {
+          "caseId": "LEG-002",
+          "variation": "admin-article-legacy-lesson-lifecycle-persists-type-specific-fields",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 370,
+          "path": "e2e/specs/legacy-course-authoring.spec.ts",
+          "rerun": "npm run qa:local -- --case LEG-002 --http-only"
+        },
+        {
+          "caseId": "LEG-002",
+          "variation": "admin-video-legacy-lesson-lifecycle-persists-type-specific-fields",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 368,
+          "path": "e2e/specs/legacy-course-authoring.spec.ts",
+          "rerun": "npm run qa:local -- --case LEG-002 --http-only"
+        },
+        {
+          "caseId": "LEG-002",
+          "variation": "admin-quiz-legacy-lesson-lifecycle-persists-type-specific-fields",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 398,
+          "path": "e2e/specs/legacy-course-authoring.spec.ts",
+          "rerun": "npm run qa:local -- --case LEG-002 --http-only"
+        },
+        {
+          "caseId": "LEG-003",
+          "variation": "legacy-section-and-lesson-role-and-validation-contracts",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 855,
+          "path": "e2e/specs/legacy-course-authoring.spec.ts",
+          "rerun": "npm run qa:local -- --case LEG-003 --http-only"
+        },
+        {
+          "caseId": "CONTENT-017",
+          "variation": "owner-consultation-unsupported-authoring-does-not-mutate",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 259,
+          "path": "e2e/specs/nested-content-api-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-017 --http-only"
+        },
+        {
+          "caseId": "CONTENT-017",
+          "variation": "owner-membership-unsupported-authoring-does-not-mutate",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 239,
+          "path": "e2e/specs/nested-content-api-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-017 --http-only"
+        },
+        {
+          "caseId": "CONTENT-017",
+          "variation": "owner-download-unsupported-authoring-does-not-mutate",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 255,
+          "path": "e2e/specs/nested-content-api-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-017 --http-only"
+        },
+        {
+          "caseId": "CONTENT-019",
+          "variation": "owner-course-unknown-or-malformed-ids-preserve-the-valid-product",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 323,
+          "path": "e2e/specs/nested-content-api-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-019 --http-only"
+        },
+        {
+          "caseId": "CONTENT-019",
+          "variation": "owner-download-unknown-or-malformed-ids-preserve-the-valid-product",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 264,
+          "path": "e2e/specs/nested-content-api-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-019 --http-only"
+        },
+        {
+          "caseId": "CONTENT-017",
+          "variation": "admin-consultation-unsupported-authoring-does-not-mutate",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 241,
+          "path": "e2e/specs/nested-content-api-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-017 --http-only"
+        },
+        {
+          "caseId": "CONTENT-017",
+          "variation": "admin-membership-unsupported-authoring-does-not-mutate",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 235,
+          "path": "e2e/specs/nested-content-api-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-017 --http-only"
+        },
+        {
+          "caseId": "CONTENT-017",
+          "variation": "admin-download-unsupported-authoring-does-not-mutate",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 239,
+          "path": "e2e/specs/nested-content-api-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-017 --http-only"
+        },
+        {
+          "caseId": "CONTENT-019",
+          "variation": "admin-course-unknown-or-malformed-ids-preserve-the-valid-product",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 315,
+          "path": "e2e/specs/nested-content-api-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-019 --http-only"
+        },
+        {
+          "caseId": "CONTENT-019",
+          "variation": "admin-download-unknown-or-malformed-ids-preserve-the-valid-product",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 264,
+          "path": "e2e/specs/nested-content-api-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-019 --http-only"
+        },
+        {
+          "caseId": "CONTENT-018",
+          "variation": "course-nested-route-role-contract-and-admin-control",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 597,
+          "path": "e2e/specs/nested-content-api-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-018 --http-only"
+        },
+        {
+          "caseId": "CONTENT-018",
+          "variation": "download-nested-route-role-contract-and-admin-control",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 502,
+          "path": "e2e/specs/nested-content-api-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-018 --http-only"
+        },
+        {
+          "caseId": "PAPI-017",
+          "variation": "owner-course-missing-delete-keeps-unrelated-product",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 159,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-017 --http-only"
+        },
+        {
+          "caseId": "PAPI-017",
+          "variation": "owner-download-missing-delete-keeps-unrelated-product",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 134,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-017 --http-only"
+        },
+        {
+          "caseId": "PAPI-017",
+          "variation": "owner-consultation-missing-delete-keeps-unrelated-product",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 135,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-017 --http-only"
+        },
+        {
+          "caseId": "PAPI-017",
+          "variation": "owner-membership-missing-delete-keeps-unrelated-product",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 135,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-017 --http-only"
+        },
+        {
+          "caseId": "PAPI-017",
+          "variation": "admin-course-missing-delete-keeps-unrelated-product",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 242,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-017 --http-only"
+        },
+        {
+          "caseId": "PAPI-017",
+          "variation": "admin-download-missing-delete-keeps-unrelated-product",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 237,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-017 --http-only"
+        },
+        {
+          "caseId": "PAPI-017",
+          "variation": "admin-consultation-missing-delete-keeps-unrelated-product",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 238,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-017 --http-only"
+        },
+        {
+          "caseId": "PAPI-017",
+          "variation": "admin-membership-missing-delete-keeps-unrelated-product",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 235,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-017 --http-only"
+        },
+        {
+          "caseId": "PAPI-028",
+          "variation": "guest-conflicting-and-absent-owner-parameters-never-return-a-product-list",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 318,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-028 --http-only"
+        },
+        {
+          "caseId": "PAPI-028",
+          "variation": "user-conflicting-and-absent-owner-parameters-never-return-a-product-list",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 420,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-028 --http-only"
+        },
+        {
+          "caseId": "PAPI-028",
+          "variation": "creator-conflicting-and-absent-owner-parameters-never-return-a-product-list",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 408,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-028 --http-only"
+        },
+        {
+          "caseId": "PAPI-028",
+          "variation": "admin-conflicting-and-absent-owner-parameters-never-return-a-product-list",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 403,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-028 --http-only"
+        },
+        {
+          "caseId": "PAPI-001",
+          "variation": "creator-cannot-assign-foreign-owner",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 248,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-001 --http-only"
+        },
+        {
+          "caseId": "PAPI-002",
+          "variation": "admin-creates-for-creator-and-audits",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 286,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-002 --http-only"
+        },
+        {
+          "caseId": "PAPI-003",
+          "variation": "invalid-admin-owners-create-no-product",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 233,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-003 --http-only"
+        },
+        {
+          "caseId": "PAPI-004",
+          "variation": "user-role-denial",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 226,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-004 --http-only"
+        },
+        {
+          "caseId": "PAPI-005",
+          "variation": "unrelated-creator-ownership-denial",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 230,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-005 --http-only"
+        },
+        {
+          "caseId": "PAPI-007",
+          "variation": "patch-keeps-path-identity-and-course-children",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 138,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-007 --http-only"
+        },
+        {
+          "caseId": "PAPI-010",
+          "variation": "owner-full-list-filters-visibility-and-content",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 767,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-010 --http-only"
+        },
+        {
+          "caseId": "PAPI-018",
+          "variation": "reject-unready-course-then-publish",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 141,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-018 --http-only"
+        },
+        {
+          "caseId": "PAPI-019",
+          "variation": "reject-unready-course-then-publish",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 137,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-019 --http-only"
+        },
+        {
+          "caseId": "PAPI-021",
+          "variation": "download-needs-confirmed-file-before-publication",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 393,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-021 --http-only"
+        },
+        {
+          "caseId": "PROD-024",
+          "variation": "whitespace-course-name-rejects-publication-and-corrected-name-publishes",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 148,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-024 --http-only"
+        },
+        {
+          "caseId": "PROD-026",
+          "variation": "malformed-consultation-time-rejects-atomically-and-valid-time-publishes",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 146,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-026 --http-only"
+        },
+        {
+          "caseId": "PROD-027",
+          "variation": "draft-membership-cannot-publish-through-create-replace-or-patch",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 156,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-027 --http-only"
+        },
+        {
+          "caseId": "PROD-027",
+          "variation": "hidden-membership-cannot-publish-through-create-replace-or-patch",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 149,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-027 --http-only"
+        },
+        {
+          "caseId": "PROD-029",
+          "variation": "owner-course-hide-keeps-management-and-existing-grants",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 395,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-029 --http-only"
+        },
+        {
+          "caseId": "PROD-029",
+          "variation": "owner-download-hide-keeps-management-and-existing-grants",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 406,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-029 --http-only"
+        },
+        {
+          "caseId": "PROD-029",
+          "variation": "owner-consultation-hide-keeps-management-and-existing-grants",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 408,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-029 --http-only"
+        },
+        {
+          "caseId": "PROD-029",
+          "variation": "owner-membership-hide-keeps-management-and-existing-grants",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 347,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-029 --http-only"
+        },
+        {
+          "caseId": "PROD-029",
+          "variation": "admin-course-hide-keeps-management-and-existing-grants",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 384,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-029 --http-only"
+        },
+        {
+          "caseId": "PROD-029",
+          "variation": "admin-download-hide-keeps-management-and-existing-grants",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 404,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-029 --http-only"
+        },
+        {
+          "caseId": "PROD-029",
+          "variation": "admin-consultation-hide-keeps-management-and-existing-grants",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 382,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-029 --http-only"
+        },
+        {
+          "caseId": "PROD-029",
+          "variation": "admin-membership-hide-keeps-management-and-existing-grants",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 342,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-029 --http-only"
+        },
+        {
+          "caseId": "PAPI-022",
+          "variation": "zero-price",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 137,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-022 --http-only"
+        },
+        {
+          "caseId": "PAPI-022",
+          "variation": "owner-hidden-zero-price",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 131,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-022 --http-only"
+        },
+        {
+          "caseId": "PAPI-022",
+          "variation": "admin-draft-zero-price",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 235,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-022 --http-only"
+        },
+        {
+          "caseId": "PAPI-022",
+          "variation": "admin-hidden-zero-price",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 238,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-022 --http-only"
+        },
+        {
+          "caseId": "PAPI-023",
+          "variation": "zero-duration",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 137,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-023 --http-only"
+        },
+        {
+          "caseId": "PAPI-023",
+          "variation": "owner-hidden-zero-duration",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 131,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-023 --http-only"
+        },
+        {
+          "caseId": "PAPI-023",
+          "variation": "admin-draft-zero-duration",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 234,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-023 --http-only"
+        },
+        {
+          "caseId": "PAPI-023",
+          "variation": "admin-hidden-zero-duration",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 243,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-023 --http-only"
+        },
+        {
+          "caseId": "PAPI-023",
+          "variation": "negative-duration",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 132,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-023 --http-only"
+        },
+        {
+          "caseId": "PAPI-023",
+          "variation": "owner-hidden-negative-duration",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 134,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-023 --http-only"
+        },
+        {
+          "caseId": "PAPI-023",
+          "variation": "admin-draft-negative-duration",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 233,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-023 --http-only"
+        },
+        {
+          "caseId": "PAPI-023",
+          "variation": "admin-hidden-negative-duration",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 238,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-023 --http-only"
+        },
+        {
+          "caseId": "PAPI-024",
+          "variation": "missing-meeting-method",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 132,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-024 --http-only"
+        },
+        {
+          "caseId": "PAPI-024",
+          "variation": "owner-hidden-missing-meeting-method",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 130,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-024 --http-only"
+        },
+        {
+          "caseId": "PAPI-024",
+          "variation": "admin-draft-missing-meeting-method",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 239,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-024 --http-only"
+        },
+        {
+          "caseId": "PAPI-024",
+          "variation": "admin-hidden-missing-meeting-method",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 241,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-024 --http-only"
+        },
+        {
+          "caseId": "PAPI-025",
+          "variation": "other-without-location",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 136,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-025 --http-only"
+        },
+        {
+          "caseId": "PAPI-025",
+          "variation": "owner-hidden-other-without-location",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 137,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-025 --http-only"
+        },
+        {
+          "caseId": "PAPI-025",
+          "variation": "admin-draft-other-without-location",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 241,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-025 --http-only"
+        },
+        {
+          "caseId": "PAPI-025",
+          "variation": "admin-hidden-other-without-location",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 240,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-025 --http-only"
+        },
+        {
+          "caseId": "PAPI-026",
+          "variation": "no-enabled-range",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 138,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-026 --http-only"
+        },
+        {
+          "caseId": "PAPI-026",
+          "variation": "owner-hidden-no-enabled-range",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 138,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-026 --http-only"
+        },
+        {
+          "caseId": "PAPI-026",
+          "variation": "admin-draft-no-enabled-range",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 244,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-026 --http-only"
+        },
+        {
+          "caseId": "PAPI-026",
+          "variation": "admin-hidden-no-enabled-range",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 239,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-026 --http-only"
+        },
+        {
+          "caseId": "PAPI-027",
+          "variation": "overlapping-ranges",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 137,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-027 --http-only"
+        },
+        {
+          "caseId": "PAPI-027",
+          "variation": "owner-hidden-overlapping-ranges",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 155,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-027 --http-only"
+        },
+        {
+          "caseId": "PAPI-027",
+          "variation": "admin-draft-overlapping-ranges",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 240,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-027 --http-only"
+        },
+        {
+          "caseId": "PAPI-027",
+          "variation": "admin-hidden-overlapping-ranges",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 243,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-027 --http-only"
+        },
+        {
+          "caseId": "CONTENT-016",
+          "variation": "nested-path-substitution-leaves-other-course-unchanged",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 155,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-016 --http-only"
+        },
+        {
+          "caseId": "PAPI-006",
+          "variation": "course-admin-shared-and-nested-authoring-preserve-owner",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 240,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-006 --http-only"
+        },
+        {
+          "caseId": "PAPI-006",
+          "variation": "download-admin-shared-and-nested-authoring-preserve-owner",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 237,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-006 --http-only"
+        },
+        {
+          "caseId": "PAPI-006",
+          "variation": "consultation-admin-shared-and-nested-authoring-preserve-owner",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 247,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-006 --http-only"
+        },
+        {
+          "caseId": "PAPI-006",
+          "variation": "membership-admin-shared-and-nested-authoring-preserve-owner",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 249,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-006 --http-only"
+        },
+        {
+          "caseId": "PAPI-012",
+          "variation": "owner-course-draft-invalid-strings-use-current-fallbacks",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 250,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-012 --http-only"
+        },
+        {
+          "caseId": "PAPI-012",
+          "variation": "owner-course-hidden-invalid-strings-use-current-fallbacks",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 254,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-012 --http-only"
+        },
+        {
+          "caseId": "PAPI-012",
+          "variation": "owner-consultation-draft-invalid-strings-use-current-fallbacks",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 258,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-012 --http-only"
+        },
+        {
+          "caseId": "PAPI-012",
+          "variation": "owner-consultation-hidden-invalid-strings-use-current-fallbacks",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 259,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-012 --http-only"
+        },
+        {
+          "caseId": "PAPI-013",
+          "variation": "owner-download-status-falls-back-while-nonnumeric-price-rejects-atomically",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 249,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-013 --http-only"
+        },
+        {
+          "caseId": "PAPI-020",
+          "variation": "owner-course-draft-negative-price-blocks-publication",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 262,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-020 --http-only"
+        },
+        {
+          "caseId": "PAPI-020",
+          "variation": "owner-course-hidden-negative-price-blocks-publication",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 261,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-020 --http-only"
+        },
+        {
+          "caseId": "PAPI-020",
+          "variation": "owner-download-draft-negative-price-blocks-publication",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 286,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-020 --http-only"
+        },
+        {
+          "caseId": "PAPI-020",
+          "variation": "owner-download-hidden-negative-price-blocks-publication",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 280,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-020 --http-only"
+        },
+        {
+          "caseId": "PAPI-012",
+          "variation": "admin-course-draft-invalid-strings-use-current-fallbacks",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 256,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-012 --http-only"
+        },
+        {
+          "caseId": "PAPI-012",
+          "variation": "admin-course-hidden-invalid-strings-use-current-fallbacks",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 251,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-012 --http-only"
+        },
+        {
+          "caseId": "PAPI-012",
+          "variation": "admin-consultation-draft-invalid-strings-use-current-fallbacks",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 253,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-012 --http-only"
+        },
+        {
+          "caseId": "PAPI-012",
+          "variation": "admin-consultation-hidden-invalid-strings-use-current-fallbacks",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 262,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-012 --http-only"
+        },
+        {
+          "caseId": "PAPI-013",
+          "variation": "admin-download-status-falls-back-while-nonnumeric-price-rejects-atomically",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 242,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-013 --http-only"
+        },
+        {
+          "caseId": "PAPI-020",
+          "variation": "admin-course-draft-negative-price-blocks-publication",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 251,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-020 --http-only"
+        },
+        {
+          "caseId": "PAPI-020",
+          "variation": "admin-course-hidden-negative-price-blocks-publication",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 255,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-020 --http-only"
+        },
+        {
+          "caseId": "PAPI-020",
+          "variation": "admin-download-draft-negative-price-blocks-publication",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 281,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-020 --http-only"
+        },
+        {
+          "caseId": "PAPI-020",
+          "variation": "admin-download-hidden-negative-price-blocks-publication",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 277,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-020 --http-only"
+        },
+        {
+          "caseId": "PAPI-008",
+          "variation": "owner-legacy-course-put-updates-shared-fields-and-keeps-curriculum",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 241,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-008 --http-only"
+        },
+        {
+          "caseId": "PAPI-008",
+          "variation": "owner-legacy-download-put-distinguishes-retained-omitted-and-empty-sections",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 290,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-008 --http-only"
+        },
+        {
+          "caseId": "PAPI-008",
+          "variation": "admin-legacy-course-put-updates-shared-fields-and-keeps-curriculum",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 241,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-008 --http-only"
+        },
+        {
+          "caseId": "PAPI-008",
+          "variation": "admin-legacy-download-put-distinguishes-retained-omitted-and-empty-sections",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 291,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-008 --http-only"
+        },
+        {
+          "caseId": "PAPI-018",
+          "variation": "owner-draft-correction-preserves-and-then-publishes",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 261,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-018 --http-only"
+        },
+        {
+          "caseId": "PAPI-019",
+          "variation": "owner-draft-correction-preserves-and-then-publishes",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 247,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-019 --http-only"
+        },
+        {
+          "caseId": "PAPI-018",
+          "variation": "owner-hidden-correction-preserves-and-then-publishes",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 255,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-018 --http-only"
+        },
+        {
+          "caseId": "PAPI-019",
+          "variation": "owner-hidden-correction-preserves-and-then-publishes",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 258,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-019 --http-only"
+        },
+        {
+          "caseId": "PAPI-018",
+          "variation": "admin-draft-correction-preserves-and-then-publishes",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 261,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-018 --http-only"
+        },
+        {
+          "caseId": "PAPI-019",
+          "variation": "admin-draft-correction-preserves-and-then-publishes",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 248,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-019 --http-only"
+        },
+        {
+          "caseId": "PAPI-018",
+          "variation": "admin-hidden-correction-preserves-and-then-publishes",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 260,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-018 --http-only"
+        },
+        {
+          "caseId": "PAPI-019",
+          "variation": "admin-hidden-correction-preserves-and-then-publishes",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 251,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-019 --http-only"
+        },
+        {
+          "caseId": "PAPI-021",
+          "variation": "owner-draft-null-legacy-path-rejects-until-restored",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 468,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-021 --http-only"
+        },
+        {
+          "caseId": "PAPI-021",
+          "variation": "owner-draft-empty-legacy-path-rejects-until-restored",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 476,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-021 --http-only"
+        },
+        {
+          "caseId": "PAPI-021",
+          "variation": "owner-draft-blank-legacy-path-rejects-until-restored",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 592,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-021 --http-only"
+        },
+        {
+          "caseId": "PAPI-021",
+          "variation": "owner-hidden-null-legacy-path-rejects-until-restored",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 462,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-021 --http-only"
+        },
+        {
+          "caseId": "PAPI-021",
+          "variation": "owner-hidden-empty-legacy-path-rejects-until-restored",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 457,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-021 --http-only"
+        },
+        {
+          "caseId": "PAPI-021",
+          "variation": "owner-hidden-blank-legacy-path-rejects-until-restored",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 463,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-021 --http-only"
+        },
+        {
+          "caseId": "PAPI-021",
+          "variation": "admin-draft-null-legacy-path-rejects-until-restored",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 459,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-021 --http-only"
+        },
+        {
+          "caseId": "PAPI-021",
+          "variation": "admin-draft-empty-legacy-path-rejects-until-restored",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 452,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-021 --http-only"
+        },
+        {
+          "caseId": "PAPI-021",
+          "variation": "admin-draft-blank-legacy-path-rejects-until-restored",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 449,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-021 --http-only"
+        },
+        {
+          "caseId": "PAPI-021",
+          "variation": "admin-hidden-null-legacy-path-rejects-until-restored",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 451,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-021 --http-only"
+        },
+        {
+          "caseId": "PAPI-021",
+          "variation": "admin-hidden-empty-legacy-path-rejects-until-restored",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 454,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-021 --http-only"
+        },
+        {
+          "caseId": "PAPI-021",
+          "variation": "admin-hidden-blank-legacy-path-rejects-until-restored",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 468,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-021 --http-only"
+        },
+        {
+          "caseId": "PAPI-009",
+          "variation": "course-typed-canonical-parity-through-visibility-and-access-matrix",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 705,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-009 --http-only"
+        },
+        {
+          "caseId": "PAPI-009",
+          "variation": "download-typed-canonical-parity-through-visibility-and-access-matrix",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 719,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-009 --http-only"
+        },
+        {
+          "caseId": "PAPI-009",
+          "variation": "consultation-typed-canonical-parity-through-visibility-and-access-matrix",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 697,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-009 --http-only"
+        },
+        {
+          "caseId": "PAPI-009",
+          "variation": "membership-typed-canonical-parity-through-visibility-and-access-matrix",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 660,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-009 --http-only"
+        },
+        {
+          "caseId": "QUIZ-004",
+          "variation": "rejects-invalid-definition-without-changing-saved-quiz",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 451,
+          "path": "e2e/specs/quiz-http.spec.ts",
+          "rerun": "npm run qa:local -- --case QUIZ-004 --http-only"
+        },
+        {
+          "caseId": "QUIZ-005",
+          "variation": "validates-correctness-and-persists-valid-options",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 277,
+          "path": "e2e/specs/quiz-http.spec.ts",
+          "rerun": "npm run qa:local -- --case QUIZ-005 --http-only"
+        },
+        {
+          "caseId": "QUIZ-006",
+          "variation": "validates-correctness-and-persists-valid-options",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 269,
+          "path": "e2e/specs/quiz-http.spec.ts",
+          "rerun": "npm run qa:local -- --case QUIZ-006 --http-only"
+        },
+        {
+          "caseId": "QUIZ-007",
+          "variation": "validates-correctness-and-persists-valid-options",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 297,
+          "path": "e2e/specs/quiz-http.spec.ts",
+          "rerun": "npm run qa:local -- --case QUIZ-007 --http-only"
+        },
+        {
+          "caseId": "QUIZ-008",
+          "variation": "learner-grant-cannot-author-and-owner-admin-can",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 498,
+          "path": "e2e/specs/quiz-http.spec.ts",
+          "rerun": "npm run qa:local -- --case QUIZ-008 --http-only"
+        },
+        {
+          "caseId": "QUIZ-010",
+          "variation": "unenrolled-learners-cannot-play-or-submit",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 676,
+          "path": "e2e/specs/quiz-http.spec.ts",
+          "rerun": "npm run qa:local -- --case QUIZ-010 --http-only"
+        },
+        {
+          "caseId": "QUIZ-011",
+          "variation": "single-and-true-false-score-correct-and-wrong-answers",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 379,
+          "path": "e2e/specs/quiz-http.spec.ts",
+          "rerun": "npm run qa:local -- --case QUIZ-011 --http-only"
+        },
+        {
+          "caseId": "QUIZ-012",
+          "variation": "multi-choice-awards-points-only-for-the-correct-set",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 477,
+          "path": "e2e/specs/quiz-http.spec.ts",
+          "rerun": "npm run qa:local -- --case QUIZ-012 --http-only"
+        },
+        {
+          "caseId": "QUIZ-013",
+          "variation": "omitted-answers-and-threshold-equality",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 270,
+          "path": "e2e/specs/quiz-http.spec.ts",
+          "rerun": "npm run qa:local -- --case QUIZ-013 --http-only"
+        },
+        {
+          "caseId": "QUIZ-014",
+          "variation": "invalid-answer-associations-do-not-record-attempts",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 575,
+          "path": "e2e/specs/quiz-http.spec.ts",
+          "rerun": "npm run qa:local -- --case QUIZ-014 --http-only"
+        },
+        {
+          "caseId": "QUIZ-009",
+          "variation": "learner-wire-and-persistence-contract",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 453,
+          "path": "e2e/specs/quiz-http.spec.ts",
+          "rerun": "npm run qa:local -- --case QUIZ-009 --http-only"
+        },
+        {
+          "caseId": "QUIZ-015",
+          "variation": "learner-wire-and-persistence-contract",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 432,
+          "path": "e2e/specs/quiz-http.spec.ts",
+          "rerun": "npm run qa:local -- --case QUIZ-015 --http-only"
+        },
+        {
+          "caseId": "QUIZ-017",
+          "variation": "learner-wire-and-persistence-contract",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 426,
+          "path": "e2e/specs/quiz-http.spec.ts",
+          "rerun": "npm run qa:local -- --case QUIZ-017 --http-only"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "7dbada3f4e7c",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "CONTENT-016",
+          "http-only": true
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": false,
+        "stages": {
+          "databaseMs": 1394,
+          "frontendMs": 0,
+          "backendMs": 6924,
+          "setupMs": 8497,
+          "testsMs": 3498,
+          "cleanupMs": 796,
+          "wallMs": 12792
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "CONTENT-016",
+          "variation": "owner-course-parent-relationship-mismatch-preserves-both-fixtures",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 821,
+          "path": "e2e/specs/nested-content-api-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-016 --http-only"
+        },
+        {
+          "caseId": "CONTENT-016",
+          "variation": "owner-download-parent-relationship-mismatch-preserves-both-fixtures",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 316,
+          "path": "e2e/specs/nested-content-api-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-016 --http-only"
+        },
+        {
+          "caseId": "CONTENT-016",
+          "variation": "admin-course-parent-relationship-mismatch-preserves-both-fixtures",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 355,
+          "path": "e2e/specs/nested-content-api-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-016 --http-only"
+        },
+        {
+          "caseId": "CONTENT-016",
+          "variation": "admin-download-parent-relationship-mismatch-preserves-both-fixtures",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 278,
+          "path": "e2e/specs/nested-content-api-boundaries.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-016 --http-only"
+        },
+        {
+          "caseId": "CONTENT-016",
+          "variation": "nested-path-substitution-leaves-other-course-unchanged",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 189,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-016 --http-only"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "c38ce8ce82b6",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "CONTENT-014"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1435,
+          "backendMs": 7123,
+          "frontendMs": 24813,
+          "setupMs": 26400,
+          "testsMs": 28161,
+          "cleanupMs": 798,
+          "wallMs": 55360
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "CONTENT-014",
+          "variation": "owner-course-section-basics-flushes-and-retries-before-leaving",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1594,
+          "path": "e2e/specs/nested-content-navigation.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-014"
+        },
+        {
+          "caseId": "CONTENT-014",
+          "variation": "owner-course-section-products-flushes-and-retries-before-leaving",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1251,
+          "path": "e2e/specs/nested-content-navigation.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-014"
+        },
+        {
+          "caseId": "CONTENT-014",
+          "variation": "owner-course-lesson-basics-flushes-and-retries-before-leaving",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 3603,
+          "path": "e2e/specs/nested-content-navigation.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-014"
+        },
+        {
+          "caseId": "CONTENT-014",
+          "variation": "owner-course-lesson-products-flushes-and-retries-before-leaving",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 3486,
+          "path": "e2e/specs/nested-content-navigation.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-014"
+        },
+        {
+          "caseId": "CONTENT-014",
+          "variation": "owner-download-group-basics-flushes-and-retries-before-leaving",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1229,
+          "path": "e2e/specs/nested-content-navigation.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-014"
+        },
+        {
+          "caseId": "CONTENT-014",
+          "variation": "owner-download-group-products-flushes-and-retries-before-leaving",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1212,
+          "path": "e2e/specs/nested-content-navigation.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-014"
+        },
+        {
+          "caseId": "CONTENT-014",
+          "variation": "admin-course-section-basics-flushes-and-retries-before-leaving",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1193,
+          "path": "e2e/specs/nested-content-navigation.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-014"
+        },
+        {
+          "caseId": "CONTENT-014",
+          "variation": "admin-course-section-products-flushes-and-retries-before-leaving",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1201,
+          "path": "e2e/specs/nested-content-navigation.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-014"
+        },
+        {
+          "caseId": "CONTENT-014",
+          "variation": "admin-course-lesson-basics-flushes-and-retries-before-leaving",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 3449,
+          "path": "e2e/specs/nested-content-navigation.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-014"
+        },
+        {
+          "caseId": "CONTENT-014",
+          "variation": "admin-course-lesson-products-flushes-and-retries-before-leaving",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 3449,
+          "path": "e2e/specs/nested-content-navigation.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-014"
+        },
+        {
+          "caseId": "CONTENT-014",
+          "variation": "admin-download-group-basics-flushes-and-retries-before-leaving",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1206,
+          "path": "e2e/specs/nested-content-navigation.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-014"
+        },
+        {
+          "caseId": "CONTENT-014",
+          "variation": "admin-download-group-products-flushes-and-retries-before-leaving",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1196,
+          "path": "e2e/specs/nested-content-navigation.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-014"
+        },
+        {
+          "caseId": "CONTENT-014",
+          "variation": "owner-sidebar-lesson-jump-preserves-a-dirty-section-save",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1094,
+          "path": "e2e/specs/nested-content-navigation.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-014"
+        },
+        {
+          "caseId": "CONTENT-014",
+          "variation": "admin-sidebar-lesson-jump-preserves-a-dirty-section-save",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1096,
+          "path": "e2e/specs/nested-content-navigation.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-014"
+        }
+      ]
+    }
+  ]
+}

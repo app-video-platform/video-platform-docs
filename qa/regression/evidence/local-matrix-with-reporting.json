@@ -1,0 +1,3386 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "7f198e0fabd7",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "batch": "all",
+          "commerce": "fake-auto-success"
+        },
+        "commerce": "fake-auto-success",
+        "uiMode": "production",
+        "stages": {
+          "databaseMs": 1278,
+          "storageMs": 2151,
+          "backendMs": 6678,
+          "frontendMs": 22689,
+          "setupMs": 26276,
+          "testsMs": 207665,
+          "cleanupMs": 827,
+          "wallMs": 234770
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "ADMIN-002",
+          "variation": "user-search-and-role-filter-paginate",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 436,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-002"
+        },
+        {
+          "caseId": "ADMIN-003",
+          "variation": "role-replacement-persists-and-audits-each-transition",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 734,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-003"
+        },
+        {
+          "caseId": "ADMIN-005",
+          "variation": "role-change-revokes-refresh-and-new-login-uses-new-role",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 311,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-005"
+        },
+        {
+          "caseId": "ADMIN-006",
+          "variation": "invalid-role-targets-and-payloads-do-not-mutate-users",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 306,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-006"
+        },
+        {
+          "caseId": "ADMIN-007",
+          "variation": "product-search-and-combined-filters-paginate",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 498,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-007"
+        },
+        {
+          "caseId": "ADMIN-011",
+          "variation": "audit-distinguishes-creator-and-admin-edits",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 252,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-011"
+        },
+        {
+          "caseId": "ADMIN-014",
+          "variation": "audit-distinguishes-creator-and-admin-edits",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 256,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-014"
+        },
+        {
+          "caseId": "ADMIN-004",
+          "variation": "final-admin-role-cannot-be-removed",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 103,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-004"
+        },
+        {
+          "caseId": "ADMIN-013",
+          "variation": "admin-read-routes-require-admin-role",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 288,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ADMIN-013"
+        },
+        {
+          "caseId": "SALES-011",
+          "variation": "order-list-and-detail-are-creator-scoped",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 370,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case SALES-011"
+        },
+        {
+          "caseId": "CUSTOM-012",
+          "variation": "customer-relationship-and-reporting-role-scope",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 497,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case CUSTOM-012"
+        },
+        {
+          "caseId": "SALES-012",
+          "variation": "reporting-creator-role-gate",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 261,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case SALES-012"
+        },
+        {
+          "caseId": "ANALYTICS-008",
+          "variation": "reporting-creator-role-gate",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 276,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ANALYTICS-008"
+        },
+        {
+          "caseId": "ANALYTICS-013",
+          "variation": "reporting-creator-role-gate",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 262,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ANALYTICS-013"
+        },
+        {
+          "caseId": "ANALYTICS-014",
+          "variation": "paid-then-refunded-order-reconciles-reporting",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 338,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case ANALYTICS-014"
+        },
+        {
+          "caseId": "SALES-010",
+          "variation": "rejects-invalid-filters-and-page-bounds",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 127,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case SALES-010"
+        },
+        {
+          "caseId": "CUSTOM-011",
+          "variation": "rejects-invalid-filters-and-page-bounds",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 139,
+          "path": "e2e/specs/admin-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case CUSTOM-011"
+        },
+        {
+          "caseId": "AUTH-007",
+          "variation": "missing-verification-token-never-sends-verification",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 495,
+          "path": "e2e/specs/auth-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-007"
+        },
+        {
+          "caseId": "AUTH-009",
+          "variation": "email-sent-page-and-reload-are-static",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 528,
+          "path": "e2e/specs/auth-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-009"
+        },
+        {
+          "caseId": "AUTH-010",
+          "variation": "verified-new-user-is-routed-to-onboarding",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 720,
+          "path": "e2e/specs/auth-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-010"
+        },
+        {
+          "caseId": "AUTH-012",
+          "variation": "unknown-account-sign-in-stays-unauthenticated",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 345,
+          "path": "e2e/specs/auth-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-012"
+        },
+        {
+          "caseId": "AUTH-012",
+          "variation": "wrong-credential-sign-in-stays-unauthenticated",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 443,
+          "path": "e2e/specs/auth-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-012"
+        },
+        {
+          "caseId": "AUTH-012",
+          "variation": "unverified-account-sign-in-stays-unauthenticated",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 537,
+          "path": "e2e/specs/auth-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-012"
+        },
+        {
+          "caseId": "AUTH-015",
+          "variation": "recovery-email-validation-and-local-code-step",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 402,
+          "path": "e2e/specs/auth-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-015"
+        },
+        {
+          "caseId": "AUTH-016",
+          "variation": "local-password-step-does-not-change-server-credentials",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 637,
+          "path": "e2e/specs/auth-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-016"
+        },
+        {
+          "caseId": "AUTH-028",
+          "variation": "local-password-step-does-not-change-server-credentials",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 642,
+          "path": "e2e/specs/auth-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-028"
+        },
+        {
+          "caseId": "AUTH-017",
+          "variation": "unused-recovery-endpoint-cannot-send-mail-or-reset-password",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 367,
+          "path": "e2e/specs/auth-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-017"
+        },
+        {
+          "caseId": "MKT-001",
+          "variation": "guest-marketing-direct-reload-and-history",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 689,
+          "path": "e2e/specs/browser-surfaces.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-001"
+        },
+        {
+          "caseId": "MKT-002",
+          "variation": "guest-marketing-direct-reload-and-history",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 579,
+          "path": "e2e/specs/browser-surfaces.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-002"
+        },
+        {
+          "caseId": "MKT-003",
+          "variation": "guest-marketing-direct-reload-and-history",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 554,
+          "path": "e2e/specs/browser-surfaces.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-003"
+        },
+        {
+          "caseId": "MKT-004",
+          "variation": "guest-marketing-direct-reload-and-history",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 587,
+          "path": "e2e/specs/browser-surfaces.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-004"
+        },
+        {
+          "caseId": "MKT-005",
+          "variation": "guest-marketing-direct-reload-and-history",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 553,
+          "path": "e2e/specs/browser-surfaces.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-005"
+        },
+        {
+          "caseId": "MKT-006",
+          "variation": "guest-marketing-direct-reload-and-history",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 557,
+          "path": "e2e/specs/browser-surfaces.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-006"
+        },
+        {
+          "caseId": "MKT-007",
+          "variation": "guest-marketing-direct-reload-and-history",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 548,
+          "path": "e2e/specs/browser-surfaces.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-007"
+        },
+        {
+          "caseId": "MKT-008",
+          "variation": "guest-marketing-direct-reload-and-history",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 541,
+          "path": "e2e/specs/browser-surfaces.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-008"
+        },
+        {
+          "caseId": "MKT-015",
+          "variation": "contact-faq-pointer-keyboard-and-defaults",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 679,
+          "path": "e2e/specs/browser-surfaces.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-015"
+        },
+        {
+          "caseId": "UX-002",
+          "variation": "collapsed-sidebar-preserves-link-names",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 547,
+          "path": "e2e/specs/browser-surfaces.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-002"
+        },
+        {
+          "caseId": "UX-003",
+          "variation": "creator-mobile-navigation-closes-on-selection",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 613,
+          "path": "e2e/specs/browser-surfaces.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-003"
+        },
+        {
+          "caseId": "PAY-002",
+          "variation": "paid-session-is-server-priced",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 223,
+          "path": "e2e/specs/commerce-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAY-002 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "PAY-003",
+          "variation": "malformed-checkout-body-cannot-create-an-order",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 385,
+          "path": "e2e/specs/commerce-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAY-003 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "PAY-004",
+          "variation": "idempotency-key-header-bounds",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 212,
+          "path": "e2e/specs/commerce-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAY-004 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "PAY-005",
+          "variation": "order-insensitive-replay",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 393,
+          "path": "e2e/specs/commerce-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAY-005 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "PAY-006",
+          "variation": "conflicting-replay",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 388,
+          "path": "e2e/specs/commerce-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAY-006 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "PAY-007",
+          "variation": "concurrent-identical-checkout",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 378,
+          "path": "e2e/specs/commerce-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAY-007 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "PAY-008",
+          "variation": "duplicate-and-missing-product-rejected",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 341,
+          "path": "e2e/specs/commerce-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAY-008 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "PAY-009",
+          "variation": "free-and-nonpublic-products-rejected",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 405,
+          "path": "e2e/specs/commerce-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAY-009 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "PAY-011",
+          "variation": "creator-cannot-buy-own-product",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 261,
+          "path": "e2e/specs/commerce-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAY-011 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "PAY-012",
+          "variation": "mixed-creators-cannot-share-checkout",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 449,
+          "path": "e2e/specs/commerce-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAY-012 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "PAY-013",
+          "variation": "already-entitled-buyer-cannot-buy-again",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 347,
+          "path": "e2e/specs/commerce-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAY-013 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "PAY-015",
+          "variation": "order-read-buyer-and-admin-only",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 532,
+          "path": "e2e/specs/commerce-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAY-015 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "PAY-014",
+          "variation": "checkout-ignores-client-prices-and-persists-exact-minor-units",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 223,
+          "path": "e2e/specs/commerce-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAY-014 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "PAY-019",
+          "variation": "repeated-paid-and-refunded-events-preserve-the-original-grant",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 1038,
+          "path": "e2e/specs/commerce-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAY-019 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "ACCESS-013",
+          "variation": "published-four-authorized-roles-get-ten-minute-delivery",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 1303,
+          "path": "e2e/specs/download-access.spec.ts",
+          "rerun": "npm run qa:local -- --case ACCESS-013 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "ACCESS-013",
+          "variation": "hidden-four-authorized-roles-get-ten-minute-delivery",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 1079,
+          "path": "e2e/specs/download-access.spec.ts",
+          "rerun": "npm run qa:local -- --case ACCESS-013 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "ACCESS-013",
+          "variation": "draft-four-authorized-roles-get-ten-minute-delivery",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 1067,
+          "path": "e2e/specs/download-access.spec.ts",
+          "rerun": "npm run qa:local -- --case ACCESS-013 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "ACCESS-014",
+          "variation": "renewed-local-download-preserves-the-same-active-grant",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 533,
+          "path": "e2e/specs/download-access.spec.ts",
+          "rerun": "npm run qa:local -- --case ACCESS-014 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "ACCESS-015",
+          "variation": "missing-local-object-is-distinct-from-authorization-and-can-recover",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 330,
+          "path": "e2e/specs/download-access.spec.ts",
+          "rerun": "npm run qa:local -- --case ACCESS-015 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "ACCESS-001",
+          "variation": "all-roles-enroll-in-free-and-legacy-priced-products",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 1690,
+          "path": "e2e/specs/entitlements-http.spec.ts",
+          "rerun": "npm run qa:local -- --case ACCESS-001 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "ACCESS-002",
+          "variation": "user-repeated-active-and-revoked-enrollment-keeps-one-grant",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 625,
+          "path": "e2e/specs/entitlements-http.spec.ts",
+          "rerun": "npm run qa:local -- --case ACCESS-002 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "ACCESS-002",
+          "variation": "creator-repeated-active-and-revoked-enrollment-keeps-one-grant",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 633,
+          "path": "e2e/specs/entitlements-http.spec.ts",
+          "rerun": "npm run qa:local -- --case ACCESS-002 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "ACCESS-002",
+          "variation": "admin-repeated-active-and-revoked-enrollment-keeps-one-grant",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 618,
+          "path": "e2e/specs/entitlements-http.spec.ts",
+          "rerun": "npm run qa:local -- --case ACCESS-002 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "ACCESS-003",
+          "variation": "enrollment-rejects-paid-nonpublic-and-missing-products",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 549,
+          "path": "e2e/specs/entitlements-http.spec.ts",
+          "rerun": "npm run qa:local -- --case ACCESS-003 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "ACCESS-006",
+          "variation": "access-distinguishes-owner-admin-active-revoked-and-guest",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 443,
+          "path": "e2e/specs/entitlements-http.spec.ts",
+          "rerun": "npm run qa:local -- --case ACCESS-006 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "ACCESS-005",
+          "variation": "authorized-content-across-lifecycle-and-public-route-guard",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1990,
+          "path": "e2e/specs/entitlements-http.spec.ts",
+          "rerun": "npm run qa:local -- --case ACCESS-005 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "ACCESS-011",
+          "variation": "caller-id-owns-library-despite-user-id-query",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 546,
+          "path": "e2e/specs/entitlements-http.spec.ts",
+          "rerun": "npm run qa:local -- --case ACCESS-011 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "ACCESS-012",
+          "variation": "rejects-unentitled-and-mismatched-file-requests-without-counting-downloads",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 724,
+          "path": "e2e/specs/entitlements-http.spec.ts",
+          "rerun": "npm run qa:local -- --case ACCESS-012 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "ENV-003",
+          "variation": "swagger-and-openapi-disabled-on-local-runtime",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 91,
+          "path": "e2e/specs/environment-journeys.spec.ts",
+          "rerun": "npm run qa:local -- --case ENV-003"
+        },
+        {
+          "caseId": "ENV-012",
+          "variation": "public-diagnostic-and-authenticated-api-root",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 84,
+          "path": "e2e/specs/environment-journeys.spec.ts",
+          "rerun": "npm run qa:local -- --case ENV-012"
+        },
+        {
+          "caseId": "JOURNEY-001",
+          "variation": "browser-enrollment-unlocks-private-article",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1355,
+          "path": "e2e/specs/environment-journeys.spec.ts",
+          "rerun": "npm run qa:local -- --case JOURNEY-001"
+        },
+        {
+          "caseId": "JOURNEY-002",
+          "variation": "paid-download-delivery-refund-and-reporting",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2125,
+          "path": "e2e/specs/environment-journeys.spec.ts",
+          "rerun": "npm run qa:local -- --case JOURNEY-002"
+        },
+        {
+          "caseId": "JOURNEY-003",
+          "variation": "hide-preserves-purchase-but-removes-public-access",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 250,
+          "path": "e2e/specs/environment-journeys.spec.ts",
+          "rerun": "npm run qa:local -- --case JOURNEY-003"
+        },
+        {
+          "caseId": "JOURNEY-004",
+          "variation": "edited-product-preserves-order-snapshot",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 761,
+          "path": "e2e/specs/environment-journeys.spec.ts",
+          "rerun": "npm run qa:local -- --case JOURNEY-004"
+        },
+        {
+          "caseId": "JOURNEY-005",
+          "variation": "fresh-session-reflects-role-change-without-transferring-product",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2021,
+          "path": "e2e/specs/environment-journeys.spec.ts",
+          "rerun": "npm run qa:local -- --case JOURNEY-005"
+        },
+        {
+          "caseId": "JOURNEY-006",
+          "variation": "same-tab-user-switch-isolates-library-and-content",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1408,
+          "path": "e2e/specs/environment-journeys.spec.ts",
+          "rerun": "npm run qa:local -- --case JOURNEY-006"
+        },
+        {
+          "caseId": "JOURNEY-006",
+          "variation": "same-tab-creator-switch-isolates-sales-drawer",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2147,
+          "path": "e2e/specs/environment-journeys.spec.ts",
+          "rerun": "npm run qa:local -- --case JOURNEY-006"
+        },
+        {
+          "caseId": "FILE-004",
+          "variation": "download-upload-owner-and-role-boundary",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 346,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case FILE-004"
+        },
+        {
+          "caseId": "FILE-005",
+          "variation": "course-rejects-download-upload",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 89,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case FILE-005"
+        },
+        {
+          "caseId": "FILE-006",
+          "variation": "upload-receipt-object-metadata-and-retry",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 161,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case FILE-006"
+        },
+        {
+          "caseId": "FILE-007",
+          "variation": "mismatched-body-section-is-rejected",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 120,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case FILE-007"
+        },
+        {
+          "caseId": "FILE-008",
+          "variation": "owner-legacy-prefixes-confirm-and-deliver-bytes",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 270,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case FILE-008"
+        },
+        {
+          "caseId": "FILE-009",
+          "variation": "owner-legacy-invalid-folder-and-section-ids",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 303,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case FILE-009"
+        },
+        {
+          "caseId": "FILE-008",
+          "variation": "admin-legacy-prefixes-confirm-and-deliver-bytes",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 246,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case FILE-008"
+        },
+        {
+          "caseId": "FILE-009",
+          "variation": "admin-legacy-invalid-folder-and-section-ids",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 202,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case FILE-009"
+        },
+        {
+          "caseId": "FILE-011",
+          "variation": "wrong-product-section-or-file-cannot-delete-confirmed-object",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 172,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case FILE-011"
+        },
+        {
+          "caseId": "MEDIA-002",
+          "variation": "owner-thumbnail-deletion",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 184,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-002"
+        },
+        {
+          "caseId": "MEDIA-002",
+          "variation": "admin-thumbnail-deletion",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 183,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-002"
+        },
+        {
+          "caseId": "MEDIA-003",
+          "variation": "raw-mime-controls-and-readback",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 108,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-003"
+        },
+        {
+          "caseId": "MEDIA-004",
+          "variation": "gallery-order-and-association-contract",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 135,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-004"
+        },
+        {
+          "caseId": "MEDIA-006",
+          "variation": "gallery-order-and-association-contract",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 190,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-006"
+        },
+        {
+          "caseId": "MEDIA-007",
+          "variation": "gallery-order-and-association-contract",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 164,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-007"
+        },
+        {
+          "caseId": "MEDIA-014",
+          "variation": "gallery-order-and-association-contract",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 137,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-014"
+        },
+        {
+          "caseId": "MEDIA-005",
+          "variation": "gallery-limit-rejects-extra-image-and-reuses-freed-slot",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 287,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-005"
+        },
+        {
+          "caseId": "MEDIA-008",
+          "variation": "promo-replacement-and-removal-persist-and-clean-up-bytes",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 138,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-008"
+        },
+        {
+          "caseId": "MEDIA-016",
+          "variation": "zero-byte-payloads-do-not-create-media",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 98,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-016"
+        },
+        {
+          "caseId": "MEDIA-011",
+          "variation": "course-media-methods-enforce-role-and-owner",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 455,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-011"
+        },
+        {
+          "caseId": "MEDIA-013",
+          "variation": "course-foreign-delete-preserves-stored-media",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 301,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-013"
+        },
+        {
+          "caseId": "MEDIA-011",
+          "variation": "download-media-methods-enforce-role-and-owner",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 449,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-011"
+        },
+        {
+          "caseId": "MEDIA-013",
+          "variation": "download-foreign-delete-preserves-stored-media",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 285,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-013"
+        },
+        {
+          "caseId": "MEDIA-011",
+          "variation": "consultation-media-methods-enforce-role-and-owner",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 453,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-011"
+        },
+        {
+          "caseId": "MEDIA-013",
+          "variation": "consultation-foreign-delete-preserves-stored-media",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 287,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-013"
+        },
+        {
+          "caseId": "MEDIA-011",
+          "variation": "membership-media-methods-enforce-role-and-owner",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 455,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-011"
+        },
+        {
+          "caseId": "MEDIA-013",
+          "variation": "membership-foreign-delete-preserves-stored-media",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 292,
+          "path": "e2e/specs/files-media.spec.ts",
+          "rerun": "npm run qa:local -- --case MEDIA-013"
+        },
+        {
+          "caseId": "AUTH-001",
+          "variation": "signup-captures-mail-and-requires-verification",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 579,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-001"
+        },
+        {
+          "caseId": "AUTH-023",
+          "variation": "unknown-account",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 7,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-023"
+        },
+        {
+          "caseId": "AUTH-024",
+          "variation": "wrong-credential",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 74,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-024"
+        },
+        {
+          "caseId": "AUTH-025",
+          "variation": "unverified-account",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 150,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-025"
+        },
+        {
+          "caseId": "AUTH-026",
+          "variation": "existing-email-registration-rejected",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 81,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-026"
+        },
+        {
+          "caseId": "AUTH-010",
+          "variation": "verified-password-sign-in-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 600,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-010"
+        },
+        {
+          "caseId": "NAV-007",
+          "variation": "auth-alias-query-and-fragment",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 636,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-007"
+        },
+        {
+          "caseId": "SEC-002",
+          "variation": "public-read-matrix",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 121,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-002"
+        },
+        {
+          "caseId": "SEC-003",
+          "variation": "bearer-alone-cannot-authenticate",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 81,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-003"
+        },
+        {
+          "caseId": "SEC-006",
+          "variation": "refresh-rotates-and-consumed-cookie-fails",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 90,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-006"
+        },
+        {
+          "caseId": "SEC-007",
+          "variation": "missing-and-unknown-refresh-token",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 7,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-007"
+        },
+        {
+          "caseId": "SEC-011",
+          "variation": "disabled-role-switch-user",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 80,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-011"
+        },
+        {
+          "caseId": "SEC-011",
+          "variation": "disabled-role-switch-creator",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 80,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-011"
+        },
+        {
+          "caseId": "SEC-011",
+          "variation": "disabled-role-switch-admin",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 81,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-011"
+        },
+        {
+          "caseId": "SEC-013",
+          "variation": "local-https-cookie-attributes",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 605,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-013"
+        },
+        {
+          "caseId": "SEC-014",
+          "variation": "local-real-cors-policy",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 102,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-014"
+        },
+        {
+          "caseId": "PROF-011",
+          "variation": "caller-only-partial-update",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 159,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-011"
+        },
+        {
+          "caseId": "PROF-012",
+          "variation": "trim-and-clear-public-fields",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 95,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-012"
+        },
+        {
+          "caseId": "PROF-013",
+          "variation": "migrated-field-length-boundaries",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 177,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-013"
+        },
+        {
+          "caseId": "PROF-014",
+          "variation": "replace-and-clear-social-links",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 108,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-014"
+        },
+        {
+          "caseId": "PROF-016",
+          "variation": "profile-api-cannot-change-role-or-credentials",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 81,
+          "path": "e2e/specs/identity.spec.ts",
+          "rerun": "npm run qa:local -- --case PROF-016"
+        },
+        {
+          "caseId": "ACCESS-007",
+          "variation": "user-type-filters-and-selection-survive-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1723,
+          "path": "e2e/specs/library.spec.ts",
+          "rerun": "npm run qa:local -- --case ACCESS-007 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "ACCESS-007",
+          "variation": "admin-type-filters-and-selection-survive-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1636,
+          "path": "e2e/specs/library.spec.ts",
+          "rerun": "npm run qa:local -- --case ACCESS-007 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "ACCESS-007",
+          "variation": "creator-type-filters-and-selection-survive-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1698,
+          "path": "e2e/specs/library.spec.ts",
+          "rerun": "npm run qa:local -- --case ACCESS-007 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "ACCESS-008",
+          "variation": "user-root-shell-and-explicit-course-tab",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1289,
+          "path": "e2e/specs/library.spec.ts",
+          "rerun": "npm run qa:local -- --case ACCESS-008 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "ACCESS-010",
+          "variation": "user-hidden-grant-remains-in-library-after-open",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1125,
+          "path": "e2e/specs/library.spec.ts",
+          "rerun": "npm run qa:local -- --case ACCESS-010 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "ACCESS-008",
+          "variation": "admin-root-shell-and-explicit-course-tab",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1052,
+          "path": "e2e/specs/library.spec.ts",
+          "rerun": "npm run qa:local -- --case ACCESS-008 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "ACCESS-010",
+          "variation": "admin-hidden-grant-remains-in-library-after-open",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 972,
+          "path": "e2e/specs/library.spec.ts",
+          "rerun": "npm run qa:local -- --case ACCESS-010 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "ACCESS-008",
+          "variation": "creator-root-shell-and-explicit-course-tab",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1098,
+          "path": "e2e/specs/library.spec.ts",
+          "rerun": "npm run qa:local -- --case ACCESS-008 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "ACCESS-010",
+          "variation": "creator-hidden-grant-remains-in-library-after-open",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 971,
+          "path": "e2e/specs/library.spec.ts",
+          "rerun": "npm run qa:local -- --case ACCESS-010 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "AUTH-013",
+          "variation": "user-logout-clears-session-and-protects-routes",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 735,
+          "path": "e2e/specs/logout.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-013"
+        },
+        {
+          "caseId": "AUTH-013",
+          "variation": "creator-logout-clears-session-and-protects-routes",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 732,
+          "path": "e2e/specs/logout.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-013"
+        },
+        {
+          "caseId": "AUTH-013",
+          "variation": "admin-logout-clears-session-and-protects-routes",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 744,
+          "path": "e2e/specs/logout.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-013"
+        },
+        {
+          "caseId": "AUTH-014",
+          "variation": "retained-refresh-rotates-after-cookie-logout",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 98,
+          "path": "e2e/specs/logout.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-014"
+        },
+        {
+          "caseId": "MKT-009",
+          "variation": "guest-contact-form-submission-stays-local",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 539,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-009"
+        },
+        {
+          "caseId": "MKT-010",
+          "variation": "guest-contact-form-submission-stays-local",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 500,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-010"
+        },
+        {
+          "caseId": "MKT-011",
+          "variation": "guest-demo-switches-local-previews",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 445,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-011"
+        },
+        {
+          "caseId": "MKT-012",
+          "variation": "guest-footer-known-routes-and-placeholder-destinations",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 5403,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-012"
+        },
+        {
+          "caseId": "MKT-013",
+          "variation": "guest-header-links-and-home-actions-route",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1427,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-013"
+        },
+        {
+          "caseId": "MKT-014",
+          "variation": "guest-help-search-and-articles-remain-static",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 516,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-014"
+        },
+        {
+          "caseId": "MKT-016",
+          "variation": "guest-pricing-selects-wraps-and-resets",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 4593,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-016"
+        },
+        {
+          "caseId": "MKT-009",
+          "variation": "user-contact-form-submission-stays-local",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 753,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-009"
+        },
+        {
+          "caseId": "MKT-010",
+          "variation": "user-contact-form-submission-stays-local",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 764,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-010"
+        },
+        {
+          "caseId": "MKT-011",
+          "variation": "user-demo-switches-local-previews",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 686,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-011"
+        },
+        {
+          "caseId": "MKT-012",
+          "variation": "user-footer-known-routes-and-placeholder-destinations",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 5256,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-012"
+        },
+        {
+          "caseId": "MKT-013",
+          "variation": "user-header-links-and-home-actions-route",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1729,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-013"
+        },
+        {
+          "caseId": "MKT-014",
+          "variation": "user-help-search-and-articles-remain-static",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1086,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-014"
+        },
+        {
+          "caseId": "MKT-016",
+          "variation": "user-pricing-selects-wraps-and-resets",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 4854,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-016"
+        },
+        {
+          "caseId": "MKT-009",
+          "variation": "creator-contact-form-submission-stays-local",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 778,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-009"
+        },
+        {
+          "caseId": "MKT-010",
+          "variation": "creator-contact-form-submission-stays-local",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 721,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-010"
+        },
+        {
+          "caseId": "MKT-011",
+          "variation": "creator-demo-switches-local-previews",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 651,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-011"
+        },
+        {
+          "caseId": "MKT-012",
+          "variation": "creator-footer-known-routes-and-placeholder-destinations",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 4752,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-012"
+        },
+        {
+          "caseId": "MKT-013",
+          "variation": "creator-header-links-and-home-actions-route",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1584,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-013"
+        },
+        {
+          "caseId": "MKT-014",
+          "variation": "creator-help-search-and-articles-remain-static",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1052,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-014"
+        },
+        {
+          "caseId": "MKT-016",
+          "variation": "creator-pricing-selects-wraps-and-resets",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 4863,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-016"
+        },
+        {
+          "caseId": "MKT-009",
+          "variation": "admin-contact-form-submission-stays-local",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 758,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-009"
+        },
+        {
+          "caseId": "MKT-010",
+          "variation": "admin-contact-form-submission-stays-local",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 883,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-010"
+        },
+        {
+          "caseId": "MKT-011",
+          "variation": "admin-demo-switches-local-previews",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 717,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-011"
+        },
+        {
+          "caseId": "MKT-012",
+          "variation": "admin-footer-known-routes-and-placeholder-destinations",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3734,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-012"
+        },
+        {
+          "caseId": "MKT-013",
+          "variation": "admin-header-links-and-home-actions-route",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1698,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-013"
+        },
+        {
+          "caseId": "MKT-014",
+          "variation": "admin-help-search-and-articles-remain-static",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1137,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-014"
+        },
+        {
+          "caseId": "MKT-016",
+          "variation": "admin-pricing-selects-wraps-and-resets",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 4967,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-016"
+        },
+        {
+          "caseId": "MEM-002",
+          "variation": "post-edits-persist-and-invalid-body-is-rejected",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 121,
+          "path": "e2e/specs/membership-calendar.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-002"
+        },
+        {
+          "caseId": "MEM-008",
+          "variation": "post-edits-persist-and-invalid-body-is-rejected",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 107,
+          "path": "e2e/specs/membership-calendar.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-008"
+        },
+        {
+          "caseId": "MEM-003",
+          "variation": "native-asset-metadata-persists-with-server-id",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 95,
+          "path": "e2e/specs/membership-calendar.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-003"
+        },
+        {
+          "caseId": "MEM-009",
+          "variation": "video-server-controls-asset-identity",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 121,
+          "path": "e2e/specs/membership-calendar.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-009"
+        },
+        {
+          "caseId": "MEM-010",
+          "variation": "video-partial-asset-patches-preserve-metadata",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 109,
+          "path": "e2e/specs/membership-calendar.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-010"
+        },
+        {
+          "caseId": "MEM-004",
+          "variation": "native-asset-metadata-persists-with-server-id",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 96,
+          "path": "e2e/specs/membership-calendar.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-004"
+        },
+        {
+          "caseId": "MEM-009",
+          "variation": "resource-server-controls-asset-identity",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 109,
+          "path": "e2e/specs/membership-calendar.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-009"
+        },
+        {
+          "caseId": "MEM-010",
+          "variation": "resource-partial-asset-patches-preserve-metadata",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 108,
+          "path": "e2e/specs/membership-calendar.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-010"
+        },
+        {
+          "caseId": "MEM-006",
+          "variation": "post-metadata-validation-boundaries",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 137,
+          "path": "e2e/specs/membership-calendar.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-006"
+        },
+        {
+          "caseId": "MEM-006",
+          "variation": "video-metadata-validation-boundaries",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 220,
+          "path": "e2e/specs/membership-calendar.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-006"
+        },
+        {
+          "caseId": "MEM-006",
+          "variation": "resource-metadata-validation-boundaries",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 217,
+          "path": "e2e/specs/membership-calendar.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-006"
+        },
+        {
+          "caseId": "MEM-011",
+          "variation": "api-deletion-removes-only-target-and-normalizes-feed",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 108,
+          "path": "e2e/specs/membership-calendar.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-011"
+        },
+        {
+          "caseId": "MEM-013",
+          "variation": "include-and-remove-draft-and-hidden-without-entitlement",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 224,
+          "path": "e2e/specs/membership-calendar.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-013"
+        },
+        {
+          "caseId": "MEM-016",
+          "variation": "newest-first-preserves-server-added-times-and-manual-order",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 115,
+          "path": "e2e/specs/membership-calendar.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-016"
+        },
+        {
+          "caseId": "CAL-001",
+          "variation": "provider-discovery-across-roles",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 234,
+          "path": "e2e/specs/membership-calendar.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-001"
+        },
+        {
+          "caseId": "CAL-005",
+          "variation": "forged-and-cross-boundary-oauth-state",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 177,
+          "path": "e2e/specs/membership-calendar.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-005"
+        },
+        {
+          "caseId": "CAL-008",
+          "variation": "icloud-connect-has-no-provider-flow",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 85,
+          "path": "e2e/specs/membership-calendar.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-008"
+        },
+        {
+          "caseId": "CAL-010",
+          "variation": "private-calendar-role-boundary",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 234,
+          "path": "e2e/specs/membership-calendar.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-010"
+        },
+        {
+          "caseId": "CAL-006",
+          "variation": "signed-state-cannot-authorize-callback-after-session-loss",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 82,
+          "path": "e2e/specs/membership-calendar.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-006"
+        },
+        {
+          "caseId": "CAL-009",
+          "variation": "list-and-delete-are-scoped-even-for-admin",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 431,
+          "path": "e2e/specs/membership-calendar.spec.ts",
+          "rerun": "npm run qa:local -- --case CAL-009"
+        },
+        {
+          "caseId": "MEM-014",
+          "variation": "duplicate-and-foreign-feed-entries-preserve-saved-order",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 182,
+          "path": "e2e/specs/membership-calendar.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-014"
+        },
+        {
+          "caseId": "MEM-017",
+          "variation": "wrong-product-type-and-foreign-content-path",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 104,
+          "path": "e2e/specs/membership-calendar.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-017"
+        },
+        {
+          "caseId": "MEM-018",
+          "variation": "membership-authoring-role-and-ownership-boundary",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 393,
+          "path": "e2e/specs/membership-calendar.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-018"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 374,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app-settings",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 373,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app-cart",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 374,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app-products-create",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 369,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app-products-edit-product",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 368,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app-products-edit-COURSE-product",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 369,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app-products-product",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 378,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app-products-product-landing-page",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 379,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app-products-product-preview",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 371,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app-customers",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 378,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app-customers-buyer",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 379,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app-sales",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 381,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app-analytics",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 381,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app-storefront",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 383,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app-admin",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 383,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app-admin-users",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 374,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app-admin-products",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 384,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app-admin-products-create",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 371,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app-admin-audit",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 377,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app-library",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 383,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app-library-all-products",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 378,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app-library-my-courses",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 387,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app-library-my-download-packages",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 391,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app-library-my-consultation",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 395,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app-library-my-wishlist",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 393,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-app-my-page-preview",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 449,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-onboarding",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 432,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "SEC-004",
+          "variation": "missing-header",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 97,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-004"
+        },
+        {
+          "caseId": "SEC-004",
+          "variation": "missing-cookie",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 100,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-004"
+        },
+        {
+          "caseId": "PROD-008",
+          "variation": "creator-download-draft",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1002,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-008"
+        },
+        {
+          "caseId": "PROD-008",
+          "variation": "creator-consultation-draft",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1055,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-008"
+        },
+        {
+          "caseId": "PROD-008",
+          "variation": "creator-membership-draft",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 992,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-008"
+        },
+        {
+          "caseId": "PROD-021",
+          "variation": "publish-saved-course",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1400,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-021"
+        },
+        {
+          "caseId": "ACCESS-004",
+          "variation": "course-and-download-masking-across-read-routes",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 1066,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case ACCESS-004"
+        },
+        {
+          "caseId": "ACCESS-002",
+          "variation": "repeat-race-and-revoked-state",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 497,
+          "observations": {
+            "race-statuses": "201,400"
+          },
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case ACCESS-002"
+        },
+        {
+          "caseId": "PAY-018",
+          "variation": "refund-scopes-purchase-grants",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 371,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case PAY-018"
+        },
+        {
+          "caseId": "CART-012",
+          "variation": "guest-to-user",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1505,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-012"
+        },
+        {
+          "caseId": "CART-012",
+          "variation": "signed-in-creator",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1629,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-012"
+        },
+        {
+          "caseId": "STORE-001",
+          "variation": "public-storefront-only-published-product-and-public-profile",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 145,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-001"
+        },
+        {
+          "caseId": "STORE-002",
+          "variation": "public-catalog-uses-configured-then-newest-order",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 499,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-002"
+        },
+        {
+          "caseId": "STORE-003",
+          "variation": "guest-featured-falls-back-after-hide-and-delete",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1502,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-003"
+        },
+        {
+          "caseId": "STORE-004",
+          "variation": "guest-empty-storefront-differs-from-unavailable",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 882,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-004"
+        },
+        {
+          "caseId": "STORE-003",
+          "variation": "user-featured-falls-back-after-hide-and-delete",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1738,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-003"
+        },
+        {
+          "caseId": "STORE-004",
+          "variation": "user-empty-storefront-differs-from-unavailable",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1511,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-004"
+        },
+        {
+          "caseId": "STORE-003",
+          "variation": "creator-featured-falls-back-after-hide-and-delete",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1716,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-003"
+        },
+        {
+          "caseId": "STORE-004",
+          "variation": "creator-empty-storefront-differs-from-unavailable",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1297,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-004"
+        },
+        {
+          "caseId": "STORE-003",
+          "variation": "admin-featured-falls-back-after-hide-and-delete",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1705,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-003"
+        },
+        {
+          "caseId": "STORE-004",
+          "variation": "admin-empty-storefront-differs-from-unavailable",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1384,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-004"
+        },
+        {
+          "caseId": "STORE-006",
+          "variation": "reading-builder-defaults-does-not-create-configuration",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 397,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-006"
+        },
+        {
+          "caseId": "STORE-014",
+          "variation": "storefront-config-is-creator-only-and-caller-scoped",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 806,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-014"
+        },
+        {
+          "caseId": "STORE-015",
+          "variation": "config-full-replacement-publishes-order-and-theme",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 150,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-015"
+        },
+        {
+          "caseId": "STORE-016",
+          "variation": "duplicate-and-foreign-order-do-not-change-config",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 234,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-016"
+        },
+        {
+          "caseId": "LAND-001",
+          "variation": "landing-defaults-do-not-persist-a-row",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 181,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-001"
+        },
+        {
+          "caseId": "LAND-004",
+          "variation": "course-description-limit-preserves-saved-value",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 99,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-004"
+        },
+        {
+          "caseId": "LAND-004",
+          "variation": "download-description-limit-preserves-saved-value",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 94,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-004"
+        },
+        {
+          "caseId": "LAND-004",
+          "variation": "consultation-description-limit-preserves-saved-value",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 95,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-004"
+        },
+        {
+          "caseId": "LAND-004",
+          "variation": "membership-description-limit-preserves-saved-value",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 94,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-004"
+        },
+        {
+          "caseId": "LAND-005",
+          "variation": "invalid-section-permutations-preserve-config",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 118,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-005"
+        },
+        {
+          "caseId": "LAND-006",
+          "variation": "public-config-follows-product-lifecycle",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 118,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-006"
+        },
+        {
+          "caseId": "LAND-007",
+          "variation": "landing-manager-role-and-owner-gates",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 416,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-007"
+        },
+        {
+          "caseId": "PAPI-001",
+          "variation": "creator-cannot-assign-foreign-owner",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 203,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-001"
+        },
+        {
+          "caseId": "PAPI-002",
+          "variation": "admin-creates-for-creator-and-audits",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 228,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-002"
+        },
+        {
+          "caseId": "PAPI-003",
+          "variation": "invalid-admin-owners-create-no-product",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 175,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-003"
+        },
+        {
+          "caseId": "PAPI-004",
+          "variation": "user-role-denial",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 168,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-004"
+        },
+        {
+          "caseId": "PAPI-005",
+          "variation": "unrelated-creator-ownership-denial",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 176,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-005"
+        },
+        {
+          "caseId": "PAPI-007",
+          "variation": "patch-keeps-path-identity-and-course-children",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 111,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-007"
+        },
+        {
+          "caseId": "PAPI-010",
+          "variation": "owner-full-list-filters-visibility-and-content",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 766,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-010"
+        },
+        {
+          "caseId": "PAPI-018",
+          "variation": "reject-unready-course-then-publish",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 118,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-018"
+        },
+        {
+          "caseId": "PAPI-019",
+          "variation": "reject-unready-course-then-publish",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 113,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-019"
+        },
+        {
+          "caseId": "PAPI-021",
+          "variation": "download-needs-confirmed-file-before-publication",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 133,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-021"
+        },
+        {
+          "caseId": "PAPI-022",
+          "variation": "zero-price",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 118,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-022"
+        },
+        {
+          "caseId": "PAPI-023",
+          "variation": "zero-duration",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 121,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-023"
+        },
+        {
+          "caseId": "PAPI-023",
+          "variation": "negative-duration",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 119,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-023"
+        },
+        {
+          "caseId": "PAPI-024",
+          "variation": "missing-meeting-method",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 122,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-024"
+        },
+        {
+          "caseId": "PAPI-025",
+          "variation": "other-without-location",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 118,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-025"
+        },
+        {
+          "caseId": "PAPI-026",
+          "variation": "no-enabled-range",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 117,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-026"
+        },
+        {
+          "caseId": "PAPI-027",
+          "variation": "overlapping-ranges",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 120,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAPI-027"
+        },
+        {
+          "caseId": "CONTENT-016",
+          "variation": "nested-path-substitution-leaves-other-course-unchanged",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 133,
+          "path": "e2e/specs/product-http.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-016"
+        },
+        {
+          "caseId": "QUIZ-004",
+          "variation": "rejects-invalid-definition-without-changing-saved-quiz",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 498,
+          "path": "e2e/specs/quiz-http.spec.ts",
+          "rerun": "npm run qa:local -- --case QUIZ-004"
+        },
+        {
+          "caseId": "QUIZ-005",
+          "variation": "validates-correctness-and-persists-valid-options",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 214,
+          "path": "e2e/specs/quiz-http.spec.ts",
+          "rerun": "npm run qa:local -- --case QUIZ-005"
+        },
+        {
+          "caseId": "QUIZ-006",
+          "variation": "validates-correctness-and-persists-valid-options",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 224,
+          "path": "e2e/specs/quiz-http.spec.ts",
+          "rerun": "npm run qa:local -- --case QUIZ-006"
+        },
+        {
+          "caseId": "QUIZ-007",
+          "variation": "validates-correctness-and-persists-valid-options",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 273,
+          "path": "e2e/specs/quiz-http.spec.ts",
+          "rerun": "npm run qa:local -- --case QUIZ-007"
+        },
+        {
+          "caseId": "QUIZ-008",
+          "variation": "learner-grant-cannot-author-and-owner-admin-can",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 382,
+          "path": "e2e/specs/quiz-http.spec.ts",
+          "rerun": "npm run qa:local -- --case QUIZ-008"
+        },
+        {
+          "caseId": "QUIZ-010",
+          "variation": "unenrolled-learners-cannot-play-or-submit",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 555,
+          "path": "e2e/specs/quiz-http.spec.ts",
+          "rerun": "npm run qa:local -- --case QUIZ-010"
+        },
+        {
+          "caseId": "QUIZ-011",
+          "variation": "single-and-true-false-score-correct-and-wrong-answers",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 319,
+          "path": "e2e/specs/quiz-http.spec.ts",
+          "rerun": "npm run qa:local -- --case QUIZ-011"
+        },
+        {
+          "caseId": "QUIZ-012",
+          "variation": "multi-choice-awards-points-only-for-the-correct-set",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 414,
+          "path": "e2e/specs/quiz-http.spec.ts",
+          "rerun": "npm run qa:local -- --case QUIZ-012"
+        },
+        {
+          "caseId": "QUIZ-013",
+          "variation": "omitted-answers-and-threshold-equality",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 223,
+          "path": "e2e/specs/quiz-http.spec.ts",
+          "rerun": "npm run qa:local -- --case QUIZ-013"
+        },
+        {
+          "caseId": "QUIZ-014",
+          "variation": "invalid-answer-associations-do-not-record-attempts",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 514,
+          "path": "e2e/specs/quiz-http.spec.ts",
+          "rerun": "npm run qa:local -- --case QUIZ-014"
+        },
+        {
+          "caseId": "QUIZ-009",
+          "variation": "learner-wire-and-persistence-contract",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 381,
+          "path": "e2e/specs/quiz-http.spec.ts",
+          "rerun": "npm run qa:local -- --case QUIZ-009"
+        },
+        {
+          "caseId": "QUIZ-015",
+          "variation": "learner-wire-and-persistence-contract",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 363,
+          "path": "e2e/specs/quiz-http.spec.ts",
+          "rerun": "npm run qa:local -- --case QUIZ-015"
+        },
+        {
+          "caseId": "QUIZ-017",
+          "variation": "learner-wire-and-persistence-contract",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 355,
+          "path": "e2e/specs/quiz-http.spec.ts",
+          "rerun": "npm run qa:local -- --case QUIZ-017"
+        },
+        {
+          "caseId": "F0",
+          "variation": "identity-and-course",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 498,
+          "path": "e2e/specs/runner.spec.ts",
+          "rerun": "npm run qa:local -- --fixture F0"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-products",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 385,
+          "path": "e2e/specs/runner.spec.ts",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "SEC-004",
+          "variation": "valid-and-mismatched-csrf",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 92,
+          "path": "e2e/specs/runner.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-004"
+        },
+        {
+          "caseId": "PROD-008",
+          "variation": "creator-course-draft",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 976,
+          "path": "e2e/specs/runner.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-008"
+        },
+        {
+          "caseId": "F2",
+          "variation": "consultation-round-trip",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 86,
+          "path": "e2e/specs/shared-fixtures.spec.ts",
+          "rerun": "npm run qa:local -- --fixture F2"
+        },
+        {
+          "caseId": "F2",
+          "variation": "membership-aggregate-and-publication-guard",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 121,
+          "path": "e2e/specs/shared-fixtures.spec.ts",
+          "rerun": "npm run qa:local -- --fixture F2"
+        },
+        {
+          "caseId": "F1",
+          "variation": "confirmed-download-and-authorized-bytes",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 211,
+          "path": "e2e/specs/storage-fixture.spec.ts",
+          "rerun": "npm run qa:local -- --fixture F1"
+        },
+        {
+          "caseId": "F1",
+          "variation": "raw-thumbnail-and-readback",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 95,
+          "path": "e2e/specs/storage-fixture.spec.ts",
+          "rerun": "npm run qa:local -- --fixture F1"
+        },
+        {
+          "caseId": "CART-001",
+          "variation": "public-summary-satisfies-cart-ingress",
+          "environment": "local-postgresql-http",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 181,
+          "failedStep": "Accept the Product summary as a Cart entry",
+          "issue": "QA-002",
+          "path": "e2e/specs/cart-enrollment.spec.ts",
+          "assertionLine": 33,
+          "rerun": "npm run qa:local -- --case CART-001 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "DISC-009",
+          "variation": "guest-match-and-pagination",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 788,
+          "failedStep": "Verify pagination metadata and Next on the first page",
+          "observations": {
+            "pagination-metadata": "[[20,1,1],[40,2,1],[43,3,1]]"
+          },
+          "issue": "BUG-013",
+          "path": "e2e/specs/pagination.spec.ts",
+          "assertionLine": 70,
+          "rerun": "npm run qa:local -- --case DISC-009"
+        },
+        {
+          "caseId": "DISC-009",
+          "variation": "user-match-and-pagination",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1173,
+          "failedStep": "Verify pagination metadata and Next on the first page",
+          "observations": {
+            "pagination-metadata": "[[20,1,1],[40,2,1],[43,3,1]]"
+          },
+          "issue": "BUG-013",
+          "path": "e2e/specs/pagination.spec.ts",
+          "assertionLine": 70,
+          "rerun": "npm run qa:local -- --case DISC-009"
+        },
+        {
+          "caseId": "DISC-009",
+          "variation": "creator-match-and-pagination",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1123,
+          "failedStep": "Verify pagination metadata and Next on the first page",
+          "observations": {
+            "pagination-metadata": "[[20,1,1],[40,2,1],[43,3,1]]"
+          },
+          "issue": "BUG-013",
+          "path": "e2e/specs/pagination.spec.ts",
+          "assertionLine": 70,
+          "rerun": "npm run qa:local -- --case DISC-009"
+        },
+        {
+          "caseId": "DISC-009",
+          "variation": "admin-match-and-pagination",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1095,
+          "failedStep": "Verify pagination metadata and Next on the first page",
+          "observations": {
+            "pagination-metadata": "[[20,1,1],[40,2,1],[43,3,1]]"
+          },
+          "issue": "BUG-013",
+          "path": "e2e/specs/pagination.spec.ts",
+          "assertionLine": 70,
+          "rerun": "npm run qa:local -- --case DISC-009"
+        },
+        {
+          "caseId": "AUTH-006",
+          "variation": "guest-bootstrap-invalidates-successful-verification",
+          "environment": "local-frontend-simulation",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 17,
+          "failedStep": "Assertion at line 42",
+          "issue": "QA-001",
+          "path": "e2e/specs/verification-transport.spec.ts",
+          "assertionLine": 42,
+          "rerun": "npm run qa:local -- --case AUTH-006"
+        },
+        {
+          "caseId": "AUTH-008",
+          "variation": "invalid-token-rejected-by-browser-and-api",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 530,
+          "path": "e2e/specs/auth-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-008"
+        },
+        {
+          "caseId": "AUTH-008",
+          "variation": "expired-token-rejected-by-browser-and-api",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 539,
+          "path": "e2e/specs/auth-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-008"
+        },
+        {
+          "caseId": "ACCESS-015",
+          "variation": "browser-reports-lookup-failure-and-retries-signed-delivery",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1403,
+          "path": "e2e/specs/download-access.spec.ts",
+          "rerun": "npm run qa:local -- --case ACCESS-015 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "JOURNEY-007",
+          "variation": "checkout-lost-response-retries-committed-order",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1417,
+          "path": "e2e/specs/environment-journeys.spec.ts",
+          "rerun": "npm run qa:local -- --case JOURNEY-007"
+        },
+        {
+          "caseId": "ACCESS-009",
+          "variation": "user-all-products-empty-loading-error-and-retry",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1302,
+          "path": "e2e/specs/library.spec.ts",
+          "rerun": "npm run qa:local -- --case ACCESS-009 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "ACCESS-009",
+          "variation": "user-my-courses-empty-loading-error-and-retry",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1276,
+          "path": "e2e/specs/library.spec.ts",
+          "rerun": "npm run qa:local -- --case ACCESS-009 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "ACCESS-009",
+          "variation": "user-my-download-packages-empty-loading-error-and-retry",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1382,
+          "path": "e2e/specs/library.spec.ts",
+          "rerun": "npm run qa:local -- --case ACCESS-009 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "ACCESS-009",
+          "variation": "user-my-consultation-empty-loading-error-and-retry",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1057,
+          "path": "e2e/specs/library.spec.ts",
+          "rerun": "npm run qa:local -- --case ACCESS-009 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "ACCESS-009",
+          "variation": "admin-all-products-empty-loading-error-and-retry",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1303,
+          "path": "e2e/specs/library.spec.ts",
+          "rerun": "npm run qa:local -- --case ACCESS-009 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "ACCESS-009",
+          "variation": "admin-my-courses-empty-loading-error-and-retry",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1284,
+          "path": "e2e/specs/library.spec.ts",
+          "rerun": "npm run qa:local -- --case ACCESS-009 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "ACCESS-009",
+          "variation": "admin-my-download-packages-empty-loading-error-and-retry",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1276,
+          "path": "e2e/specs/library.spec.ts",
+          "rerun": "npm run qa:local -- --case ACCESS-009 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "ACCESS-009",
+          "variation": "admin-my-consultation-empty-loading-error-and-retry",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1279,
+          "path": "e2e/specs/library.spec.ts",
+          "rerun": "npm run qa:local -- --case ACCESS-009 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "ACCESS-009",
+          "variation": "creator-all-products-empty-loading-error-and-retry",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1294,
+          "path": "e2e/specs/library.spec.ts",
+          "rerun": "npm run qa:local -- --case ACCESS-009 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "ACCESS-009",
+          "variation": "creator-my-courses-empty-loading-error-and-retry",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1277,
+          "path": "e2e/specs/library.spec.ts",
+          "rerun": "npm run qa:local -- --case ACCESS-009 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "ACCESS-009",
+          "variation": "creator-my-download-packages-empty-loading-error-and-retry",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1196,
+          "path": "e2e/specs/library.spec.ts",
+          "rerun": "npm run qa:local -- --case ACCESS-009 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "ACCESS-009",
+          "variation": "creator-my-consultation-empty-loading-error-and-retry",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1181,
+          "path": "e2e/specs/library.spec.ts",
+          "rerun": "npm run qa:local -- --case ACCESS-009 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "AUTH-014",
+          "variation": "transport-failure-clears-ui-until-server-session-reloads",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 864,
+          "path": "e2e/specs/logout.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-014"
+        },
+        {
+          "caseId": "AUTH-006",
+          "variation": "captured-verification-link-and-replay",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 915,
+          "path": "e2e/specs/pilot.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-006"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "1846ee1b9a60",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "batch": "B5",
+          "commerce": "disabled"
+        },
+        "commerce": "disabled",
+        "uiMode": "production",
+        "stages": {
+          "databaseMs": 1253,
+          "backendMs": 7095,
+          "frontendMs": 22899,
+          "setupMs": 24313,
+          "testsMs": 15317,
+          "cleanupMs": 786,
+          "wallMs": 40416
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "CART-006",
+          "variation": "user-free-cart-enrolls-all-without-payment",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1955,
+          "path": "e2e/specs/cart-enrollment.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-006 --commerce disabled"
+        },
+        {
+          "caseId": "CART-006",
+          "variation": "creator-free-cart-enrolls-all-without-payment",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1487,
+          "path": "e2e/specs/cart-enrollment.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-006 --commerce disabled"
+        },
+        {
+          "caseId": "CART-006",
+          "variation": "admin-free-cart-enrolls-all-without-payment",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1445,
+          "path": "e2e/specs/cart-enrollment.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-006 --commerce disabled"
+        },
+        {
+          "caseId": "CART-006",
+          "variation": "guest-to-user-free-cart-enrolls-all-without-payment",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1424,
+          "path": "e2e/specs/cart-enrollment.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-006 --commerce disabled"
+        },
+        {
+          "caseId": "CART-007",
+          "variation": "user-partial-enrollment-retains-cart-and-retry-reuses-grant",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1557,
+          "path": "e2e/specs/cart-enrollment.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-007 --commerce disabled"
+        },
+        {
+          "caseId": "CART-007",
+          "variation": "creator-partial-enrollment-retains-cart-and-retry-reuses-grant",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1495,
+          "path": "e2e/specs/cart-enrollment.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-007 --commerce disabled"
+        },
+        {
+          "caseId": "CART-007",
+          "variation": "admin-partial-enrollment-retains-cart-and-retry-reuses-grant",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1542,
+          "path": "e2e/specs/cart-enrollment.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-007 --commerce disabled"
+        },
+        {
+          "caseId": "CART-007",
+          "variation": "guest-to-user-partial-enrollment-retains-cart-and-retry-reuses-grant",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1515,
+          "path": "e2e/specs/cart-enrollment.spec.ts",
+          "rerun": "npm run qa:local -- --case CART-007 --commerce disabled"
+        },
+        {
+          "caseId": "PAY-001",
+          "variation": "disabled-commerce-rejects-without-order",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 300,
+          "path": "e2e/specs/commerce-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAY-001 --commerce disabled"
+        },
+        {
+          "caseId": "PAY-023",
+          "variation": "disabled-simulator-does-not-process-payment",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 243,
+          "path": "e2e/specs/commerce-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAY-023 --commerce disabled"
+        },
+        {
+          "caseId": "PAY-025",
+          "variation": "provider-none-cannot-start-paid-checkout",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 366,
+          "path": "e2e/specs/commerce-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAY-025 --commerce disabled"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "e6ad1c67c0e3",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "batch": "B5",
+          "commerce": "fake-pending"
+        },
+        "commerce": "fake-pending",
+        "uiMode": "production",
+        "stages": {
+          "databaseMs": 1239,
+          "backendMs": 6483,
+          "frontendMs": 22144,
+          "setupMs": 23525,
+          "testsMs": 15243,
+          "cleanupMs": 779,
+          "wallMs": 39548
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "PAY-016",
+          "variation": "pending-to-paid-grants-each-persisted-order-item",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 1005,
+          "path": "e2e/specs/commerce-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAY-016 --commerce fake-pending"
+        },
+        {
+          "caseId": "PAY-017",
+          "variation": "failed-pending-order-grants-no-access",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 330,
+          "path": "e2e/specs/commerce-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAY-017 --commerce fake-pending"
+        },
+        {
+          "caseId": "PAY-020",
+          "variation": "pending-denies-incompatible-outcome",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 612,
+          "path": "e2e/specs/commerce-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAY-020 --commerce fake-pending"
+        },
+        {
+          "caseId": "PAY-020",
+          "variation": "failed-denies-incompatible-outcome",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 772,
+          "path": "e2e/specs/commerce-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAY-020 --commerce fake-pending"
+        },
+        {
+          "caseId": "PAY-020",
+          "variation": "expired-denies-incompatible-outcome",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 828,
+          "path": "e2e/specs/commerce-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAY-020 --commerce fake-pending"
+        },
+        {
+          "caseId": "PAY-020",
+          "variation": "refunded-denies-incompatible-outcome",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 765,
+          "path": "e2e/specs/commerce-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAY-020 --commerce fake-pending"
+        },
+        {
+          "caseId": "PAY-021",
+          "variation": "read-expires-original-pending-order",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 531,
+          "path": "e2e/specs/commerce-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAY-021 --commerce fake-pending"
+        },
+        {
+          "caseId": "PAY-021",
+          "variation": "idempotent-replay-expires-original-pending-order",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 500,
+          "path": "e2e/specs/commerce-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAY-021 --commerce fake-pending"
+        },
+        {
+          "caseId": "PAY-022",
+          "variation": "scheduled-expiry-changes-only-overdue-pending-orders",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 8305,
+          "path": "e2e/specs/commerce-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAY-022 --commerce fake-pending"
+        },
+        {
+          "caseId": "PAY-023",
+          "variation": "enabled-simulator-requires-admin-and-valid-outcome",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 407,
+          "path": "e2e/specs/commerce-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAY-023 --commerce fake-pending"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "1b839319466d",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "batch": "B5",
+          "commerce": "fake-without-simulator"
+        },
+        "commerce": "fake-without-simulator",
+        "uiMode": "production",
+        "stages": {
+          "databaseMs": 1181,
+          "backendMs": 6483,
+          "frontendMs": 22852,
+          "setupMs": 24173,
+          "testsMs": 2042,
+          "cleanupMs": 782,
+          "wallMs": 26998
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "PAY-024",
+          "variation": "fake-provider-checkout-is-available-without-simulation-route",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 841,
+          "path": "e2e/specs/commerce-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAY-024 --commerce fake-without-simulator"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "e799084acef5",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "batch": "B7",
+          "commerce": "fake-pending"
+        },
+        "commerce": "fake-pending",
+        "uiMode": "production",
+        "stages": {
+          "databaseMs": 1383,
+          "backendMs": 7094,
+          "frontendMs": 22265,
+          "setupMs": 23778,
+          "testsMs": 29297,
+          "cleanupMs": 778,
+          "wallMs": 53854
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "SALES-001",
+          "variation": "four-periods-match-persisted-utc-events-and-summary",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1053,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case SALES-001 --commerce fake-pending"
+        },
+        {
+          "caseId": "SALES-002",
+          "variation": "ledger-paginates-and-refinements-keep-summary-independent",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 989,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case SALES-002 --commerce fake-pending"
+        },
+        {
+          "caseId": "SALES-003",
+          "variation": "expired-and-overdue-orders-are-omitted-with-live-pending-control",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 916,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case SALES-003 --commerce fake-pending"
+        },
+        {
+          "caseId": "SALES-004",
+          "variation": "ledger-sort-controls-match-persisted-values-and-ties",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1255,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case SALES-004 --commerce fake-pending"
+        },
+        {
+          "caseId": "SALES-005",
+          "variation": "drawer-selection-reload-close-and-history-preserve-query",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1050,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case SALES-005 --commerce fake-pending"
+        },
+        {
+          "caseId": "SALES-006",
+          "variation": "paid-refunded-and-failed-drawers-show-authoritative-item-access",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1007,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case SALES-006 --commerce fake-pending"
+        },
+        {
+          "caseId": "CUSTOM-001",
+          "variation": "customer-list-includes-real-relationships-only",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 748,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CUSTOM-001 --commerce fake-pending"
+        },
+        {
+          "caseId": "CUSTOM-003",
+          "variation": "unsupported-member-filters-are-empty-on-real-data",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 843,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CUSTOM-003 --commerce fake-pending"
+        },
+        {
+          "caseId": "CUSTOM-005",
+          "variation": "customer-detail-reconciles-spend-orders-access-and-identity",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 724,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CUSTOM-005 --commerce fake-pending"
+        },
+        {
+          "caseId": "CUSTOM-006",
+          "variation": "detail-tabs-are-read-only-and-reload-overview",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1007,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CUSTOM-006 --commerce fake-pending"
+        },
+        {
+          "caseId": "CUSTOM-007",
+          "variation": "multi-item-purchases-and-failed-history-render-snapshots",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 660,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CUSTOM-007 --commerce fake-pending"
+        },
+        {
+          "caseId": "CUSTOM-008",
+          "variation": "access-tab-maps-purchase-free-manual-and-revoked-grants",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 797,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CUSTOM-008 --commerce fake-pending"
+        },
+        {
+          "caseId": "ANALYTICS-001",
+          "variation": "real-period-data-and-revenue-orders-toggle",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 828,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case ANALYTICS-001 --commerce fake-pending"
+        },
+        {
+          "caseId": "ANALYTICS-002",
+          "variation": "database-events-reconcile-every-bucket-and-series",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1380,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case ANALYTICS-002 --commerce fake-pending"
+        },
+        {
+          "caseId": "ANALYTICS-003",
+          "variation": "lifetime-customers-and-current-growth-match-real-history",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 669,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case ANALYTICS-003 --commerce fake-pending"
+        },
+        {
+          "caseId": "ANALYTICS-004",
+          "variation": "ranking-sums-item-revenue-and-excludes-refunds",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 679,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case ANALYTICS-004 --commerce fake-pending"
+        },
+        {
+          "caseId": "ANALYTICS-005",
+          "variation": "payment-health-denominator-and-failed-events-match-orders",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 683,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case ANALYTICS-005 --commerce fake-pending"
+        },
+        {
+          "caseId": "ANALYTICS-006",
+          "variation": "memberships-remain-unavailable-with-real-commerce",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 668,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case ANALYTICS-006 --commerce fake-pending"
+        },
+        {
+          "caseId": "SALES-009",
+          "variation": "late-order-detail-cannot-replace-the-selected-drawer",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1891,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case SALES-009 --commerce fake-pending"
+        },
+        {
+          "caseId": "CUSTOM-010",
+          "variation": "late-customer-detail-cannot-replace-the-requested-profile",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 982,
+          "path": "e2e/specs/reporting-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case CUSTOM-010 --commerce fake-pending"
+        }
+      ]
+    }
+  ]
+}

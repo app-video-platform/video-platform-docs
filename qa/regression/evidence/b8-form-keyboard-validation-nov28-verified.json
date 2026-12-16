@@ -1,0 +1,77 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "7ba463008eb9",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "UX-016"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1452,
+          "backendMs": 9549,
+          "frontendMs": 27112,
+          "setupMs": 28722,
+          "testsMs": 4905,
+          "cleanupMs": 799,
+          "wallMs": 34427
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "UX-016",
+          "variation": "user-sign-in-keyboard-errors-and-correction",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 829,
+          "path": "e2e/specs/form-accessibility.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-016"
+        },
+        {
+          "caseId": "UX-016",
+          "variation": "creator-sign-in-keyboard-errors-and-correction",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 635,
+          "path": "e2e/specs/form-accessibility.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-016"
+        },
+        {
+          "caseId": "UX-016",
+          "variation": "admin-sign-in-keyboard-errors-and-correction",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 623,
+          "path": "e2e/specs/form-accessibility.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-016"
+        },
+        {
+          "caseId": "UX-016",
+          "variation": "guest-signup-confirmation-error-and-keyboard-correction",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 711,
+          "path": "e2e/specs/form-accessibility.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-016"
+        }
+      ]
+    }
+  ]
+}

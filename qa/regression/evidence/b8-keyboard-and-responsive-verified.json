@@ -1,0 +1,445 @@
+{
+  "note": "Real Chromium and migrated PostgreSQL. Viewport emulation is distinct from native zoom or screen reader execution.",
+  "runs": [
+    {
+      "run": {
+        "runId": "25ce541c1000",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "UX-006"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1493,
+          "backendMs": 9521,
+          "frontendMs": 28394,
+          "setupMs": 30146,
+          "testsMs": 4765,
+          "cleanupMs": 798,
+          "wallMs": 35710
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "UX-006",
+          "variation": "marketplace-account-cart-and-wishlist-keyboard-dismissal",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1213,
+          "path": "e2e/specs/keyboard-management.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-006"
+        },
+        {
+          "caseId": "UX-006",
+          "variation": "creator-published-product-overflow-keyboard-dismissal",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1099,
+          "path": "e2e/specs/keyboard-management.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-006"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "12a67493dbcd",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "UX-001"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1536,
+          "backendMs": 8947,
+          "frontendMs": 27673,
+          "setupMs": 29414,
+          "testsMs": 6382,
+          "cleanupMs": 801,
+          "wallMs": 36599
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "UX-001",
+          "variation": "creator-sidebar-retains-context-across-routes-and-resets-on-products-reload",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 4152,
+          "path": "e2e/specs/responsive-builders.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-001"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "2dbce9dc176d",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "UX-009"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1401,
+          "backendMs": 7942,
+          "frontendMs": 27131,
+          "setupMs": 28723,
+          "testsMs": 6680,
+          "cleanupMs": 802,
+          "wallMs": 36206
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "UX-009",
+          "variation": "creator-product-row-filters-and-actions-at-375px",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1440,
+          "path": "e2e/specs/keyboard-management.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-009"
+        },
+        {
+          "caseId": "UX-009",
+          "variation": "creator-product-row-filters-and-actions-at-768px",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1024,
+          "path": "e2e/specs/keyboard-management.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-009"
+        },
+        {
+          "caseId": "UX-009",
+          "variation": "creator-product-row-filters-and-actions-at-1024px",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1004,
+          "path": "e2e/specs/keyboard-management.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-009"
+        },
+        {
+          "caseId": "UX-009",
+          "variation": "creator-product-row-filters-and-actions-at-1440px",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1002,
+          "path": "e2e/specs/keyboard-management.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-009"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "c86e9c59daf9",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "UX-010"
+        },
+        "commerce": "fake-auto-success",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1470,
+          "backendMs": 7903,
+          "frontendMs": 26778,
+          "setupMs": 28410,
+          "testsMs": 4700,
+          "cleanupMs": 798,
+          "wallMs": 33909
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "UX-010",
+          "variation": "customer-card-and-detail-preserve-purchase-and-access-across-widths",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2293,
+          "path": "e2e/specs/responsive-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-010"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "c964f772618f",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "UX-011"
+        },
+        "commerce": "fake-auto-success",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1440,
+          "backendMs": 7528,
+          "frontendMs": 26679,
+          "setupMs": 28330,
+          "testsMs": 4379,
+          "cleanupMs": 797,
+          "wallMs": 33506
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "UX-011",
+          "variation": "sales-filters-persist-through-resize-and-keep-keyboard-order-detail",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2139,
+          "path": "e2e/specs/responsive-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-011"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "2decad35f00a",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "UX-012"
+        },
+        "commerce": "fake-auto-success",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1390,
+          "backendMs": 8547,
+          "frontendMs": 28161,
+          "setupMs": 29708,
+          "testsMs": 5730,
+          "cleanupMs": 823,
+          "wallMs": 36262
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "UX-012",
+          "variation": "dashboard-and-analytics-keep-visible-metrics-and-text-insights-across-widths",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3381,
+          "path": "e2e/specs/responsive-reporting.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-012"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "c8a429fc395d",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "UX-013"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1461,
+          "backendMs": 7538,
+          "frontendMs": 26756,
+          "setupMs": 28417,
+          "testsMs": 5715,
+          "cleanupMs": 797,
+          "wallMs": 34930
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "UX-013",
+          "variation": "storefront-customization-moves-to-drawer-and-saves-across-640px",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1926,
+          "path": "e2e/specs/responsive-builders.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-013"
+        },
+        {
+          "caseId": "UX-013",
+          "variation": "product-landing-controls-move-to-drawer-and-save-at-768px",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1531,
+          "path": "e2e/specs/responsive-builders.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-013"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "9dab27843962",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "UX-007"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 2034,
+          "backendMs": 10971,
+          "frontendMs": 30773,
+          "setupMs": 33063,
+          "testsMs": 5874,
+          "cleanupMs": 796,
+          "wallMs": 39734
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "UX-007",
+          "variation": "user-settings-tabs-select-by-enter-and-expose-current-keyboard-semantics",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1067,
+          "path": "e2e/specs/keyboard-management.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-007"
+        },
+        {
+          "caseId": "UX-007",
+          "variation": "creator-settings-tabs-select-by-enter-and-expose-current-keyboard-semantics",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 870,
+          "path": "e2e/specs/keyboard-management.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-007"
+        },
+        {
+          "caseId": "UX-007",
+          "variation": "admin-settings-tabs-select-by-enter-and-expose-current-keyboard-semantics",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 877,
+          "path": "e2e/specs/keyboard-management.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-007"
+        },
+        {
+          "caseId": "UX-007",
+          "variation": "course-workspace-tabs-activate-and-link-to-the-current-panel",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1160,
+          "path": "e2e/specs/keyboard-management.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-007"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "run": {
+    "runId": "e2ecbd25a895",
+    "revisions": {
+      "frontend": {
+        "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+        "dirty": true
+      },
+      "backend": {
+        "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+        "dirty": true
+      }
+    },
+    "database": "native-postgresql-17",
+    "selection": {
+      "fixture": "F0",
+      "manual": true
+    },
+    "commerce": "disabled",
+    "roleSwitch": "disabled",
+    "uiMode": "production",
+    "frontendStarted": true,
+    "stages": {
+      "databaseMs": 1464,
+      "backendMs": 8340,
+      "frontendMs": 27318,
+      "setupMs": 28946,
+      "testsMs": 2704,
+      "cleanupMs": 798,
+      "wallMs": 191982
+    },
+    "suiteStarted": true,
+    "expectedFailureProof": false,
+    "exitCode": 0
+  },
+  "fixtureResults": [
+    {
+      "caseId": "F0",
+      "variation": "identity-and-course",
+      "environment": "local-postgresql-http",
+      "outcome": "PASS",
+      "durationMs": 1055,
+      "path": "e2e/specs/runner.spec.ts",
+      "rerun": "npm run qa:local -- --fixture F0"
+    }
+  ],
+  "observations": [
+    {
+      "caseId": "UX-015",
+      "route": "/auth/login",
+      "zoomPercent": 200,
+      "cssViewportWidth": 720,
+      "horizontalDocumentOverflow": 0,
+      "focusedControl": "Password",
+      "focusIndicator": "visible",
+      "outcome": "PASS"
+    },
+    {
+      "caseId": "UX-015",
+      "route": "/app/library/my-courses",
+      "zoomPercent": 200,
+      "cssViewportWidth": 720,
+      "horizontalDocumentOverflow": 0,
+      "focusedControl": "Courses",
+      "focusIndicator": "visible",
+      "outcome": "PASS"
+    }
+  ],
+  "cleanup": {
+    "privateAccessFileRemoved": true,
+    "ownedListenersClosed": true,
+    "temporaryScreenshotsRemoved": true
+  }
+}

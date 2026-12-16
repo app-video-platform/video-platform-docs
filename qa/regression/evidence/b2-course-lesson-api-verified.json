@@ -1,0 +1,134 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "34be7643ec66",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "CONTENT-010",
+          "http-only": true
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": false,
+        "stages": {
+          "databaseMs": 1411,
+          "frontendMs": 0,
+          "backendMs": 7328,
+          "setupMs": 8905,
+          "testsMs": 2777,
+          "cleanupMs": 807,
+          "wallMs": 12490
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "CONTENT-010",
+          "variation": "owner-lesson-type-changes-clear-incompatible-fields-but-retain-quiz",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 743,
+          "path": "e2e/specs/course-lesson-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-010 --http-only"
+        },
+        {
+          "caseId": "CONTENT-010",
+          "variation": "admin-lesson-type-changes-clear-incompatible-fields-but-retain-quiz",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 398,
+          "path": "e2e/specs/course-lesson-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-010 --http-only"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "0f5614998a66",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "CONTENT-011",
+          "http-only": true
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": false,
+        "stages": {
+          "databaseMs": 1446,
+          "frontendMs": 0,
+          "backendMs": 7098,
+          "setupMs": 8735,
+          "testsMs": 3396,
+          "cleanupMs": 834,
+          "wallMs": 12968
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "CONTENT-011",
+          "variation": "owner-article-title-only-preserves-content-but-explicit-type-clears-it",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 793,
+          "path": "e2e/specs/course-lesson-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-011 --http-only"
+        },
+        {
+          "caseId": "CONTENT-011",
+          "variation": "owner-video-title-only-preserves-content-but-explicit-type-clears-it",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 370,
+          "path": "e2e/specs/course-lesson-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-011 --http-only"
+        },
+        {
+          "caseId": "CONTENT-011",
+          "variation": "admin-article-title-only-preserves-content-but-explicit-type-clears-it",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 302,
+          "path": "e2e/specs/course-lesson-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-011 --http-only"
+        },
+        {
+          "caseId": "CONTENT-011",
+          "variation": "admin-video-title-only-preserves-content-but-explicit-type-clears-it",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 283,
+          "path": "e2e/specs/course-lesson-contracts.spec.ts",
+          "rerun": "npm run qa:local -- --case CONTENT-011 --http-only"
+        }
+      ]
+    }
+  ]
+}

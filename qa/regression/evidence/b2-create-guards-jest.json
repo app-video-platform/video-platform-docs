@@ -1,0 +1,53 @@
+{
+  "tool": "Jest",
+  "results": [
+    {
+      "path": "src/domains/app/features/product-form/editors/create-product-step-one/create-product-step-one.test.tsx",
+      "name": "<CreateProductStepOne /> renders title input, type selector, and a disabled Continue button when name/type are empty",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/editors/create-product-step-one/create-product-step-one.test.tsx",
+      "name": "<CreateProductStepOne /> calls setField when typing into Title and when selecting a type; Continue becomes enabled when both exist",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/editors/create-product-step-one/create-product-step-one.test.tsx",
+      "name": "<CreateProductStepOne /> clicking Continue sets loading state and dispatches createProduct, then sets fields and rest-of-form",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/editors/create-product-step-one/create-product-step-one.test.tsx",
+      "name": "<CreateProductStepOne /> creates Membership without initializing sections",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/editors/create-product-step-one/create-product-step-one.test.tsx",
+      "name": "<CreateProductStepOne /> shows an inline error and preserves the create step when creation fails",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/editors/create-product-step-one/create-product-step-one.test.tsx",
+      "name": "<CreateProductStepOne /> does NOT call createProduct if name is empty",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/editors/create-product-step-one/create-product-step-one.test.tsx",
+      "name": "<CreateProductStepOne /> blocks a controlled missing-type state even when its name is populated",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/editors/create-product-step-one/create-product-step-one.test.tsx",
+      "name": "<CreateProductStepOne /> blocks button and keyboard duplicates while the initial create is pending",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    }
+  ]
+}

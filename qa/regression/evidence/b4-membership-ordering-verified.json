@@ -1,0 +1,157 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "9e7d25e6745e",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "MEM-015"
+        },
+        "commerce": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1044,
+          "backendMs": 5501,
+          "frontendMs": 18147,
+          "setupMs": 19309,
+          "testsMs": 25181,
+          "cleanupMs": 773,
+          "wallMs": 45263
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "MEM-015",
+          "variation": "owner-draft-mixed-manual-feed-reorders-and-new-native-content-prepends",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 6155,
+          "path": "e2e/specs/membership-ordering.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-015"
+        },
+        {
+          "caseId": "MEM-015",
+          "variation": "owner-hidden-mixed-manual-feed-reorders-and-new-native-content-prepends",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 5911,
+          "path": "e2e/specs/membership-ordering.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-015"
+        },
+        {
+          "caseId": "MEM-015",
+          "variation": "admin-draft-mixed-manual-feed-reorders-and-new-native-content-prepends",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 5905,
+          "path": "e2e/specs/membership-ordering.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-015"
+        },
+        {
+          "caseId": "MEM-015",
+          "variation": "admin-hidden-mixed-manual-feed-reorders-and-new-native-content-prepends",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 5813,
+          "path": "e2e/specs/membership-ordering.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-015"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "9e457d203267",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "MEM-016"
+        },
+        "commerce": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1042,
+          "backendMs": 5503,
+          "frontendMs": 18888,
+          "setupMs": 20061,
+          "testsMs": 16297,
+          "cleanupMs": 776,
+          "wallMs": 37135
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "MEM-016",
+          "variation": "newest-first-preserves-server-added-times-and-manual-order",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 319,
+          "path": "e2e/specs/membership-calendar.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-016"
+        },
+        {
+          "caseId": "MEM-016",
+          "variation": "owner-draft-newest-first-uses-membership-added-time-and-manual-transition",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3672,
+          "path": "e2e/specs/membership-ordering.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-016"
+        },
+        {
+          "caseId": "MEM-016",
+          "variation": "owner-hidden-newest-first-uses-membership-added-time-and-manual-transition",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3628,
+          "path": "e2e/specs/membership-ordering.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-016"
+        },
+        {
+          "caseId": "MEM-016",
+          "variation": "admin-draft-newest-first-uses-membership-added-time-and-manual-transition",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3629,
+          "path": "e2e/specs/membership-ordering.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-016"
+        },
+        {
+          "caseId": "MEM-016",
+          "variation": "admin-hidden-newest-first-uses-membership-added-time-and-manual-transition",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3588,
+          "path": "e2e/specs/membership-ordering.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-016"
+        }
+      ]
+    }
+  ]
+}

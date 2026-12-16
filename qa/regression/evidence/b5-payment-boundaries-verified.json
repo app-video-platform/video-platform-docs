@@ -1,0 +1,233 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "b29a80dda745",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "PAY-024"
+        },
+        "commerce": "fake-without-simulator",
+        "uiMode": "production",
+        "stages": {
+          "databaseMs": 1145,
+          "backendMs": 5471,
+          "frontendMs": 19181,
+          "setupMs": 20452,
+          "testsMs": 1916,
+          "cleanupMs": 780,
+          "wallMs": 23149
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "PAY-024",
+          "variation": "fake-provider-checkout-is-available-without-simulation-route",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 743,
+          "path": "e2e/specs/commerce-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAY-024 --commerce fake-without-simulator"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "9d3284682549",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "PAY-021"
+        },
+        "commerce": "fake-pending",
+        "uiMode": "production",
+        "stages": {
+          "databaseMs": 1119,
+          "backendMs": 6077,
+          "frontendMs": 19544,
+          "setupMs": 20790,
+          "testsMs": 2166,
+          "cleanupMs": 776,
+          "wallMs": 23732
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "PAY-021",
+          "variation": "read-expires-original-pending-order",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 696,
+          "path": "e2e/specs/commerce-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAY-021 --commerce fake-pending"
+        },
+        {
+          "caseId": "PAY-021",
+          "variation": "idempotent-replay-expires-original-pending-order",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 495,
+          "path": "e2e/specs/commerce-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAY-021 --commerce fake-pending"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "d9c595a16745",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "PAY-022"
+        },
+        "commerce": "fake-pending",
+        "uiMode": "production",
+        "stages": {
+          "databaseMs": 1069,
+          "backendMs": 7281,
+          "frontendMs": 19503,
+          "setupMs": 20693,
+          "testsMs": 7662,
+          "cleanupMs": 779,
+          "wallMs": 29135
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "PAY-022",
+          "variation": "scheduled-expiry-changes-only-overdue-pending-orders",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 6508,
+          "path": "e2e/specs/commerce-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAY-022 --commerce fake-pending"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "006e2cdd9926",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "PAY-016"
+        },
+        "commerce": "fake-pending",
+        "uiMode": "production",
+        "stages": {
+          "databaseMs": 1096,
+          "backendMs": 5876,
+          "frontendMs": 20044,
+          "setupMs": 21270,
+          "testsMs": 1902,
+          "cleanupMs": 777,
+          "wallMs": 23950
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "PAY-016",
+          "variation": "pending-to-paid-grants-each-persisted-order-item",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 895,
+          "path": "e2e/specs/commerce-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAY-016 --commerce fake-pending"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "470f1b9e73b7",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "PAY-019"
+        },
+        "commerce": "fake-auto-success",
+        "uiMode": "production",
+        "stages": {
+          "databaseMs": 1129,
+          "backendMs": 5876,
+          "frontendMs": 19416,
+          "setupMs": 20667,
+          "testsMs": 2130,
+          "cleanupMs": 774,
+          "wallMs": 23572
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "PAY-019",
+          "variation": "repeated-paid-and-refunded-events-preserve-the-original-grant",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 1154,
+          "path": "e2e/specs/commerce-http.spec.ts",
+          "rerun": "npm run qa:local -- --case PAY-019 --commerce fake-auto-success"
+        }
+      ]
+    }
+  ]
+}

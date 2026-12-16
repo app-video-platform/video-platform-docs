@@ -1,0 +1,23 @@
+{
+  "tool": "Maven Surefire",
+  "results": [
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/security/JwtAuthenticationFilterTest.java",
+      "name": "jwtCookieSetsUuidPrincipalAndRoleAuthorities",
+      "environment": "local-backend-filter",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/security/JwtAuthenticationFilterTest.java",
+      "name": "rejectsUnusableAccessCookieBeforePrivateRead(String)[1]",
+      "environment": "local-backend-filter",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/service/security/JwtAuthenticationFilterTest.java",
+      "name": "rejectsUnusableAccessCookieBeforePrivateRead(String)[2]",
+      "environment": "local-backend-filter",
+      "outcome": "passed"
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "f7a4f84005cb",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "LOCAL-004"
+        },
+        "commerce": "fake-auto-success",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 2029,
+          "backendMs": 11801,
+          "frontendMs": 32554,
+          "setupMs": 34835,
+          "testsMs": 4101,
+          "cleanupMs": 803,
+          "wallMs": 39741
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "LOCAL-004",
+          "variation": "dashboard-fixture-values-disappear-on-real-server-without-persistence",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 2056,
+          "path": "e2e/specs/reporting-local-fixtures.spec.ts",
+          "rerun": "npm run qa:local -- --case LOCAL-004"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "ab97ba8834f6",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "LOCAL-005"
+        },
+        "commerce": "fake-auto-success",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1455,
+          "backendMs": 7941,
+          "frontendMs": 27281,
+          "setupMs": 28897,
+          "testsMs": 3847,
+          "cleanupMs": 805,
+          "wallMs": 33551
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "LOCAL-005",
+          "variation": "customers-fixture-values-disappear-on-real-server-without-persistence",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1826,
+          "path": "e2e/specs/reporting-local-fixtures.spec.ts",
+          "rerun": "npm run qa:local -- --case LOCAL-005"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "fa710136804f",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "LOCAL-006"
+        },
+        "commerce": "fake-auto-success",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1418,
+          "backendMs": 7537,
+          "frontendMs": 29281,
+          "setupMs": 30853,
+          "testsMs": 3934,
+          "cleanupMs": 799,
+          "wallMs": 35588
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "LOCAL-006",
+          "variation": "sales-fixture-values-disappear-on-real-server-without-persistence",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1862,
+          "path": "e2e/specs/reporting-local-fixtures.spec.ts",
+          "rerun": "npm run qa:local -- --case LOCAL-006"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "1788c48a191e",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "LOCAL-007"
+        },
+        "commerce": "fake-auto-success",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1492,
+          "backendMs": 11594,
+          "frontendMs": 31481,
+          "setupMs": 33139,
+          "testsMs": 3860,
+          "cleanupMs": 807,
+          "wallMs": 37808
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "LOCAL-007",
+          "variation": "analytics-fixture-values-disappear-on-real-server-without-persistence",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1914,
+          "path": "e2e/specs/reporting-local-fixtures.spec.ts",
+          "rerun": "npm run qa:local -- --case LOCAL-007"
+        }
+      ]
+    }
+  ]
+}

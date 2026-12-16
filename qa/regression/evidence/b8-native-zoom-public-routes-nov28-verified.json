@@ -1,0 +1,113 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "4387d0fe40b9",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "UX-015"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1441,
+          "backendMs": 7729,
+          "frontendMs": 26292,
+          "setupMs": 27896,
+          "testsMs": 54288,
+          "cleanupMs": 951,
+          "wallMs": 83137
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "UX-015",
+          "variation": "guest-responsive-primary-controls-across-public-route-families",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 5498,
+          "path": "e2e/specs/route-reflow.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-015"
+        },
+        {
+          "caseId": "UX-015",
+          "variation": "guest-primary-controls-and-navigation-at-native-200-percent-zoom",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 9771,
+          "path": "e2e/specs/route-reflow.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-015"
+        },
+        {
+          "caseId": "UX-015",
+          "variation": "user-responsive-primary-controls-across-public-route-families",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 7939,
+          "path": "e2e/specs/route-reflow.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-015"
+        },
+        {
+          "caseId": "UX-015",
+          "variation": "user-primary-controls-and-navigation-at-native-200-percent-zoom",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 5695,
+          "path": "e2e/specs/route-reflow.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-015"
+        },
+        {
+          "caseId": "UX-015",
+          "variation": "creator-responsive-primary-controls-across-public-route-families",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 7070,
+          "path": "e2e/specs/route-reflow.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-015"
+        },
+        {
+          "caseId": "UX-015",
+          "variation": "creator-primary-controls-and-navigation-at-native-200-percent-zoom",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 4550,
+          "path": "e2e/specs/route-reflow.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-015"
+        },
+        {
+          "caseId": "UX-015",
+          "variation": "admin-responsive-primary-controls-across-public-route-families",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 6572,
+          "path": "e2e/specs/route-reflow.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-015"
+        },
+        {
+          "caseId": "UX-015",
+          "variation": "admin-primary-controls-and-navigation-at-native-200-percent-zoom",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 5008,
+          "path": "e2e/specs/route-reflow.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-015"
+        }
+      ]
+    }
+  ]
+}

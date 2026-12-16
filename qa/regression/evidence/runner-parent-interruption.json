@@ -1,0 +1,35 @@
+{
+  "command": "node e2e/run.mjs --batch B7; SIGTERM after disposable backend readiness",
+  "environment": "local-runner-process-control",
+  "exitCode": 130,
+  "observedPasses": 1,
+  "temporaryDirectoryRemoved": true,
+  "run": {
+    "runId": "77df5949bb74",
+    "revisions": {
+      "frontend": {
+        "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+        "dirty": true
+      },
+      "backend": {
+        "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+        "dirty": true
+      }
+    },
+    "database": "native-postgresql-17",
+    "selection": {
+      "batch": "B7",
+      "commerce": "fake-auto-success"
+    },
+    "commerce": "fake-auto-success",
+    "uiMode": "production",
+    "stages": {
+      "databaseMs": 1468,
+      "cleanupMs": 790,
+      "wallMs": 10452
+    },
+    "suiteStarted": false,
+    "expectedFailureProof": false,
+    "exitCode": 130
+  }
+}

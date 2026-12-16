@@ -1,0 +1,59 @@
+{
+  "tool": "Jest",
+  "results": [
+    {
+      "path": "src/core/api/services/utils/query-string.test.ts",
+      "name": "buildQueryString omits unset refinements without dropping the first page",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/utils/query-string.test.ts",
+      "name": "buildQueryString round-trips literal search without introducing query parameters",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/utils/query-string.test.ts",
+      "name": "buildQueryString returns no filters when every refinement is cleared",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/sales/sales-api.test.ts",
+      "name": "sales-api constructs the creator sales summary request",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/sales/sales-api.test.ts",
+      "name": "sales-api constructs the creator orders page request from a typed query",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/sales/sales-api.test.ts",
+      "name": "sales-api constructs the creator order detail request",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/analytics/analytics-api.test.ts",
+      "name": "analytics-api constructs the creator analytics overview request",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/customers/customers-api.test.ts",
+      "name": "customers-api constructs the creator customers page request from a typed query",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/customers/customers-api.test.ts",
+      "name": "customers-api constructs the creator customer detail request",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    }
+  ]
+}

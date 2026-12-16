@@ -1,0 +1,77 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "b880f8f8dd98",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "MKT-017"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1475,
+          "backendMs": 8747,
+          "frontendMs": 28011,
+          "setupMs": 29662,
+          "testsMs": 51805,
+          "cleanupMs": 799,
+          "wallMs": 82267
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "MKT-017",
+          "variation": "guest-home-card-hover-and-focus-survive-scroll-and-revisit",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 12210,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-017"
+        },
+        {
+          "caseId": "MKT-017",
+          "variation": "user-home-card-hover-and-focus-survive-scroll-and-revisit",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 12689,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-017"
+        },
+        {
+          "caseId": "MKT-017",
+          "variation": "creator-home-card-hover-and-focus-survive-scroll-and-revisit",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 12439,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-017"
+        },
+        {
+          "caseId": "MKT-017",
+          "variation": "admin-home-card-hover-and-focus-survive-scroll-and-revisit",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 12439,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-017"
+        }
+      ]
+    }
+  ]
+}

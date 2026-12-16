@@ -1,0 +1,333 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "d1d6deb5983f",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "DISC-005"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1416,
+          "backendMs": 8137,
+          "frontendMs": 27590,
+          "setupMs": 29161,
+          "testsMs": 10148,
+          "cleanupMs": 797,
+          "wallMs": 40107
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "DISC-005",
+          "variation": "guest-nonpublic-summaries-never-establish-protected-course-access",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 637,
+          "path": "e2e/specs/discovery-http.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-005"
+        },
+        {
+          "caseId": "DISC-005",
+          "variation": "user-nonpublic-summaries-never-establish-protected-course-access",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 421,
+          "path": "e2e/specs/discovery-http.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-005"
+        },
+        {
+          "caseId": "DISC-005",
+          "variation": "owner-nonpublic-summaries-never-establish-protected-course-access",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 386,
+          "path": "e2e/specs/discovery-http.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-005"
+        },
+        {
+          "caseId": "DISC-005",
+          "variation": "admin-nonpublic-summaries-never-establish-protected-course-access",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 377,
+          "path": "e2e/specs/discovery-http.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-005"
+        },
+        {
+          "caseId": "DISC-005",
+          "variation": "guest-search-cards-do-not-open-nonpublic-products",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 962,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-005"
+        },
+        {
+          "caseId": "DISC-005",
+          "variation": "user-search-cards-do-not-open-nonpublic-products",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1278,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-005"
+        },
+        {
+          "caseId": "DISC-005",
+          "variation": "creator-search-cards-do-not-open-nonpublic-products",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1278,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-005"
+        },
+        {
+          "caseId": "DISC-005",
+          "variation": "admin-search-cards-do-not-open-nonpublic-products",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1393,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-005"
+        },
+        {
+          "caseId": "DISC-005",
+          "variation": "owner-search-cards-do-not-open-nonpublic-products",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1281,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-005"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "f9138ddf36d8",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "DISC-018"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1426,
+          "storageMs": 2536,
+          "backendMs": 7533,
+          "frontendMs": 27103,
+          "setupMs": 31240,
+          "testsMs": 13849,
+          "cleanupMs": 834,
+          "wallMs": 45924
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "DISC-018",
+          "variation": "user-course-free-enrollment-unlocks-content-and-library",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2196,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-018"
+        },
+        {
+          "caseId": "DISC-018",
+          "variation": "creator-course-free-enrollment-unlocks-content-and-library",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1852,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-018"
+        },
+        {
+          "caseId": "DISC-018",
+          "variation": "user-download-free-enrollment-unlocks-content-and-library",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2140,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-018"
+        },
+        {
+          "caseId": "DISC-018",
+          "variation": "creator-download-free-enrollment-unlocks-content-and-library",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1876,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-018"
+        },
+        {
+          "caseId": "DISC-018",
+          "variation": "user-consultation-free-enrollment-unlocks-content-and-library",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1895,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-018"
+        },
+        {
+          "caseId": "DISC-018",
+          "variation": "creator-consultation-free-enrollment-unlocks-content-and-library",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1870,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-018"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "dcb650833a05",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "DISC-020"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1398,
+          "storageMs": 2583,
+          "backendMs": 8555,
+          "frontendMs": 32036,
+          "setupMs": 36180,
+          "testsMs": 14328,
+          "cleanupMs": 842,
+          "wallMs": 51351
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "DISC-020",
+          "variation": "guest-paid-product-cart-deduplication-and-buy-now",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2211,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-020"
+        },
+        {
+          "caseId": "DISC-020",
+          "variation": "user-paid-product-cart-deduplication-and-buy-now",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1458,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-020"
+        },
+        {
+          "caseId": "DISC-020",
+          "variation": "creator-paid-product-cart-deduplication-and-buy-now",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1411,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-020"
+        },
+        {
+          "caseId": "DISC-020",
+          "variation": "admin-paid-product-cart-deduplication-and-buy-now",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1060,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-020"
+        },
+        {
+          "caseId": "DISC-020",
+          "variation": "guest-fresh-buy-now-retains-one-cart-entry-after-admin-sign-in",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1090,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-020"
+        },
+        {
+          "caseId": "DISC-020",
+          "variation": "guest-paid-product-without-thumbnail-can-be-added",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1006,
+          "failedStep": "Cart accepts the paid Product without requiring a thumbnail",
+          "issue": "QA-008",
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "assertionLine": 420,
+          "rerun": "npm run qa:local -- --case DISC-020"
+        },
+        {
+          "caseId": "DISC-020",
+          "variation": "user-paid-product-without-thumbnail-can-be-added",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1340,
+          "failedStep": "Cart accepts the paid Product without requiring a thumbnail",
+          "issue": "QA-008",
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "assertionLine": 420,
+          "rerun": "npm run qa:local -- --case DISC-020"
+        },
+        {
+          "caseId": "DISC-020",
+          "variation": "creator-paid-product-without-thumbnail-can-be-added",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1342,
+          "failedStep": "Cart accepts the paid Product without requiring a thumbnail",
+          "issue": "QA-008",
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "assertionLine": 420,
+          "rerun": "npm run qa:local -- --case DISC-020"
+        }
+      ]
+    }
+  ]
+}

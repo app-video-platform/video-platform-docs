@@ -1,0 +1,125 @@
+{
+  "scope": "Local worktrees with uncommitted regression runner and tests",
+  "runs": [
+    {
+      "run": {
+        "runId": "0259bea59702",
+        "revisions": {
+          "frontend": "4c381a86bfa1353dda131c80346736df31074d78",
+          "backend": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599"
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "checkpoint": "runner"
+        },
+        "stages": {
+          "databaseMs": 1392,
+          "backendMs": 7323,
+          "frontendMs": 8630,
+          "setupMs": 10128,
+          "testsMs": 7204,
+          "cleanupMs": 796,
+          "wallMs": 18129
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "F0",
+          "variation": "identity-and-course",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 1017,
+          "rerun": "npm run qa:local -- --fixture F0"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-products",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1414,
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "SEC-004",
+          "variation": "valid-and-mismatched-csrf",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 150,
+          "rerun": "npm run qa:local -- --case SEC-004"
+        },
+        {
+          "caseId": "PROD-008",
+          "variation": "creator-course-draft",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2934,
+          "rerun": "npm run qa:local -- --case PROD-008"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "29995d4f435c",
+        "revisions": {
+          "frontend": "4c381a86bfa1353dda131c80346736df31074d78",
+          "backend": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599"
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "checkpoint": "runner",
+          "prove-failure": true
+        },
+        "stages": {
+          "databaseMs": 1360,
+          "backendMs": 7328,
+          "frontendMs": 8910,
+          "setupMs": 10360,
+          "testsMs": 8064,
+          "cleanupMs": 796,
+          "wallMs": 19220
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": true,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "F0",
+          "variation": "identity-and-course",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 1019,
+          "rerun": "npm run qa:local -- --fixture F0"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-products",
+          "environment": "local-full-stack-browser",
+          "outcome": "FAILED",
+          "durationMs": 1460,
+          "failedStep": "P0 failure reporting probe",
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "SEC-004",
+          "variation": "valid-and-mismatched-csrf",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 200,
+          "rerun": "npm run qa:local -- --case SEC-004"
+        },
+        {
+          "caseId": "PROD-008",
+          "variation": "creator-course-draft",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2869,
+          "rerun": "npm run qa:local -- --case PROD-008"
+        }
+      ]
+    }
+  ]
+}

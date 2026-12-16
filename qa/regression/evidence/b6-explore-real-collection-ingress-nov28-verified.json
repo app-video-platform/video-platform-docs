@@ -1,0 +1,294 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "d682c7d28ea7",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "DISC-001"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1425,
+          "storageMs": 3625,
+          "backendMs": 10761,
+          "frontendMs": 30321,
+          "setupMs": 35577,
+          "testsMs": 30300,
+          "cleanupMs": 845,
+          "wallMs": 66723
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "DISC-001",
+          "variation": "guest-real-explore-cards-match-three-product-types-and-open-details",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2222,
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-001"
+        },
+        {
+          "caseId": "DISC-001",
+          "variation": "user-real-explore-cards-match-three-product-types-and-open-details",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1954,
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-001"
+        },
+        {
+          "caseId": "DISC-001",
+          "variation": "creator-real-explore-cards-match-three-product-types-and-open-details",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1911,
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-001"
+        },
+        {
+          "caseId": "DISC-001",
+          "variation": "admin-real-explore-cards-match-three-product-types-and-open-details",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1911,
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-001"
+        },
+        {
+          "caseId": "DISC-001",
+          "variation": "guest-course-real-summary-cart-and-wishlist-acceptance",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1040,
+          "failedStep": "Explore adds one Cart entry and toggles Wishlist for the real summary",
+          "observations": {
+            "collection-summary-fields": "1,0,0,1,0,1"
+          },
+          "issue": "QA-002",
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "assertionLine": 87,
+          "rerun": "npm run qa:local -- --case DISC-001"
+        },
+        {
+          "caseId": "DISC-001",
+          "variation": "guest-download-real-summary-cart-and-wishlist-acceptance",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 970,
+          "failedStep": "Explore adds one Cart entry and toggles Wishlist for the real summary",
+          "observations": {
+            "collection-summary-fields": "1,0,0,1,0,1"
+          },
+          "issue": "QA-002",
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "assertionLine": 87,
+          "rerun": "npm run qa:local -- --case DISC-001"
+        },
+        {
+          "caseId": "DISC-001",
+          "variation": "guest-consultation-real-summary-cart-and-wishlist-acceptance",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 895,
+          "failedStep": "Explore adds one Cart entry and toggles Wishlist for the real summary",
+          "observations": {
+            "collection-summary-fields": "1,1,0,0,0,1"
+          },
+          "issue": "QA-011",
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "assertionLine": 87,
+          "rerun": "npm run qa:local -- --case DISC-001"
+        },
+        {
+          "caseId": "DISC-001",
+          "variation": "user-course-real-summary-cart-and-wishlist-acceptance",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1279,
+          "failedStep": "Explore adds one Cart entry and toggles Wishlist for the real summary",
+          "observations": {
+            "collection-summary-fields": "1,0,0,1,0,1"
+          },
+          "issue": "QA-002",
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "assertionLine": 87,
+          "rerun": "npm run qa:local -- --case DISC-001"
+        },
+        {
+          "caseId": "DISC-001",
+          "variation": "user-download-real-summary-cart-and-wishlist-acceptance",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1295,
+          "failedStep": "Explore adds one Cart entry and toggles Wishlist for the real summary",
+          "observations": {
+            "collection-summary-fields": "1,0,0,1,0,1"
+          },
+          "issue": "QA-002",
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "assertionLine": 87,
+          "rerun": "npm run qa:local -- --case DISC-001"
+        },
+        {
+          "caseId": "DISC-001",
+          "variation": "user-consultation-real-summary-cart-and-wishlist-acceptance",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1269,
+          "failedStep": "Explore adds one Cart entry and toggles Wishlist for the real summary",
+          "observations": {
+            "collection-summary-fields": "1,1,0,0,0,1"
+          },
+          "issue": "QA-011",
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "assertionLine": 87,
+          "rerun": "npm run qa:local -- --case DISC-001"
+        },
+        {
+          "caseId": "DISC-001",
+          "variation": "creator-course-real-summary-cart-and-wishlist-acceptance",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1251,
+          "failedStep": "Explore adds one Cart entry and toggles Wishlist for the real summary",
+          "observations": {
+            "collection-summary-fields": "1,0,0,1,0,1"
+          },
+          "issue": "QA-002",
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "assertionLine": 87,
+          "rerun": "npm run qa:local -- --case DISC-001"
+        },
+        {
+          "caseId": "DISC-001",
+          "variation": "creator-download-real-summary-cart-and-wishlist-acceptance",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1279,
+          "failedStep": "Explore adds one Cart entry and toggles Wishlist for the real summary",
+          "observations": {
+            "collection-summary-fields": "1,0,0,1,0,1"
+          },
+          "issue": "QA-002",
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "assertionLine": 87,
+          "rerun": "npm run qa:local -- --case DISC-001"
+        },
+        {
+          "caseId": "DISC-001",
+          "variation": "creator-consultation-real-summary-cart-and-wishlist-acceptance",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1264,
+          "failedStep": "Explore adds one Cart entry and toggles Wishlist for the real summary",
+          "observations": {
+            "collection-summary-fields": "1,1,0,0,0,1"
+          },
+          "issue": "QA-011",
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "assertionLine": 87,
+          "rerun": "npm run qa:local -- --case DISC-001"
+        },
+        {
+          "caseId": "DISC-001",
+          "variation": "admin-course-real-summary-cart-and-wishlist-acceptance",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1275,
+          "failedStep": "Explore adds one Cart entry and toggles Wishlist for the real summary",
+          "observations": {
+            "collection-summary-fields": "1,0,0,1,0,1"
+          },
+          "issue": "QA-002",
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "assertionLine": 87,
+          "rerun": "npm run qa:local -- --case DISC-001"
+        },
+        {
+          "caseId": "DISC-001",
+          "variation": "admin-download-real-summary-cart-and-wishlist-acceptance",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1287,
+          "failedStep": "Explore adds one Cart entry and toggles Wishlist for the real summary",
+          "observations": {
+            "collection-summary-fields": "1,0,0,1,0,1"
+          },
+          "issue": "QA-002",
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "assertionLine": 87,
+          "rerun": "npm run qa:local -- --case DISC-001"
+        },
+        {
+          "caseId": "DISC-001",
+          "variation": "admin-consultation-real-summary-cart-and-wishlist-acceptance",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1246,
+          "failedStep": "Explore adds one Cart entry and toggles Wishlist for the real summary",
+          "observations": {
+            "collection-summary-fields": "1,1,0,0,0,1"
+          },
+          "issue": "QA-011",
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "assertionLine": 87,
+          "rerun": "npm run qa:local -- --case DISC-001"
+        },
+        {
+          "caseId": "DISC-001",
+          "variation": "guest-cart-deduplicates-and-wishlist-toggles-with-accepted-summary",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 800,
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-001"
+        },
+        {
+          "caseId": "DISC-001",
+          "variation": "user-cart-deduplicates-and-wishlist-toggles-with-accepted-summary",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1043,
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-001"
+        },
+        {
+          "caseId": "DISC-001",
+          "variation": "creator-cart-deduplicates-and-wishlist-toggles-with-accepted-summary",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1054,
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-001"
+        },
+        {
+          "caseId": "DISC-001",
+          "variation": "admin-cart-deduplicates-and-wishlist-toggles-with-accepted-summary",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1069,
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-001"
+        }
+      ]
+    }
+  ]
+}

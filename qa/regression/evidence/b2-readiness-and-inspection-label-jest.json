@@ -1,0 +1,389 @@
+{
+  "tool": "Jest",
+  "results": [
+    {
+      "path": "src/domains/app/pages/creator-specific/products/product-form/product-form.test.tsx",
+      "name": "<ProductForm /> renders \u201cmust be logged in\u201d if no user",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/product-form/product-form.test.tsx",
+      "name": "<ProductForm /> passes isEditMode from facade to ProductWorkspaceShell",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/product-form/product-form.test.tsx",
+      "name": "<ProductForm /> passes lifecycle, preview, and pending autosave state to ProductWorkspaceShell",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/product-form/product-form.test.tsx",
+      "name": "<ProductForm /> shows step-one hero when user is present but showRestOfForm is false",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/product-form/product-form.test.tsx",
+      "name": "<ProductForm /> when showRestOfForm is true for a COURSE, shows sections builder after effect",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/product-form/product-form.test.tsx",
+      "name": "<ProductForm /> clicking Pricing tab shows the shared pricing panel",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/product-form/product-form.test.tsx",
+      "name": "<ProductForm /> uses the shared ProductPricingSection for COURSE pricing",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/product-form/product-form.test.tsx",
+      "name": "<ProductForm /> uses the shared ProductPricingSection for DOWNLOAD pricing",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/product-form/product-form.test.tsx",
+      "name": "<ProductForm /> uses the shared ProductPricingSection for CONSULTATION pricing",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/product-form/product-form.test.tsx",
+      "name": "<ProductForm /> uses RecurringPriceSelector for Membership pricing",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/product-form/product-form.test.tsx",
+      "name": "<ProductForm /> keeps Membership Publish disabled even when readiness is satisfied",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/product-form/product-form.test.tsx",
+      "name": "<ProductForm /> updates Membership readiness when recurring pricing becomes valid",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/product-form/product-form.test.tsx",
+      "name": "<ProductForm /> updates Membership readiness when published native content is added",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/product-form/product-form.test.tsx",
+      "name": "<ProductForm /> updates Membership readiness when a published included Product is added",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/product-form/product-form.test.tsx",
+      "name": "<ProductForm /> keeps Membership readiness available when switching builder tabs",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/product-form/product-form.test.tsx",
+      "name": "<ProductForm /> when showRestOfForm is true for a MEMBERSHIP, starts on Basics after effect",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/product-form/product-form.test.tsx",
+      "name": "<ProductForm /> clicking Media tab shows the Product media destination",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/product-form/product-form.test.tsx",
+      "name": "<ProductForm /> appends multiple gallery uploads from the latest form state",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/product-form/product-form.test.tsx",
+      "name": "<ProductForm /> clicking Readiness tab shows the readiness foundation",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/product-form/product-form.test.tsx",
+      "name": "<ProductForm /> Publish flushes pending Product autosave before publishing",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/product-form/product-form.test.tsx",
+      "name": "<ProductForm /> keeps Membership Publish disabled when known blockers exist",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/product-form/product-form.test.tsx",
+      "name": "<ProductForm /> Publish allows warnings when there are no blockers",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/product-form/product-form.test.tsx",
+      "name": "<ProductForm /> failed Publish stays retryable and shows Readiness feedback",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/product-form/product-form.test.tsx",
+      "name": "<ProductForm /> surfaces backend readiness validation entries from Publish failures",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/product-form/product-form.test.tsx",
+      "name": "<ProductForm /> prevents duplicate Publish while already publishing",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/product-form/product-form.test.tsx",
+      "name": "<ProductForm /> does not expose an active Publish action for an already published Product",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/product-form/product-form.test.tsx",
+      "name": "<ProductForm /> Preview navigates to the private Product preview for published Products",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/product-form/product-form.test.tsx",
+      "name": "<ProductForm /> enables private Preview for Draft Products once they have an ID",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/product-form/product-form.test.tsx",
+      "name": "<ProductForm /> Back flushes pending Product autosave before leaving the workspace",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/product-form/product-form.test.tsx",
+      "name": "<ProductForm /> submitting the form calls handleSubmit from the facade",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/product-form/product-form.test.tsx",
+      "name": "<ProductForm /> switches to Sections before triggering section navigation from the sidebar",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/product-form/product-form.test.tsx",
+      "name": "<ProductForm /> switches to Sections before triggering lesson navigation from the sidebar",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/product-form/product-form.test.tsx",
+      "name": "saved workspace lifecycle regression keeps hook order stable for saved COURSE loading, error and success transitions",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/product-form/product-form.test.tsx",
+      "name": "saved workspace lifecycle regression keeps hook order stable for saved DOWNLOAD loading, error and success transitions",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/product-form/product-form.test.tsx",
+      "name": "saved workspace lifecycle regression keeps hook order stable for saved CONSULTATION loading, error and success transitions",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/product-form/product-form.test.tsx",
+      "name": "saved workspace lifecycle regression keeps hook order stable for saved MEMBERSHIP loading, error and success transitions",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/product-form/product-form.test.tsx",
+      "name": "pending nested writes in the workspace waits for pending nested writes before tab navigation",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/product-form/product-form.test.tsx",
+      "name": "pending nested writes in the workspace waits for pending nested writes before preview navigation",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/product-form/product-form.test.tsx",
+      "name": "pending nested writes in the workspace waits for pending nested writes before products navigation",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/product-form/product-form.test.tsx",
+      "name": "pending nested writes in the workspace keeps the edited tab mounted after rejection and retries before navigation",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/product-form/product-form.test.tsx",
+      "name": "pending nested writes in the workspace keeps the edited content mounted when Publish cannot flush a nested write",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/product-form/product-form.test.tsx",
+      "name": "pending nested writes in the workspace warns on browser unload while nested changes remain",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/product-form/product-form.test.tsx",
+      "name": "Membership failure recovery keeps a failure stable across rerenders and retries only deliberately",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/products-list/products-list.component.test.tsx",
+      "name": "<ProductsList /> renders the Products title and loads summaries for the signed-in creator",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/products-list/products-list.component.test.tsx",
+      "name": "<ProductsList /> keeps Add product navigation on the existing create route",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/products-list/products-list.component.test.tsx",
+      "name": "<ProductsList /> links product identity to the Product Overview route",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/products-list/products-list.component.test.tsx",
+      "name": "<ProductsList /> does not expose permanent Edit or fake Publish buttons",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/products-list/products-list.component.test.tsx",
+      "name": "<ProductsList /> searches product names and updates the result count",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/products-list/products-list.component.test.tsx",
+      "name": "<ProductsList /> filters by product type and status",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/products-list/products-list.component.test.tsx",
+      "name": "<ProductsList /> sorts by name where current summary data supports it",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/products-list/products-list.component.test.tsx",
+      "name": "<ProductsList /> renders distinct empty states for no products, search misses, and filter misses",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/products-list/products-list.component.test.tsx",
+      "name": "<ProductsList /> formats a Membership without recurring metadata with the inspection flag true",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/pages/creator-specific/products/products-list/products-list.component.test.tsx",
+      "name": "<ProductsList /> formats a Membership without recurring metadata with the inspection flag false",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/product-readiness/product-readiness.utils.test.ts",
+      "name": "evaluateProductReadiness blocks missing Product names and warns for missing thumbnails",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/product-readiness/product-readiness.utils.test.ts",
+      "name": "evaluateProductReadiness evaluates Course pricing and curriculum readiness",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/product-readiness/product-readiness.utils.test.ts",
+      "name": "evaluateProductReadiness requires confirmed Download files",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/product-readiness/product-readiness.utils.test.ts",
+      "name": "evaluateProductReadiness evaluates Consultation duration, method, location, availability, and calendar warning",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/product-readiness/product-readiness.utils.test.ts",
+      "name": "evaluateProductReadiness evaluates Membership pricing, loading, published access, draft warnings, and included Products",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/product-readiness/product-readiness.utils.test.ts",
+      "name": "evaluateProductReadiness rejects Membership blank name with otherwise published content",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/product-readiness/product-readiness.utils.test.ts",
+      "name": "evaluateProductReadiness rejects Membership zero price with otherwise published content",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/product-readiness/product-readiness.utils.test.ts",
+      "name": "evaluateProductReadiness rejects Membership negative price with otherwise published content",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/product-readiness/product-readiness.utils.test.ts",
+      "name": "evaluateProductReadiness rejects Membership unsupported interval with otherwise published content",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/product-readiness/product-readiness.utils.test.ts",
+      "name": "evaluateProductReadiness accepts Membership MONTH authoring readiness with a published Post",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/product-readiness/product-readiness.utils.test.ts",
+      "name": "evaluateProductReadiness accepts Membership YEAR authoring readiness with a published Post",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "aac56bd730c4",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "MKT-017"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1470,
+          "backendMs": 11792,
+          "frontendMs": 31513,
+          "setupMs": 33151,
+          "testsMs": 57584,
+          "cleanupMs": 801,
+          "wallMs": 91537
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "MKT-017",
+          "variation": "guest-home-card-hover-and-focus-survive-scroll-and-revisit",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 12278,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-017"
+        },
+        {
+          "caseId": "MKT-017",
+          "variation": "user-home-card-hover-and-focus-survive-scroll-and-revisit",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 12578,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-017"
+        },
+        {
+          "caseId": "MKT-017",
+          "variation": "creator-home-card-hover-and-focus-survive-scroll-and-revisit",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 12466,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-017"
+        },
+        {
+          "caseId": "MKT-017",
+          "variation": "admin-home-card-hover-and-focus-survive-scroll-and-revisit",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 13073,
+          "path": "e2e/specs/marketing.spec.ts",
+          "rerun": "npm run qa:local -- --case MKT-017"
+        },
+        {
+          "caseId": "MKT-017",
+          "variation": "hero-carousel-honors-reduced-motion-preference",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 3790,
+          "failedStep": "Reduced motion keeps the hero word in place",
+          "observations": {
+            "marketing-carousel-travel": "77,77"
+          },
+          "issue": "QA-012",
+          "path": "e2e/specs/marketing.spec.ts",
+          "assertionLine": 297,
+          "rerun": "npm run qa:local -- --case MKT-017"
+        }
+      ]
+    }
+  ]
+}

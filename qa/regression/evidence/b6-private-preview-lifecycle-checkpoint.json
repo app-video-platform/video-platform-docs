@@ -1,0 +1,119 @@
+{
+  "note": "First private preview lifecycle run, with six verified checks and two Consultation failures under investigation.",
+  "runs": [
+    {
+      "run": {
+        "runId": "a499b009e0ae",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "LAND-010"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1447,
+          "storageMs": 5454,
+          "backendMs": 34961,
+          "frontendMs": 130785,
+          "setupMs": 137867,
+          "testsMs": 71129,
+          "cleanupMs": 831,
+          "wallMs": 209827
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 1
+      },
+      "results": [
+        {
+          "caseId": "LAND-010",
+          "variation": "owner-course-manager-preview-across-supported-statuses",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2930,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-010"
+        },
+        {
+          "caseId": "LAND-010",
+          "variation": "owner-download-manager-preview-across-supported-statuses",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3480,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-010"
+        },
+        {
+          "caseId": "LAND-010",
+          "variation": "owner-consultation-manager-preview-across-supported-statuses",
+          "environment": "local-full-stack-browser",
+          "outcome": "FAILED",
+          "durationMs": 25489,
+          "failedStep": "Assertion at line 51",
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "assertionLine": 51,
+          "rerun": "npm run qa:local -- --case LAND-010"
+        },
+        {
+          "caseId": "LAND-010",
+          "variation": "owner-membership-manager-preview-across-supported-statuses",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1708,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-010"
+        },
+        {
+          "caseId": "LAND-010",
+          "variation": "admin-course-manager-preview-across-supported-statuses",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2259,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-010"
+        },
+        {
+          "caseId": "LAND-010",
+          "variation": "admin-download-manager-preview-across-supported-statuses",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3051,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-010"
+        },
+        {
+          "caseId": "LAND-010",
+          "variation": "admin-consultation-manager-preview-across-supported-statuses",
+          "environment": "local-full-stack-browser",
+          "outcome": "FAILED",
+          "durationMs": 26408,
+          "failedStep": "Assertion at line 75",
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "assertionLine": 75,
+          "rerun": "npm run qa:local -- --case LAND-010"
+        },
+        {
+          "caseId": "LAND-010",
+          "variation": "admin-membership-manager-preview-across-supported-statuses",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1724,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-010"
+        }
+      ]
+    }
+  ]
+}

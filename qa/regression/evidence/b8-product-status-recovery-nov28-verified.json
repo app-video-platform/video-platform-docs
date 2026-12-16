@@ -1,0 +1,114 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "09a4c14408e9",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "UX-017"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1583,
+          "storageMs": 2814,
+          "backendMs": 9913,
+          "frontendMs": 31210,
+          "setupMs": 35817,
+          "testsMs": 13001,
+          "cleanupMs": 840,
+          "wallMs": 49659
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "UX-017",
+          "variation": "creator-products-no-preference-loading-alert-and-keyboard-recovery",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1371,
+          "path": "e2e/specs/status-accessibility.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-017"
+        },
+        {
+          "caseId": "UX-017",
+          "variation": "creator-products-reduce-loading-alert-and-keyboard-recovery",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1040,
+          "path": "e2e/specs/status-accessibility.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-017"
+        },
+        {
+          "caseId": "UX-017",
+          "variation": "creator-sales-no-preference-loading-error-and-restored-status",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1562,
+          "path": "e2e/specs/status-accessibility.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-017"
+        },
+        {
+          "caseId": "UX-017",
+          "variation": "creator-sales-reduce-loading-error-and-restored-status",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1560,
+          "path": "e2e/specs/status-accessibility.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-017"
+        },
+        {
+          "caseId": "UX-017",
+          "variation": "user-library-no-preference-loading-error-and-restored-status",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1276,
+          "path": "e2e/specs/status-accessibility.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-017"
+        },
+        {
+          "caseId": "UX-017",
+          "variation": "user-library-reduce-loading-error-and-restored-status",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1260,
+          "path": "e2e/specs/status-accessibility.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-017"
+        },
+        {
+          "caseId": "UX-017",
+          "variation": "user-cart-no-preference-checkout-processing-disables-and-recovers-with-text",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1519,
+          "path": "e2e/specs/status-accessibility.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-017"
+        },
+        {
+          "caseId": "UX-017",
+          "variation": "user-cart-reduce-checkout-processing-disables-and-recovers-with-text",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1301,
+          "path": "e2e/specs/status-accessibility.spec.ts",
+          "rerun": "npm run qa:local -- --case UX-017"
+        }
+      ]
+    }
+  ]
+}

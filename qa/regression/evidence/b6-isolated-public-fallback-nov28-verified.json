@@ -1,0 +1,185 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "c6eae39352c3",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "DISC-016"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1775,
+          "backendMs": 12398,
+          "frontendMs": 35496,
+          "setupMs": 37475,
+          "testsMs": 24497,
+          "cleanupMs": 807,
+          "wallMs": 62780
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "DISC-016",
+          "variation": "guest-online-public-fallback-preserves-real-metadata",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1502,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-016"
+        },
+        {
+          "caseId": "DISC-016",
+          "variation": "guest-creator-public-fallback-preserves-real-metadata",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1080,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-016"
+        },
+        {
+          "caseId": "DISC-016",
+          "variation": "guest-config-public-fallback-preserves-real-metadata",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1081,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-016"
+        },
+        {
+          "caseId": "DISC-016",
+          "variation": "guest-both-public-fallback-preserves-real-metadata",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1041,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-016"
+        },
+        {
+          "caseId": "DISC-016",
+          "variation": "user-online-public-fallback-preserves-real-metadata",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1482,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-016"
+        },
+        {
+          "caseId": "DISC-016",
+          "variation": "user-creator-public-fallback-preserves-real-metadata",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1479,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-016"
+        },
+        {
+          "caseId": "DISC-016",
+          "variation": "user-config-public-fallback-preserves-real-metadata",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1489,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-016"
+        },
+        {
+          "caseId": "DISC-016",
+          "variation": "user-both-public-fallback-preserves-real-metadata",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1474,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-016"
+        },
+        {
+          "caseId": "DISC-016",
+          "variation": "creator-online-public-fallback-preserves-real-metadata",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1463,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-016"
+        },
+        {
+          "caseId": "DISC-016",
+          "variation": "creator-creator-public-fallback-preserves-real-metadata",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1501,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-016"
+        },
+        {
+          "caseId": "DISC-016",
+          "variation": "creator-config-public-fallback-preserves-real-metadata",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1455,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-016"
+        },
+        {
+          "caseId": "DISC-016",
+          "variation": "creator-both-public-fallback-preserves-real-metadata",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1449,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-016"
+        },
+        {
+          "caseId": "DISC-016",
+          "variation": "admin-online-public-fallback-preserves-real-metadata",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1447,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-016"
+        },
+        {
+          "caseId": "DISC-016",
+          "variation": "admin-creator-public-fallback-preserves-real-metadata",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1462,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-016"
+        },
+        {
+          "caseId": "DISC-016",
+          "variation": "admin-config-public-fallback-preserves-real-metadata",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1467,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-016"
+        },
+        {
+          "caseId": "DISC-016",
+          "variation": "admin-both-public-fallback-preserves-real-metadata",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1466,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-016"
+        }
+      ]
+    }
+  ]
+}

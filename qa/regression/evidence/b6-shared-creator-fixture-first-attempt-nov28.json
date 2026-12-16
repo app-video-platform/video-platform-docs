@@ -1,0 +1,2763 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "a02b654bc50d",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "batch": "B6"
+        },
+        "commerce": "fake-auto-success",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1373,
+          "storageMs": 2335,
+          "backendMs": 7491,
+          "frontendMs": 26206,
+          "setupMs": 30099,
+          "testsMs": 456188,
+          "cleanupMs": 858,
+          "wallMs": 487148
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 1
+      },
+      "results": [
+        {
+          "caseId": "DISC-005",
+          "variation": "guest-nonpublic-summaries-never-establish-protected-course-access",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 600,
+          "path": "e2e/specs/discovery-http.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-005"
+        },
+        {
+          "caseId": "DISC-012",
+          "variation": "guest-owner-title-search-sort-and-global-author-matching-stay-distinct",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 369,
+          "path": "e2e/specs/discovery-http.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-012"
+        },
+        {
+          "caseId": "DISC-005",
+          "variation": "user-nonpublic-summaries-never-establish-protected-course-access",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 378,
+          "path": "e2e/specs/discovery-http.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-005"
+        },
+        {
+          "caseId": "DISC-012",
+          "variation": "user-owner-title-search-sort-and-global-author-matching-stay-distinct",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 433,
+          "path": "e2e/specs/discovery-http.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-012"
+        },
+        {
+          "caseId": "DISC-005",
+          "variation": "owner-nonpublic-summaries-never-establish-protected-course-access",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 346,
+          "path": "e2e/specs/discovery-http.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-005"
+        },
+        {
+          "caseId": "DISC-012",
+          "variation": "owner-owner-title-search-sort-and-global-author-matching-stay-distinct",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 414,
+          "path": "e2e/specs/discovery-http.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-012"
+        },
+        {
+          "caseId": "DISC-005",
+          "variation": "admin-nonpublic-summaries-never-establish-protected-course-access",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 327,
+          "path": "e2e/specs/discovery-http.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-005"
+        },
+        {
+          "caseId": "DISC-012",
+          "variation": "admin-owner-title-search-sort-and-global-author-matching-stay-distinct",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 403,
+          "path": "e2e/specs/discovery-http.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-012"
+        },
+        {
+          "caseId": "DISC-001",
+          "variation": "guest-real-explore-cards-match-three-product-types-and-open-details",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1799,
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-001"
+        },
+        {
+          "caseId": "DISC-004",
+          "variation": "guest-explore-owner-link-opens-canonical-storefront-and-reloads",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 843,
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-004"
+        },
+        {
+          "caseId": "DISC-001",
+          "variation": "user-real-explore-cards-match-three-product-types-and-open-details",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1855,
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-001"
+        },
+        {
+          "caseId": "DISC-004",
+          "variation": "user-explore-owner-link-opens-canonical-storefront-and-reloads",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1184,
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-004"
+        },
+        {
+          "caseId": "DISC-001",
+          "variation": "creator-real-explore-cards-match-three-product-types-and-open-details",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1848,
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-001"
+        },
+        {
+          "caseId": "DISC-004",
+          "variation": "creator-explore-owner-link-opens-canonical-storefront-and-reloads",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1173,
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-004"
+        },
+        {
+          "caseId": "DISC-001",
+          "variation": "admin-real-explore-cards-match-three-product-types-and-open-details",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1841,
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-001"
+        },
+        {
+          "caseId": "DISC-004",
+          "variation": "admin-explore-owner-link-opens-canonical-storefront-and-reloads",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1185,
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-004"
+        },
+        {
+          "caseId": "LAND-002",
+          "variation": "owner-landing-controls-save-and-update-the-real-public-page",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1987,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-002"
+        },
+        {
+          "caseId": "LAND-010",
+          "variation": "owner-course-manager-preview-across-supported-statuses",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2088,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-010"
+        },
+        {
+          "caseId": "LAND-010",
+          "variation": "owner-download-manager-preview-across-supported-statuses",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2136,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-010"
+        },
+        {
+          "caseId": "LAND-010",
+          "variation": "owner-consultation-manager-preview-across-supported-statuses",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2078,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-010"
+        },
+        {
+          "caseId": "LAND-010",
+          "variation": "owner-membership-manager-preview-across-supported-statuses",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1637,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-010"
+        },
+        {
+          "caseId": "LAND-002",
+          "variation": "admin-landing-controls-save-and-update-the-real-public-page",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1944,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-002"
+        },
+        {
+          "caseId": "LAND-010",
+          "variation": "admin-course-manager-preview-across-supported-statuses",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2088,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-010"
+        },
+        {
+          "caseId": "LAND-010",
+          "variation": "admin-download-manager-preview-across-supported-statuses",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2120,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-010"
+        },
+        {
+          "caseId": "LAND-010",
+          "variation": "admin-consultation-manager-preview-across-supported-statuses",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2079,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-010"
+        },
+        {
+          "caseId": "LAND-010",
+          "variation": "admin-membership-manager-preview-across-supported-statuses",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1626,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-010"
+        },
+        {
+          "caseId": "LAND-011",
+          "variation": "guest-private-preview-denies-when-role-product-or-config-is-missing",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 480,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-011"
+        },
+        {
+          "caseId": "LAND-011",
+          "variation": "user-private-preview-denies-when-role-product-or-config-is-missing",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 847,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-011"
+        },
+        {
+          "caseId": "LAND-011",
+          "variation": "foreign-creator-private-preview-denies-when-role-product-or-config-is-missing",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1060,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-011"
+        },
+        {
+          "caseId": "LAND-011",
+          "variation": "owner-missing-private-preview-denies-when-role-product-or-config-is-missing",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 949,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-011"
+        },
+        {
+          "caseId": "LAND-011",
+          "variation": "admin-missing-private-preview-denies-when-role-product-or-config-is-missing",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 945,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-011"
+        },
+        {
+          "caseId": "LAND-008",
+          "variation": "admin-builder-and-preview-use-the-product-owners-public-storefront",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1163,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-008"
+        },
+        {
+          "caseId": "LAND-012",
+          "variation": "owner-course-creator-profile-and-theme",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 877,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-012"
+        },
+        {
+          "caseId": "LAND-012",
+          "variation": "admin-course-creator-profile-and-theme",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 870,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-012"
+        },
+        {
+          "caseId": "LAND-012",
+          "variation": "owner-download-creator-profile-and-theme",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 870,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-012"
+        },
+        {
+          "caseId": "LAND-012",
+          "variation": "admin-download-creator-profile-and-theme",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 870,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-012"
+        },
+        {
+          "caseId": "LAND-012",
+          "variation": "owner-consultation-creator-profile-and-theme",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 871,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-012"
+        },
+        {
+          "caseId": "LAND-012",
+          "variation": "admin-consultation-creator-profile-and-theme",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 870,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-012"
+        },
+        {
+          "caseId": "LAND-012",
+          "variation": "owner-membership-creator-profile-and-theme",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 862,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-012"
+        },
+        {
+          "caseId": "LAND-012",
+          "variation": "admin-membership-creator-profile-and-theme",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 862,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-012"
+        },
+        {
+          "caseId": "LAND-013",
+          "variation": "owner-four-preview-types-offer-no-enrollment-checkout-or-file-delivery",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1651,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-013"
+        },
+        {
+          "caseId": "LAND-013",
+          "variation": "admin-four-preview-types-offer-no-enrollment-checkout-or-file-delivery",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1647,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-013"
+        },
+        {
+          "caseId": "LAND-003",
+          "variation": "owner-reset-and-unsaved-navigation-restore-the-server-config",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1383,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-003"
+        },
+        {
+          "caseId": "LAND-003",
+          "variation": "admin-reset-and-unsaved-navigation-restore-the-server-config",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1366,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-003"
+        },
+        {
+          "caseId": "STORE-001",
+          "variation": "public-storefront-only-published-product-and-public-profile",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 141,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-001"
+        },
+        {
+          "caseId": "STORE-002",
+          "variation": "public-catalog-uses-configured-then-newest-order",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 543,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-002"
+        },
+        {
+          "caseId": "STORE-001",
+          "variation": "guest-public-view-exposes-only-published-products-and-explicit-public-contact",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 980,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-001"
+        },
+        {
+          "caseId": "STORE-001",
+          "variation": "user-public-view-exposes-only-published-products-and-explicit-public-contact",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1411,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-001"
+        },
+        {
+          "caseId": "STORE-001",
+          "variation": "creator-public-view-exposes-only-published-products-and-explicit-public-contact",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1400,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-001"
+        },
+        {
+          "caseId": "STORE-001",
+          "variation": "admin-public-view-exposes-only-published-products-and-explicit-public-contact",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1508,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-001"
+        },
+        {
+          "caseId": "STORE-002",
+          "variation": "guest-public-catalog-respects-configured-order-newest-and-id-ties",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 980,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-002"
+        },
+        {
+          "caseId": "STORE-002",
+          "variation": "user-public-catalog-respects-configured-order-newest-and-id-ties",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1435,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-002"
+        },
+        {
+          "caseId": "STORE-002",
+          "variation": "creator-public-catalog-respects-configured-order-newest-and-id-ties",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1432,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-002"
+        },
+        {
+          "caseId": "STORE-002",
+          "variation": "admin-public-catalog-respects-configured-order-newest-and-id-ties",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1431,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-002"
+        },
+        {
+          "caseId": "STORE-003",
+          "variation": "guest-featured-falls-back-after-hide-and-delete",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1390,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-003"
+        },
+        {
+          "caseId": "STORE-004",
+          "variation": "guest-empty-storefront-differs-from-unavailable",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1095,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-004"
+        },
+        {
+          "caseId": "STORE-003",
+          "variation": "user-featured-falls-back-after-hide-and-delete",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1942,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-003"
+        },
+        {
+          "caseId": "STORE-004",
+          "variation": "user-empty-storefront-differs-from-unavailable",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1563,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-004"
+        },
+        {
+          "caseId": "STORE-003",
+          "variation": "creator-featured-falls-back-after-hide-and-delete",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1943,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-003"
+        },
+        {
+          "caseId": "STORE-004",
+          "variation": "creator-empty-storefront-differs-from-unavailable",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1562,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-004"
+        },
+        {
+          "caseId": "STORE-003",
+          "variation": "admin-featured-falls-back-after-hide-and-delete",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1939,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-003"
+        },
+        {
+          "caseId": "STORE-004",
+          "variation": "admin-empty-storefront-differs-from-unavailable",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1556,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-004"
+        },
+        {
+          "caseId": "STORE-006",
+          "variation": "browser-default-preview-does-not-persist",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1276,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-006"
+        },
+        {
+          "caseId": "STORE-007",
+          "variation": "preview-theme-is-private-until-save",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2063,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-007"
+        },
+        {
+          "caseId": "STORE-008",
+          "variation": "order-and-feature-persist-with-nonpublic-items-excluded",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2163,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-008"
+        },
+        {
+          "caseId": "STORE-009",
+          "variation": "reset-restores-saved-theme-and-order-without-writing",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1770,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-009"
+        },
+        {
+          "caseId": "STORE-011",
+          "variation": "six-inline-profile-saves-publish-independently-of-builder-config",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2366,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-011"
+        },
+        {
+          "caseId": "STORE-012",
+          "variation": "blank-display-name-rejected-with-original-profile-preserved",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1520,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-012"
+        },
+        {
+          "caseId": "STORE-012",
+          "variation": "oversize-first-name-rejected-with-original-profile-preserved",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1537,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-012"
+        },
+        {
+          "caseId": "STORE-012",
+          "variation": "oversize-last-name-rejected-with-original-profile-preserved",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1404,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-012"
+        },
+        {
+          "caseId": "STORE-012",
+          "variation": "oversize-title-rejected-with-original-profile-preserved",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1485,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-012"
+        },
+        {
+          "caseId": "STORE-012",
+          "variation": "oversize-tagline-rejected-with-original-profile-preserved",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1498,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-012"
+        },
+        {
+          "caseId": "STORE-012",
+          "variation": "oversize-website-rejected-with-original-profile-preserved",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1413,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-012"
+        },
+        {
+          "caseId": "STORE-012",
+          "variation": "malformed-public-email-rejected-with-original-profile-preserved",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1501,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-012"
+        },
+        {
+          "caseId": "STORE-012",
+          "variation": "oversize-public-email-rejected-with-original-profile-preserved",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1491,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-012"
+        },
+        {
+          "caseId": "STORE-012",
+          "variation": "browser-caps-bio-and-server-rejects-oversize-input",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1323,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-012"
+        },
+        {
+          "caseId": "STORE-013",
+          "variation": "native-chromium-copy-feedback-paste-and-separate-public-page",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3484,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-013"
+        },
+        {
+          "caseId": "STORE-017",
+          "variation": "builder-and-public-page-expose-only-current-storefront-controls",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1501,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-017"
+        },
+        {
+          "caseId": "STORE-018",
+          "variation": "guest-anchors-featured-and-catalogue-open-the-real-product-without-purchase",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1174,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-018"
+        },
+        {
+          "caseId": "STORE-020",
+          "variation": "guest-and-builder-fallback-choose-first-visible-product-without-selection",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1445,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-020"
+        },
+        {
+          "caseId": "STORE-006",
+          "variation": "reading-builder-defaults-does-not-create-configuration",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 518,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-006"
+        },
+        {
+          "caseId": "STORE-014",
+          "variation": "storefront-config-is-creator-only-and-caller-scoped",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 1057,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-014"
+        },
+        {
+          "caseId": "STORE-014",
+          "variation": "guest-builder-access-and-public-storefront",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 691,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-014"
+        },
+        {
+          "caseId": "STORE-014",
+          "variation": "user-builder-access-and-public-storefront",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1049,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-014"
+        },
+        {
+          "caseId": "STORE-014",
+          "variation": "admin-builder-access-and-public-storefront",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1051,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-014"
+        },
+        {
+          "caseId": "STORE-014",
+          "variation": "owner-builder-access-and-public-storefront",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1054,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-014"
+        },
+        {
+          "caseId": "STORE-014",
+          "variation": "other-creator-builder-access-and-public-storefront",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1077,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-014"
+        },
+        {
+          "caseId": "STORE-015",
+          "variation": "config-full-replacement-publishes-order-and-theme",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 186,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-015"
+        },
+        {
+          "caseId": "STORE-016",
+          "variation": "invalid-replacement-preserves-config-and-valid-accent-normalizes",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 339,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-016"
+        },
+        {
+          "caseId": "LAND-001",
+          "variation": "landing-defaults-do-not-persist-a-row",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 220,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-001"
+        },
+        {
+          "caseId": "LAND-001",
+          "variation": "owner-draft-builders-display-defaults-without-creating-a-row",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2079,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-001"
+        },
+        {
+          "caseId": "LAND-001",
+          "variation": "admin-draft-builders-display-defaults-without-creating-a-row",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2079,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-001"
+        },
+        {
+          "caseId": "LAND-004",
+          "variation": "course-description-limit-preserves-saved-value",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 124,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-004"
+        },
+        {
+          "caseId": "LAND-004",
+          "variation": "download-description-limit-preserves-saved-value",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 119,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-004"
+        },
+        {
+          "caseId": "LAND-004",
+          "variation": "consultation-description-limit-preserves-saved-value",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 119,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-004"
+        },
+        {
+          "caseId": "LAND-004",
+          "variation": "membership-description-limit-preserves-saved-value",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 121,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-004"
+        },
+        {
+          "caseId": "LAND-004",
+          "variation": "owner-course-browser-description-boundary",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1276,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-004"
+        },
+        {
+          "caseId": "LAND-004",
+          "variation": "owner-download-browser-description-boundary",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1279,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-004"
+        },
+        {
+          "caseId": "LAND-004",
+          "variation": "owner-consultation-browser-description-boundary",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1286,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-004"
+        },
+        {
+          "caseId": "LAND-004",
+          "variation": "owner-membership-browser-description-boundary",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1289,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-004"
+        },
+        {
+          "caseId": "LAND-004",
+          "variation": "admin-course-browser-description-boundary",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1292,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-004"
+        },
+        {
+          "caseId": "LAND-004",
+          "variation": "admin-download-browser-description-boundary",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1287,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-004"
+        },
+        {
+          "caseId": "LAND-004",
+          "variation": "admin-consultation-browser-description-boundary",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1288,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-004"
+        },
+        {
+          "caseId": "LAND-004",
+          "variation": "admin-membership-browser-description-boundary",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1282,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-004"
+        },
+        {
+          "caseId": "LAND-005",
+          "variation": "invalid-section-permutations-preserve-config",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 145,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-005"
+        },
+        {
+          "caseId": "LAND-005",
+          "variation": "owner-all-product-types-accept-empty-visibility-and-reject-invalid-lists-atomically",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 509,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-005"
+        },
+        {
+          "caseId": "LAND-005",
+          "variation": "admin-all-product-types-accept-empty-visibility-and-reject-invalid-lists-atomically",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 500,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-005"
+        },
+        {
+          "caseId": "LAND-006",
+          "variation": "course-public-and-private-config-follow-product-lifecycle",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 280,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-006"
+        },
+        {
+          "caseId": "LAND-006",
+          "variation": "download-public-and-private-config-follow-product-lifecycle",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 307,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-006"
+        },
+        {
+          "caseId": "LAND-006",
+          "variation": "consultation-public-and-private-config-follow-product-lifecycle",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 269,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-006"
+        },
+        {
+          "caseId": "LAND-006",
+          "variation": "membership-public-and-private-config-follow-product-lifecycle",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 262,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-006"
+        },
+        {
+          "caseId": "LAND-007",
+          "variation": "landing-manager-role-and-owner-gates",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 547,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-007"
+        },
+        {
+          "caseId": "LAND-007",
+          "variation": "course-manager-role-matrix-preserves-other-creator-config",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 490,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-007"
+        },
+        {
+          "caseId": "LAND-007",
+          "variation": "download-manager-role-matrix-preserves-other-creator-config",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 453,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-007"
+        },
+        {
+          "caseId": "LAND-007",
+          "variation": "consultation-manager-role-matrix-preserves-other-creator-config",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 456,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-007"
+        },
+        {
+          "caseId": "LAND-007",
+          "variation": "membership-manager-role-matrix-preserves-other-creator-config",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 459,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-007"
+        },
+        {
+          "caseId": "DISC-005",
+          "variation": "guest-search-cards-do-not-open-nonpublic-products",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 865,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-005"
+        },
+        {
+          "caseId": "DISC-005",
+          "variation": "user-search-cards-do-not-open-nonpublic-products",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1206,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-005"
+        },
+        {
+          "caseId": "DISC-005",
+          "variation": "creator-search-cards-do-not-open-nonpublic-products",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1210,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-005"
+        },
+        {
+          "caseId": "DISC-005",
+          "variation": "admin-search-cards-do-not-open-nonpublic-products",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1221,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-005"
+        },
+        {
+          "caseId": "DISC-005",
+          "variation": "owner-search-cards-do-not-open-nonpublic-products",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1214,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-005"
+        },
+        {
+          "caseId": "DISC-013",
+          "variation": "guest-course-published-metadata-and-correct-primary-action",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 550,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-013"
+        },
+        {
+          "caseId": "DISC-013",
+          "variation": "guest-download-published-metadata-and-correct-primary-action",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 669,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-013"
+        },
+        {
+          "caseId": "DISC-013",
+          "variation": "guest-consultation-published-metadata-and-correct-primary-action",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 552,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-013"
+        },
+        {
+          "caseId": "DISC-015",
+          "variation": "guest-draft-public-page-hides-even-when-api-access-is-allowed",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 548,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-015"
+        },
+        {
+          "caseId": "DISC-015",
+          "variation": "guest-hidden-public-page-hides-even-when-api-access-is-allowed",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 623,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-015"
+        },
+        {
+          "caseId": "DISC-013",
+          "variation": "user-course-published-metadata-and-correct-primary-action",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 988,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-013"
+        },
+        {
+          "caseId": "DISC-013",
+          "variation": "user-download-published-metadata-and-correct-primary-action",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1005,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-013"
+        },
+        {
+          "caseId": "DISC-013",
+          "variation": "user-consultation-published-metadata-and-correct-primary-action",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 968,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-013"
+        },
+        {
+          "caseId": "DISC-015",
+          "variation": "user-draft-public-page-hides-even-when-api-access-is-allowed",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1104,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-015"
+        },
+        {
+          "caseId": "DISC-015",
+          "variation": "user-hidden-public-page-hides-even-when-api-access-is-allowed",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1103,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-015"
+        },
+        {
+          "caseId": "DISC-013",
+          "variation": "creator-course-published-metadata-and-correct-primary-action",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 987,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-013"
+        },
+        {
+          "caseId": "DISC-013",
+          "variation": "creator-download-published-metadata-and-correct-primary-action",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1014,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-013"
+        },
+        {
+          "caseId": "DISC-013",
+          "variation": "creator-consultation-published-metadata-and-correct-primary-action",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 977,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-013"
+        },
+        {
+          "caseId": "DISC-015",
+          "variation": "creator-draft-public-page-hides-even-when-api-access-is-allowed",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1104,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-015"
+        },
+        {
+          "caseId": "DISC-015",
+          "variation": "creator-hidden-public-page-hides-even-when-api-access-is-allowed",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1103,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-015"
+        },
+        {
+          "caseId": "DISC-013",
+          "variation": "admin-course-published-metadata-and-correct-primary-action",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 994,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-013"
+        },
+        {
+          "caseId": "DISC-013",
+          "variation": "admin-download-published-metadata-and-correct-primary-action",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1013,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-013"
+        },
+        {
+          "caseId": "DISC-013",
+          "variation": "admin-consultation-published-metadata-and-correct-primary-action",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 977,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-013"
+        },
+        {
+          "caseId": "DISC-015",
+          "variation": "admin-draft-public-page-hides-even-when-api-access-is-allowed",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1104,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-015"
+        },
+        {
+          "caseId": "DISC-015",
+          "variation": "admin-hidden-public-page-hides-even-when-api-access-is-allowed",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1086,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-015"
+        },
+        {
+          "caseId": "DISC-017",
+          "variation": "guest-course-free-cta-goes-to-login-without-enrollment",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 659,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-017"
+        },
+        {
+          "caseId": "DISC-018",
+          "variation": "user-course-free-enrollment-unlocks-content-and-library",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1770,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-018"
+        },
+        {
+          "caseId": "DISC-018",
+          "variation": "creator-course-free-enrollment-unlocks-content-and-library",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1787,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-018"
+        },
+        {
+          "caseId": "DISC-017",
+          "variation": "guest-download-free-cta-goes-to-login-without-enrollment",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 672,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-017"
+        },
+        {
+          "caseId": "DISC-018",
+          "variation": "user-download-free-enrollment-unlocks-content-and-library",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1835,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-018"
+        },
+        {
+          "caseId": "DISC-018",
+          "variation": "creator-download-free-enrollment-unlocks-content-and-library",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1825,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-018"
+        },
+        {
+          "caseId": "DISC-017",
+          "variation": "guest-consultation-free-cta-goes-to-login-without-enrollment",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 822,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-017"
+        },
+        {
+          "caseId": "DISC-018",
+          "variation": "user-consultation-free-enrollment-unlocks-content-and-library",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1849,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-018"
+        },
+        {
+          "caseId": "DISC-018",
+          "variation": "creator-consultation-free-enrollment-unlocks-content-and-library",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1844,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-018"
+        },
+        {
+          "caseId": "DISC-019",
+          "variation": "course-same-product-entitled-buyer-owner-and-admin-actions",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3481,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-019"
+        },
+        {
+          "caseId": "DISC-019",
+          "variation": "download-same-product-entitled-buyer-owner-and-admin-actions",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3478,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-019"
+        },
+        {
+          "caseId": "DISC-019",
+          "variation": "consultation-same-product-entitled-buyer-owner-and-admin-actions",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3480,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-019"
+        },
+        {
+          "caseId": "DISC-020",
+          "variation": "guest-paid-product-cart-deduplication-and-buy-now",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1288,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-020"
+        },
+        {
+          "caseId": "DISC-020",
+          "variation": "user-paid-product-cart-deduplication-and-buy-now",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1320,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-020"
+        },
+        {
+          "caseId": "DISC-020",
+          "variation": "creator-paid-product-cart-deduplication-and-buy-now",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1321,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-020"
+        },
+        {
+          "caseId": "DISC-020",
+          "variation": "admin-paid-product-cart-deduplication-and-buy-now",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 993,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-020"
+        },
+        {
+          "caseId": "DISC-020",
+          "variation": "guest-fresh-buy-now-retains-one-cart-entry-after-admin-sign-in",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1133,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-020"
+        },
+        {
+          "caseId": "DISC-023",
+          "variation": "guest-consultation-metadata-and-access-do-not-create-booking-controls",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 742,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-023"
+        },
+        {
+          "caseId": "DISC-023",
+          "variation": "user-consultation-metadata-and-access-do-not-create-booking-controls",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1501,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-023"
+        },
+        {
+          "caseId": "DISC-023",
+          "variation": "creator-consultation-metadata-and-access-do-not-create-booking-controls",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1487,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-023"
+        },
+        {
+          "caseId": "DISC-023",
+          "variation": "admin-consultation-metadata-and-access-do-not-create-booking-controls",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1509,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-023"
+        },
+        {
+          "caseId": "DISC-015",
+          "variation": "owner-draft-public-guard-and-private-preview-are-separate",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2723,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-015"
+        },
+        {
+          "caseId": "DISC-015",
+          "variation": "owner-hidden-public-guard-and-private-preview-are-separate",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2771,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-015"
+        },
+        {
+          "caseId": "DISC-021",
+          "variation": "guest-stored-article-formatting-is-safe-and-protected",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 799,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-021"
+        },
+        {
+          "caseId": "DISC-022",
+          "variation": "guest-course-reader-and-library-have-no-progress-or-quiz-player",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 565,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-022"
+        },
+        {
+          "caseId": "DISC-021",
+          "variation": "user-stored-article-formatting-is-safe-and-protected",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1397,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-021"
+        },
+        {
+          "caseId": "DISC-022",
+          "variation": "user-course-reader-and-library-have-no-progress-or-quiz-player",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1621,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-022"
+        },
+        {
+          "caseId": "DISC-021",
+          "variation": "creator-stored-article-formatting-is-safe-and-protected",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1402,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-021"
+        },
+        {
+          "caseId": "DISC-022",
+          "variation": "creator-course-reader-and-library-have-no-progress-or-quiz-player",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1631,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-022"
+        },
+        {
+          "caseId": "DISC-021",
+          "variation": "admin-stored-article-formatting-is-safe-and-protected",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1394,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-021"
+        },
+        {
+          "caseId": "DISC-022",
+          "variation": "admin-course-reader-and-library-have-no-progress-or-quiz-player",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1622,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-022"
+        },
+        {
+          "caseId": "DISC-006",
+          "variation": "guest-autocomplete-trim-threshold-request-contract-and-clear",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1454,
+          "path": "e2e/specs/search-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-006"
+        },
+        {
+          "caseId": "DISC-007",
+          "variation": "guest-keyboard-wraparound-and-pointer-selection-open-encoded-search",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 779,
+          "path": "e2e/specs/search-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-007"
+        },
+        {
+          "caseId": "DISC-006",
+          "variation": "user-autocomplete-trim-threshold-request-contract-and-clear",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1811,
+          "path": "e2e/specs/search-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-006"
+        },
+        {
+          "caseId": "DISC-007",
+          "variation": "user-keyboard-wraparound-and-pointer-selection-open-encoded-search",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1237,
+          "path": "e2e/specs/search-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-007"
+        },
+        {
+          "caseId": "DISC-006",
+          "variation": "creator-autocomplete-trim-threshold-request-contract-and-clear",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1829,
+          "path": "e2e/specs/search-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-006"
+        },
+        {
+          "caseId": "DISC-007",
+          "variation": "creator-keyboard-wraparound-and-pointer-selection-open-encoded-search",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1152,
+          "path": "e2e/specs/search-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-007"
+        },
+        {
+          "caseId": "DISC-006",
+          "variation": "admin-autocomplete-trim-threshold-request-contract-and-clear",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1826,
+          "path": "e2e/specs/search-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-006"
+        },
+        {
+          "caseId": "DISC-007",
+          "variation": "admin-keyboard-wraparound-and-pointer-selection-open-encoded-search",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1147,
+          "path": "e2e/specs/search-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-007"
+        },
+        {
+          "caseId": "DISC-002",
+          "variation": "guest-successful-public-catalogue-must-survive-session-bootstrap",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 896,
+          "failedStep": "Successful public catalogue remains visible after ordinary session bootstrap",
+          "observations": {
+            "explore-bootstrap-statuses": "200,1,1,0"
+          },
+          "issue": "QA-005",
+          "path": "e2e/specs/explore-bootstrap.spec.ts",
+          "assertionLine": 55,
+          "rerun": "npm run qa:local -- --case DISC-002"
+        },
+        {
+          "caseId": "DISC-002",
+          "variation": "user-successful-public-catalogue-must-survive-session-bootstrap",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1194,
+          "failedStep": "Successful public catalogue remains visible after ordinary session bootstrap",
+          "observations": {
+            "explore-bootstrap-statuses": "200,1,1,0"
+          },
+          "issue": "QA-005",
+          "path": "e2e/specs/explore-bootstrap.spec.ts",
+          "assertionLine": 55,
+          "rerun": "npm run qa:local -- --case DISC-002"
+        },
+        {
+          "caseId": "DISC-002",
+          "variation": "creator-successful-public-catalogue-must-survive-session-bootstrap",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1196,
+          "failedStep": "Successful public catalogue remains visible after ordinary session bootstrap",
+          "observations": {
+            "explore-bootstrap-statuses": "200,1,1,0"
+          },
+          "issue": "QA-005",
+          "path": "e2e/specs/explore-bootstrap.spec.ts",
+          "assertionLine": 55,
+          "rerun": "npm run qa:local -- --case DISC-002"
+        },
+        {
+          "caseId": "DISC-002",
+          "variation": "admin-successful-public-catalogue-must-survive-session-bootstrap",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1189,
+          "failedStep": "Successful public catalogue remains visible after ordinary session bootstrap",
+          "observations": {
+            "explore-bootstrap-statuses": "200,1,1,0"
+          },
+          "issue": "QA-005",
+          "path": "e2e/specs/explore-bootstrap.spec.ts",
+          "assertionLine": 55,
+          "rerun": "npm run qa:local -- --case DISC-002"
+        },
+        {
+          "caseId": "DISC-001",
+          "variation": "guest-course-real-summary-cart-and-wishlist-acceptance",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1250,
+          "failedStep": "Explore adds one Cart entry and toggles Wishlist for the real summary",
+          "observations": {
+            "collection-summary-fields": "1,0,0,1,0,1"
+          },
+          "issue": "QA-002",
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "assertionLine": 87,
+          "rerun": "npm run qa:local -- --case DISC-001"
+        },
+        {
+          "caseId": "DISC-001",
+          "variation": "guest-download-real-summary-cart-and-wishlist-acceptance",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1296,
+          "failedStep": "Explore adds one Cart entry and toggles Wishlist for the real summary",
+          "observations": {
+            "collection-summary-fields": "1,0,0,1,0,1"
+          },
+          "issue": "QA-002",
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "assertionLine": 87,
+          "rerun": "npm run qa:local -- --case DISC-001"
+        },
+        {
+          "caseId": "DISC-001",
+          "variation": "guest-consultation-real-summary-cart-and-wishlist-acceptance",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1252,
+          "failedStep": "Explore adds one Cart entry and toggles Wishlist for the real summary",
+          "observations": {
+            "collection-summary-fields": "1,1,0,0,0,1"
+          },
+          "issue": "QA-011",
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "assertionLine": 87,
+          "rerun": "npm run qa:local -- --case DISC-001"
+        },
+        {
+          "caseId": "DISC-001",
+          "variation": "user-course-real-summary-cart-and-wishlist-acceptance",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1597,
+          "failedStep": "Explore adds one Cart entry and toggles Wishlist for the real summary",
+          "observations": {
+            "collection-summary-fields": "1,0,0,1,0,1"
+          },
+          "issue": "QA-002",
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "assertionLine": 87,
+          "rerun": "npm run qa:local -- --case DISC-001"
+        },
+        {
+          "caseId": "DISC-001",
+          "variation": "user-download-real-summary-cart-and-wishlist-acceptance",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1621,
+          "failedStep": "Explore adds one Cart entry and toggles Wishlist for the real summary",
+          "observations": {
+            "collection-summary-fields": "1,0,0,1,0,1"
+          },
+          "issue": "QA-002",
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "assertionLine": 87,
+          "rerun": "npm run qa:local -- --case DISC-001"
+        },
+        {
+          "caseId": "DISC-001",
+          "variation": "user-consultation-real-summary-cart-and-wishlist-acceptance",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1594,
+          "failedStep": "Explore adds one Cart entry and toggles Wishlist for the real summary",
+          "observations": {
+            "collection-summary-fields": "1,1,0,0,0,1"
+          },
+          "issue": "QA-011",
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "assertionLine": 87,
+          "rerun": "npm run qa:local -- --case DISC-001"
+        },
+        {
+          "caseId": "DISC-001",
+          "variation": "creator-course-real-summary-cart-and-wishlist-acceptance",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1599,
+          "failedStep": "Explore adds one Cart entry and toggles Wishlist for the real summary",
+          "observations": {
+            "collection-summary-fields": "1,0,0,1,0,1"
+          },
+          "issue": "QA-002",
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "assertionLine": 87,
+          "rerun": "npm run qa:local -- --case DISC-001"
+        },
+        {
+          "caseId": "DISC-001",
+          "variation": "creator-download-real-summary-cart-and-wishlist-acceptance",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1640,
+          "failedStep": "Explore adds one Cart entry and toggles Wishlist for the real summary",
+          "observations": {
+            "collection-summary-fields": "1,0,0,1,0,1"
+          },
+          "issue": "QA-002",
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "assertionLine": 87,
+          "rerun": "npm run qa:local -- --case DISC-001"
+        },
+        {
+          "caseId": "DISC-001",
+          "variation": "creator-consultation-real-summary-cart-and-wishlist-acceptance",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1594,
+          "failedStep": "Explore adds one Cart entry and toggles Wishlist for the real summary",
+          "observations": {
+            "collection-summary-fields": "1,1,0,0,0,1"
+          },
+          "issue": "QA-011",
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "assertionLine": 87,
+          "rerun": "npm run qa:local -- --case DISC-001"
+        },
+        {
+          "caseId": "DISC-001",
+          "variation": "admin-course-real-summary-cart-and-wishlist-acceptance",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1612,
+          "failedStep": "Explore adds one Cart entry and toggles Wishlist for the real summary",
+          "observations": {
+            "collection-summary-fields": "1,0,0,1,0,1"
+          },
+          "issue": "QA-002",
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "assertionLine": 87,
+          "rerun": "npm run qa:local -- --case DISC-001"
+        },
+        {
+          "caseId": "DISC-001",
+          "variation": "admin-download-real-summary-cart-and-wishlist-acceptance",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1638,
+          "failedStep": "Explore adds one Cart entry and toggles Wishlist for the real summary",
+          "observations": {
+            "collection-summary-fields": "1,0,0,1,0,1"
+          },
+          "issue": "QA-002",
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "assertionLine": 87,
+          "rerun": "npm run qa:local -- --case DISC-001"
+        },
+        {
+          "caseId": "DISC-001",
+          "variation": "admin-consultation-real-summary-cart-and-wishlist-acceptance",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1604,
+          "failedStep": "Explore adds one Cart entry and toggles Wishlist for the real summary",
+          "observations": {
+            "collection-summary-fields": "1,1,0,0,0,1"
+          },
+          "issue": "QA-011",
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "assertionLine": 87,
+          "rerun": "npm run qa:local -- --case DISC-001"
+        },
+        {
+          "caseId": "DISC-009",
+          "variation": "guest-match-and-pagination",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 822,
+          "failedStep": "Verify pagination metadata and Next on the first page",
+          "observations": {
+            "pagination-metadata": "[[20,1,1],[40,2,1],[43,3,1]]"
+          },
+          "issue": "BUG-013",
+          "path": "e2e/specs/pagination.spec.ts",
+          "assertionLine": 70,
+          "rerun": "npm run qa:local -- --case DISC-009"
+        },
+        {
+          "caseId": "DISC-009",
+          "variation": "user-match-and-pagination",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1179,
+          "failedStep": "Verify pagination metadata and Next on the first page",
+          "observations": {
+            "pagination-metadata": "[[20,1,1],[40,2,1],[43,3,1]]"
+          },
+          "issue": "BUG-013",
+          "path": "e2e/specs/pagination.spec.ts",
+          "assertionLine": 70,
+          "rerun": "npm run qa:local -- --case DISC-009"
+        },
+        {
+          "caseId": "DISC-009",
+          "variation": "creator-match-and-pagination",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1183,
+          "failedStep": "Verify pagination metadata and Next on the first page",
+          "observations": {
+            "pagination-metadata": "[[20,1,1],[40,2,1],[43,3,1]]"
+          },
+          "issue": "BUG-013",
+          "path": "e2e/specs/pagination.spec.ts",
+          "assertionLine": 70,
+          "rerun": "npm run qa:local -- --case DISC-009"
+        },
+        {
+          "caseId": "DISC-009",
+          "variation": "admin-match-and-pagination",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1171,
+          "failedStep": "Verify pagination metadata and Next on the first page",
+          "observations": {
+            "pagination-metadata": "[[20,1,1],[40,2,1],[43,3,1]]"
+          },
+          "issue": "BUG-013",
+          "path": "e2e/specs/pagination.spec.ts",
+          "assertionLine": 70,
+          "rerun": "npm run qa:local -- --case DISC-009"
+        },
+        {
+          "caseId": "DISC-020",
+          "variation": "guest-paid-product-without-thumbnail-can-be-added",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 870,
+          "failedStep": "Cart accepts the paid Product without requiring a thumbnail",
+          "issue": "QA-008",
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "assertionLine": 420,
+          "rerun": "npm run qa:local -- --case DISC-020"
+        },
+        {
+          "caseId": "DISC-020",
+          "variation": "user-paid-product-without-thumbnail-can-be-added",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1289,
+          "failedStep": "Cart accepts the paid Product without requiring a thumbnail",
+          "issue": "QA-008",
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "assertionLine": 420,
+          "rerun": "npm run qa:local -- --case DISC-020"
+        },
+        {
+          "caseId": "DISC-020",
+          "variation": "creator-paid-product-without-thumbnail-can-be-added",
+          "environment": "local-full-stack-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1293,
+          "failedStep": "Cart accepts the paid Product without requiring a thumbnail",
+          "issue": "QA-008",
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "assertionLine": 420,
+          "rerun": "npm run qa:local -- --case DISC-020"
+        },
+        {
+          "caseId": "DISC-014",
+          "variation": "guest-valid-product-response-survives-cold-session-bootstrap",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 848,
+          "failedStep": "Published Product remains visible after the real session resolves",
+          "observations": {
+            "public-product-bootstrap": "200,1,1,0,1"
+          },
+          "issue": "QA-007",
+          "path": "e2e/specs/public-product-navigation.spec.ts",
+          "assertionLine": 118,
+          "rerun": "npm run qa:local -- --case DISC-014"
+        },
+        {
+          "caseId": "DISC-014",
+          "variation": "user-valid-product-response-survives-cold-session-bootstrap",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1212,
+          "failedStep": "Published Product remains visible after the real session resolves",
+          "observations": {
+            "public-product-bootstrap": "200,1,1,0,1"
+          },
+          "issue": "QA-007",
+          "path": "e2e/specs/public-product-navigation.spec.ts",
+          "assertionLine": 118,
+          "rerun": "npm run qa:local -- --case DISC-014"
+        },
+        {
+          "caseId": "DISC-014",
+          "variation": "creator-valid-product-response-survives-cold-session-bootstrap",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1210,
+          "failedStep": "Published Product remains visible after the real session resolves",
+          "observations": {
+            "public-product-bootstrap": "200,1,1,0,1"
+          },
+          "issue": "QA-007",
+          "path": "e2e/specs/public-product-navigation.spec.ts",
+          "assertionLine": 118,
+          "rerun": "npm run qa:local -- --case DISC-014"
+        },
+        {
+          "caseId": "DISC-014",
+          "variation": "admin-valid-product-response-survives-cold-session-bootstrap",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 1220,
+          "failedStep": "Published Product remains visible after the real session resolves",
+          "observations": {
+            "public-product-bootstrap": "200,1,1,0,1"
+          },
+          "issue": "QA-007",
+          "path": "e2e/specs/public-product-navigation.spec.ts",
+          "assertionLine": 118,
+          "rerun": "npm run qa:local -- --case DISC-014"
+        },
+        {
+          "caseId": "DISC-002",
+          "variation": "guest-http-loading-error-and-reload-recovery-with-catalogue-first-schedule",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 875,
+          "path": "e2e/specs/explore-bootstrap.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-002"
+        },
+        {
+          "caseId": "DISC-002",
+          "variation": "guest-network-loading-error-and-reload-recovery-with-catalogue-first-schedule",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 715,
+          "path": "e2e/specs/explore-bootstrap.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-002"
+        },
+        {
+          "caseId": "DISC-003",
+          "variation": "guest-controlled-empty-catalogue-retains-intro-without-fabricated-cards",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 500,
+          "path": "e2e/specs/explore-bootstrap.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-003"
+        },
+        {
+          "caseId": "DISC-002",
+          "variation": "user-http-loading-error-and-reload-recovery-with-catalogue-first-schedule",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1182,
+          "path": "e2e/specs/explore-bootstrap.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-002"
+        },
+        {
+          "caseId": "DISC-002",
+          "variation": "user-network-loading-error-and-reload-recovery-with-catalogue-first-schedule",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1170,
+          "path": "e2e/specs/explore-bootstrap.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-002"
+        },
+        {
+          "caseId": "DISC-003",
+          "variation": "user-controlled-empty-catalogue-retains-intro-without-fabricated-cards",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 947,
+          "path": "e2e/specs/explore-bootstrap.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-003"
+        },
+        {
+          "caseId": "DISC-002",
+          "variation": "creator-http-loading-error-and-reload-recovery-with-catalogue-first-schedule",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1168,
+          "path": "e2e/specs/explore-bootstrap.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-002"
+        },
+        {
+          "caseId": "DISC-002",
+          "variation": "creator-network-loading-error-and-reload-recovery-with-catalogue-first-schedule",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1163,
+          "path": "e2e/specs/explore-bootstrap.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-002"
+        },
+        {
+          "caseId": "DISC-003",
+          "variation": "creator-controlled-empty-catalogue-retains-intro-without-fabricated-cards",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 842,
+          "path": "e2e/specs/explore-bootstrap.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-003"
+        },
+        {
+          "caseId": "DISC-002",
+          "variation": "admin-http-loading-error-and-reload-recovery-with-catalogue-first-schedule",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1164,
+          "path": "e2e/specs/explore-bootstrap.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-002"
+        },
+        {
+          "caseId": "DISC-002",
+          "variation": "admin-network-loading-error-and-reload-recovery-with-catalogue-first-schedule",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1160,
+          "path": "e2e/specs/explore-bootstrap.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-002"
+        },
+        {
+          "caseId": "DISC-003",
+          "variation": "admin-controlled-empty-catalogue-retains-intro-without-fabricated-cards",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 955,
+          "path": "e2e/specs/explore-bootstrap.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-003"
+        },
+        {
+          "caseId": "DISC-001",
+          "variation": "guest-cart-deduplicates-and-wishlist-toggles-with-accepted-summary",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 942,
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-001"
+        },
+        {
+          "caseId": "DISC-001",
+          "variation": "user-cart-deduplicates-and-wishlist-toggles-with-accepted-summary",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1291,
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-001"
+        },
+        {
+          "caseId": "DISC-001",
+          "variation": "creator-cart-deduplicates-and-wishlist-toggles-with-accepted-summary",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1293,
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-001"
+        },
+        {
+          "caseId": "DISC-001",
+          "variation": "admin-cart-deduplicates-and-wishlist-toggles-with-accepted-summary",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1296,
+          "path": "e2e/specs/explore-catalog-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-001"
+        },
+        {
+          "caseId": "LAND-012",
+          "variation": "owner-course-dependency-failure-and-recovery",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1001,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-012"
+        },
+        {
+          "caseId": "LAND-012",
+          "variation": "admin-course-dependency-failure-and-recovery",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1004,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-012"
+        },
+        {
+          "caseId": "LAND-012",
+          "variation": "owner-download-dependency-failure-and-recovery",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 995,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-012"
+        },
+        {
+          "caseId": "LAND-012",
+          "variation": "admin-download-dependency-failure-and-recovery",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 987,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-012"
+        },
+        {
+          "caseId": "LAND-012",
+          "variation": "owner-consultation-dependency-failure-and-recovery",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 989,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-012"
+        },
+        {
+          "caseId": "LAND-012",
+          "variation": "admin-consultation-dependency-failure-and-recovery",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 996,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-012"
+        },
+        {
+          "caseId": "LAND-012",
+          "variation": "owner-membership-dependency-failure-and-recovery",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1001,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-012"
+        },
+        {
+          "caseId": "LAND-012",
+          "variation": "admin-membership-dependency-failure-and-recovery",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 988,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-012"
+        },
+        {
+          "caseId": "LAND-009",
+          "variation": "builder-distinguishes-product-config-and-save-failures-and-retries",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1553,
+          "path": "e2e/specs/landing-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case LAND-009"
+        },
+        {
+          "caseId": "STORE-005",
+          "variation": "guest-second-store-loading-failure-and-reload",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1442,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-005"
+        },
+        {
+          "caseId": "STORE-005",
+          "variation": "user-second-store-loading-failure-and-reload",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1807,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-005"
+        },
+        {
+          "caseId": "STORE-005",
+          "variation": "creator-second-store-loading-failure-and-reload",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1809,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-005"
+        },
+        {
+          "caseId": "STORE-005",
+          "variation": "admin-second-store-loading-failure-and-reload",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1814,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-005"
+        },
+        {
+          "caseId": "STORE-010",
+          "variation": "failed-save-keeps-draft-and-retry-persists",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 2179,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-010"
+        },
+        {
+          "caseId": "STORE-013",
+          "variation": "controlled-denial-clears-previous-clipboard-feedback",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1004,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-013"
+        },
+        {
+          "caseId": "STORE-019",
+          "variation": "guest-contact-links-distinguish-explicit-public-email-from-login-email",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1279,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-019"
+        },
+        {
+          "caseId": "STORE-021",
+          "variation": "guest-landing-omits-visible-about-and-creator-when-data-is-empty",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 577,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-021"
+        },
+        {
+          "caseId": "STORE-021",
+          "variation": "admin-private-preview-omits-empty-about-and-unavailable-creator",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 876,
+          "path": "e2e/specs/presentation.spec.ts",
+          "rerun": "npm run qa:local -- --case STORE-021"
+        },
+        {
+          "caseId": "DISC-013",
+          "variation": "guest-legacy-route-matches-real-product-type-and-canonicalizes-mismatch",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1199,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-013"
+        },
+        {
+          "caseId": "DISC-013",
+          "variation": "user-legacy-route-matches-real-product-type-and-canonicalizes-mismatch",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1553,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-013"
+        },
+        {
+          "caseId": "DISC-013",
+          "variation": "creator-legacy-route-matches-real-product-type-and-canonicalizes-mismatch",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1553,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-013"
+        },
+        {
+          "caseId": "DISC-013",
+          "variation": "admin-legacy-route-matches-real-product-type-and-canonicalizes-mismatch",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1549,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-013"
+        },
+        {
+          "caseId": "DISC-015",
+          "variation": "guest-draft-download-direct-url-stays-private",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 465,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-015"
+        },
+        {
+          "caseId": "DISC-015",
+          "variation": "guest-draft-membership-direct-url-stays-private",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 466,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-015"
+        },
+        {
+          "caseId": "DISC-014",
+          "variation": "guest-unknown-product-direct-and-reload-render-unavailable",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 471,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-014"
+        },
+        {
+          "caseId": "DISC-016",
+          "variation": "guest-online-public-fallback-preserves-real-metadata",
+          "environment": "local-controlled-browser",
+          "outcome": "FAILED",
+          "durationMs": 5672,
+          "failedStep": "Assertion at line 295",
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "assertionLine": 295,
+          "numericMismatch": {
+            "expected": 0,
+            "actual": 1
+          },
+          "rerun": "npm run qa:local -- --case DISC-016"
+        },
+        {
+          "caseId": "DISC-016",
+          "variation": "guest-creator-public-fallback-preserves-real-metadata",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 660,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-016"
+        },
+        {
+          "caseId": "DISC-016",
+          "variation": "guest-config-public-fallback-preserves-real-metadata",
+          "environment": "local-controlled-browser",
+          "outcome": "FAILED",
+          "durationMs": 5586,
+          "failedStep": "Assertion at line 295",
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "assertionLine": 295,
+          "numericMismatch": {
+            "expected": 0,
+            "actual": 1
+          },
+          "rerun": "npm run qa:local -- --case DISC-016"
+        },
+        {
+          "caseId": "DISC-016",
+          "variation": "guest-both-public-fallback-preserves-real-metadata",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 662,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-016"
+        },
+        {
+          "caseId": "DISC-016",
+          "variation": "user-online-public-fallback-preserves-real-metadata",
+          "environment": "local-controlled-browser",
+          "outcome": "FAILED",
+          "durationMs": 6016,
+          "failedStep": "Assertion at line 295",
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "assertionLine": 295,
+          "numericMismatch": {
+            "expected": 0,
+            "actual": 1
+          },
+          "rerun": "npm run qa:local -- --case DISC-016"
+        },
+        {
+          "caseId": "DISC-016",
+          "variation": "user-creator-public-fallback-preserves-real-metadata",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1106,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-016"
+        },
+        {
+          "caseId": "DISC-016",
+          "variation": "user-config-public-fallback-preserves-real-metadata",
+          "environment": "local-controlled-browser",
+          "outcome": "FAILED",
+          "durationMs": 6024,
+          "failedStep": "Assertion at line 295",
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "assertionLine": 295,
+          "numericMismatch": {
+            "expected": 0,
+            "actual": 1
+          },
+          "rerun": "npm run qa:local -- --case DISC-016"
+        },
+        {
+          "caseId": "DISC-016",
+          "variation": "user-both-public-fallback-preserves-real-metadata",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1106,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-016"
+        },
+        {
+          "caseId": "DISC-016",
+          "variation": "creator-online-public-fallback-preserves-real-metadata",
+          "environment": "local-controlled-browser",
+          "outcome": "FAILED",
+          "durationMs": 6018,
+          "failedStep": "Assertion at line 295",
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "assertionLine": 295,
+          "numericMismatch": {
+            "expected": 0,
+            "actual": 1
+          },
+          "rerun": "npm run qa:local -- --case DISC-016"
+        },
+        {
+          "caseId": "DISC-016",
+          "variation": "creator-creator-public-fallback-preserves-real-metadata",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1112,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-016"
+        },
+        {
+          "caseId": "DISC-016",
+          "variation": "creator-config-public-fallback-preserves-real-metadata",
+          "environment": "local-controlled-browser",
+          "outcome": "FAILED",
+          "durationMs": 6015,
+          "failedStep": "Assertion at line 295",
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "assertionLine": 295,
+          "numericMismatch": {
+            "expected": 0,
+            "actual": 1
+          },
+          "rerun": "npm run qa:local -- --case DISC-016"
+        },
+        {
+          "caseId": "DISC-016",
+          "variation": "creator-both-public-fallback-preserves-real-metadata",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1106,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-016"
+        },
+        {
+          "caseId": "DISC-016",
+          "variation": "admin-online-public-fallback-preserves-real-metadata",
+          "environment": "local-controlled-browser",
+          "outcome": "FAILED",
+          "durationMs": 6012,
+          "failedStep": "Assertion at line 295",
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "assertionLine": 295,
+          "numericMismatch": {
+            "expected": 0,
+            "actual": 1
+          },
+          "rerun": "npm run qa:local -- --case DISC-016"
+        },
+        {
+          "caseId": "DISC-016",
+          "variation": "admin-creator-public-fallback-preserves-real-metadata",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1107,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-016"
+        },
+        {
+          "caseId": "DISC-016",
+          "variation": "admin-config-public-fallback-preserves-real-metadata",
+          "environment": "local-controlled-browser",
+          "outcome": "FAILED",
+          "durationMs": 6013,
+          "failedStep": "Assertion at line 295",
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "assertionLine": 295,
+          "numericMismatch": {
+            "expected": 0,
+            "actual": 1
+          },
+          "rerun": "npm run qa:local -- --case DISC-016"
+        },
+        {
+          "caseId": "DISC-016",
+          "variation": "admin-both-public-fallback-preserves-real-metadata",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1103,
+          "path": "e2e/specs/public-product-behavior.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-016"
+        },
+        {
+          "caseId": "DISC-014",
+          "variation": "guest-http-next-product-clears-stale-detail-and-reloads",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 860,
+          "path": "e2e/specs/public-product-navigation.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-014"
+        },
+        {
+          "caseId": "DISC-014",
+          "variation": "guest-network-next-product-clears-stale-detail-and-reloads",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 861,
+          "path": "e2e/specs/public-product-navigation.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-014"
+        },
+        {
+          "caseId": "DISC-014",
+          "variation": "user-http-next-product-clears-stale-detail-and-reloads",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1195,
+          "path": "e2e/specs/public-product-navigation.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-014"
+        },
+        {
+          "caseId": "DISC-014",
+          "variation": "user-network-next-product-clears-stale-detail-and-reloads",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1194,
+          "path": "e2e/specs/public-product-navigation.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-014"
+        },
+        {
+          "caseId": "DISC-014",
+          "variation": "creator-http-next-product-clears-stale-detail-and-reloads",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1195,
+          "path": "e2e/specs/public-product-navigation.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-014"
+        },
+        {
+          "caseId": "DISC-014",
+          "variation": "creator-network-next-product-clears-stale-detail-and-reloads",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1197,
+          "path": "e2e/specs/public-product-navigation.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-014"
+        },
+        {
+          "caseId": "DISC-014",
+          "variation": "admin-http-next-product-clears-stale-detail-and-reloads",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1191,
+          "path": "e2e/specs/public-product-navigation.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-014"
+        },
+        {
+          "caseId": "DISC-014",
+          "variation": "admin-network-next-product-clears-stale-detail-and-reloads",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1286,
+          "path": "e2e/specs/public-product-navigation.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-014"
+        },
+        {
+          "caseId": "DISC-008",
+          "variation": "guest-escape-outside-click-error-and-query-recovery",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 9525,
+          "path": "e2e/specs/search-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-008"
+        },
+        {
+          "caseId": "DISC-010",
+          "variation": "guest-zero-results-loading-outage-and-reload-recovery-stay-distinct",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 8659,
+          "path": "e2e/specs/search-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-010"
+        },
+        {
+          "caseId": "DISC-008",
+          "variation": "user-escape-outside-click-error-and-query-recovery",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 9854,
+          "path": "e2e/specs/search-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-008"
+        },
+        {
+          "caseId": "DISC-010",
+          "variation": "user-zero-results-loading-outage-and-reload-recovery-stay-distinct",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 9027,
+          "path": "e2e/specs/search-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-010"
+        },
+        {
+          "caseId": "DISC-008",
+          "variation": "creator-escape-outside-click-error-and-query-recovery",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 9884,
+          "path": "e2e/specs/search-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-008"
+        },
+        {
+          "caseId": "DISC-010",
+          "variation": "creator-zero-results-loading-outage-and-reload-recovery-stay-distinct",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 9042,
+          "path": "e2e/specs/search-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-010"
+        },
+        {
+          "caseId": "DISC-008",
+          "variation": "admin-escape-outside-click-error-and-query-recovery",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 9869,
+          "path": "e2e/specs/search-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-008"
+        },
+        {
+          "caseId": "DISC-010",
+          "variation": "admin-zero-results-loading-outage-and-reload-recovery-stay-distinct",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 9034,
+          "path": "e2e/specs/search-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-010"
+        }
+      ]
+    }
+  ]
+}

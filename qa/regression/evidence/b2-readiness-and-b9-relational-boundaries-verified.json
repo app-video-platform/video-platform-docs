@@ -1,0 +1,202 @@
+{
+  "note": "Real browser authoring links and publication, plus migrated PostgreSQL order and cascade rechecks.",
+  "runs": [
+    {
+      "run": {
+        "runId": "dd553494f227",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "ENV-011",
+          "http-only": true
+        },
+        "commerce": "fake-auto-success",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": false,
+        "stages": {
+          "databaseMs": 1126,
+          "storageMs": 2155,
+          "frontendMs": 0,
+          "backendMs": 5673,
+          "setupMs": 9087,
+          "testsMs": 2734,
+          "cleanupMs": 804,
+          "wallMs": 12626
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "ENV-011",
+          "variation": "refunded-course-deletion-preserves-historical-order-and-removes-authoring-data",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 794,
+          "path": "e2e/specs/environment-journeys.spec.ts",
+          "rerun": "npm run qa:local -- --case ENV-011 --http-only"
+        },
+        {
+          "caseId": "ENV-011",
+          "variation": "refunded-download-deletion-preserves-historical-order-and-removes-authoring-data",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 711,
+          "path": "e2e/specs/environment-journeys.spec.ts",
+          "rerun": "npm run qa:local -- --case ENV-011 --http-only"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "038df5c95f0a",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "PROD-020"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1094,
+          "storageMs": 1928,
+          "backendMs": 5875,
+          "frontendMs": 19953,
+          "setupMs": 23100,
+          "testsMs": 9006,
+          "cleanupMs": 815,
+          "wallMs": 32922
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "PROD-020",
+          "variation": "course-blocking-links-and-warning-only-publication",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2372,
+          "path": "e2e/specs/product-publication.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-020"
+        },
+        {
+          "caseId": "PROD-020",
+          "variation": "download-blocking-links-and-warning-only-publication",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2282,
+          "path": "e2e/specs/product-publication.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-020"
+        },
+        {
+          "caseId": "PROD-020",
+          "variation": "consultation-blocking-links-and-warning-only-publication",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2786,
+          "path": "e2e/specs/product-publication.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-020"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "f847ca45cc56",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "ENV-011",
+          "http-only": true
+        },
+        "commerce": "fake-auto-success",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": false,
+        "stages": {
+          "databaseMs": 1164,
+          "storageMs": 1894,
+          "frontendMs": 0,
+          "backendMs": 5674,
+          "setupMs": 8843,
+          "testsMs": 4050,
+          "cleanupMs": 815,
+          "wallMs": 13708
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "ENV-011",
+          "variation": "refunded-course-deletion-preserves-historical-order-and-removes-authoring-data",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 812,
+          "path": "e2e/specs/environment-journeys.spec.ts",
+          "rerun": "npm run qa:local -- --case ENV-011 --http-only"
+        },
+        {
+          "caseId": "ENV-011",
+          "variation": "refunded-download-deletion-preserves-historical-order-and-removes-authoring-data",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 742,
+          "path": "e2e/specs/environment-journeys.spec.ts",
+          "rerun": "npm run qa:local -- --case ENV-011 --http-only"
+        },
+        {
+          "caseId": "ENV-011",
+          "variation": "owner-lesson-removal-cascades-quiz-definition-and-real-learner-attempt",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 587,
+          "path": "e2e/specs/environment-journeys.spec.ts",
+          "rerun": "npm run qa:local -- --case ENV-011 --http-only"
+        },
+        {
+          "caseId": "ENV-011",
+          "variation": "admin-lesson-removal-cascades-quiz-definition-and-real-learner-attempt",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 475,
+          "path": "e2e/specs/environment-journeys.spec.ts",
+          "rerun": "npm run qa:local -- --case ENV-011 --http-only"
+        }
+      ]
+    }
+  ]
+}

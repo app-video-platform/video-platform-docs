@@ -1,0 +1,133 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "b870fb133336",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "AUTH-022"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1503,
+          "backendMs": 8302,
+          "frontendMs": 29801,
+          "setupMs": 31551,
+          "testsMs": 4569,
+          "cleanupMs": 805,
+          "wallMs": 36926
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "AUTH-022",
+          "variation": "login-blocked-script-keeps-google-availability-scoped",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 433,
+          "path": "e2e/specs/auth-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-022"
+        },
+        {
+          "caseId": "AUTH-022",
+          "variation": "signup-blocked-script-keeps-google-availability-scoped",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 368,
+          "path": "e2e/specs/auth-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-022"
+        },
+        {
+          "caseId": "AUTH-022",
+          "variation": "login-late-script-keeps-google-availability-scoped",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 661,
+          "path": "e2e/specs/auth-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-022"
+        },
+        {
+          "caseId": "AUTH-022",
+          "variation": "signup-late-script-keeps-google-availability-scoped",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 596,
+          "path": "e2e/specs/auth-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-022"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "917e84eff3c9",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "AUTH-022",
+          "google-client-missing": true
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1515,
+          "backendMs": 8970,
+          "frontendMs": 27460,
+          "setupMs": 29140,
+          "testsMs": 3244,
+          "cleanupMs": 796,
+          "wallMs": 33181
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "AUTH-022",
+          "variation": "login-missing-client-keeps-google-availability-scoped",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 657,
+          "path": "e2e/specs/auth-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-022 --google-client-missing"
+        },
+        {
+          "caseId": "AUTH-022",
+          "variation": "signup-missing-client-keeps-google-availability-scoped",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 593,
+          "path": "e2e/specs/auth-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case AUTH-022 --google-client-missing"
+        }
+      ]
+    }
+  ]
+}

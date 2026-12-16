@@ -1,0 +1,204 @@
+{
+  "tool": "Jest",
+  "note": "33 passes in the real editor/Uppy restriction tests and existing/extended readiness utilities. Maximum File sizes are controlled metadata, not byte transfers.",
+  "results": [
+    {
+      "path": "src/domains/app/features/product-form/membership-content/membership-upload-restrictions.test.tsx",
+      "name": "VIDEO real uploader accepts the maximum metadata size",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/membership-content/membership-upload-restrictions.test.tsx",
+      "name": "VIDEO real uploader rejects above maximum metadata size",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/membership-content/membership-upload-restrictions.test.tsx",
+      "name": "RESOURCE real uploader accepts the maximum metadata size",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/membership-content/membership-upload-restrictions.test.tsx",
+      "name": "RESOURCE real uploader rejects above maximum metadata size",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/product-readiness/product-readiness.utils.test.ts",
+      "name": "evaluateProductReadiness blocks missing Product names and warns for missing thumbnails",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/product-readiness/product-readiness.utils.test.ts",
+      "name": "evaluateProductReadiness evaluates Course pricing and curriculum readiness",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/product-readiness/product-readiness.utils.test.ts",
+      "name": "evaluateProductReadiness requires confirmed Download files",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/product-readiness/product-readiness.utils.test.ts",
+      "name": "evaluateProductReadiness evaluates Consultation duration, method, location, availability, and calendar warning",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/product-readiness/product-readiness.utils.test.ts",
+      "name": "evaluateProductReadiness evaluates Membership pricing, loading, published access, draft warnings, and included Products",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/product-readiness/product-readiness.utils.test.ts",
+      "name": "evaluateProductReadiness rejects Membership blank name with otherwise published content",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/product-readiness/product-readiness.utils.test.ts",
+      "name": "evaluateProductReadiness rejects Membership zero price with otherwise published content",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/product-readiness/product-readiness.utils.test.ts",
+      "name": "evaluateProductReadiness rejects Membership negative price with otherwise published content",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/product-readiness/product-readiness.utils.test.ts",
+      "name": "evaluateProductReadiness rejects Membership unsupported interval with otherwise published content",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/product-readiness/product-readiness.utils.test.ts",
+      "name": "evaluateProductReadiness accepts Membership MONTH authoring readiness with a published Post",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/product-readiness/product-readiness.utils.test.ts",
+      "name": "evaluateProductReadiness accepts Membership YEAR authoring readiness with a published Post",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/membership-content/utils/membership-readiness.utils.test.ts",
+      "name": "evaluateMembershipReadiness marks an empty Membership as not publishable",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/membership-content/utils/membership-readiness.utils.test.ts",
+      "name": "evaluateMembershipReadiness blocks when the Membership name is missing",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/membership-content/utils/membership-readiness.utils.test.ts",
+      "name": "evaluateMembershipReadiness blocks when recurring price is invalid",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/membership-content/utils/membership-readiness.utils.test.ts",
+      "name": "evaluateMembershipReadiness blocks when there is no published access-ready entry",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/membership-content/utils/membership-readiness.utils.test.ts",
+      "name": "evaluateMembershipReadiness published Post satisfies the content requirement",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/membership-content/utils/membership-readiness.utils.test.ts",
+      "name": "evaluateMembershipReadiness published Video satisfies the content requirement",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/membership-content/utils/membership-readiness.utils.test.ts",
+      "name": "evaluateMembershipReadiness published Resource satisfies the content requirement",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/membership-content/utils/membership-readiness.utils.test.ts",
+      "name": "evaluateMembershipReadiness published included Course satisfies the content requirement",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/membership-content/utils/membership-readiness.utils.test.ts",
+      "name": "evaluateMembershipReadiness published included Download satisfies the content requirement",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/membership-content/utils/membership-readiness.utils.test.ts",
+      "name": "evaluateMembershipReadiness does not count Draft or Hidden content toward the content requirement",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/membership-content/utils/membership-readiness.utils.test.ts",
+      "name": "evaluateMembershipReadiness keeps warnings non-blocking",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/membership-content/utils/membership-readiness.utils.test.ts",
+      "name": "evaluateMembershipReadiness adds the NO_THUMBNAIL warning",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/membership-content/utils/membership-readiness.utils.test.ts",
+      "name": "evaluateMembershipReadiness adds the HAS_DRAFT_CONTENT warning",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/membership-content/utils/membership-readiness.utils.test.ts",
+      "name": "evaluateMembershipReadiness adds the HAS_HIDDEN_CONTENT warning",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/membership-content/utils/membership-readiness.utils.test.ts",
+      "name": "evaluateMembershipReadiness adds the NO_NATIVE_CONTENT warning",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/membership-content/utils/membership-readiness.utils.test.ts",
+      "name": "evaluateMembershipReadiness adds the NO_INCLUDED_PRODUCTS warning",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/membership-content/utils/membership-readiness.utils.test.ts",
+      "name": "evaluateMembershipReadiness does not mutate inputs",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/features/product-form/membership-content/utils/membership-readiness.utils.test.ts",
+      "name": "resolveMembershipIncludedProducts returns summaries in Membership entry order",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    }
+  ]
+}

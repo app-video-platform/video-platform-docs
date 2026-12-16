@@ -1,0 +1,77 @@
+{
+  "note": "Normal Guest discovery currently includes nonpublic summaries. The tests follow that actual card and verify full Product denial, separately from unavailable Membership publication, checkout and access propagation. They do not require summaries to be hidden.",
+  "runs": [
+    {
+      "run": {
+        "runId": "d4233c489678",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "MEM-021"
+        },
+        "commerce": "fake-auto-success",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 7289,
+          "backendMs": 42759,
+          "frontendMs": 114972,
+          "setupMs": 123093,
+          "testsMs": 12912,
+          "cleanupMs": 781,
+          "wallMs": 136788
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "MEM-021",
+          "variation": "owner-draft-authored-membership-has-no-publish-checkout-or-access-runtime",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 3167,
+          "path": "e2e/specs/membership-runtime.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-021 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "MEM-021",
+          "variation": "owner-hidden-authored-membership-has-no-publish-checkout-or-access-runtime",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2673,
+          "path": "e2e/specs/membership-runtime.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-021 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "MEM-021",
+          "variation": "admin-draft-authored-membership-has-no-publish-checkout-or-access-runtime",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2569,
+          "path": "e2e/specs/membership-runtime.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-021 --commerce fake-auto-success"
+        },
+        {
+          "caseId": "MEM-021",
+          "variation": "admin-hidden-authored-membership-has-no-publish-checkout-or-access-runtime",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 2554,
+          "path": "e2e/specs/membership-runtime.spec.ts",
+          "rerun": "npm run qa:local -- --case MEM-021 --commerce fake-auto-success"
+        }
+      ]
+    }
+  ]
+}

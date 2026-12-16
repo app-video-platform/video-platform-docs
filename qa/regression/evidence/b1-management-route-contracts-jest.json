@@ -1,0 +1,284 @@
+{
+  "tool": "Jest",
+  "passed": 46,
+  "revision": "4c381a86bfa1353dda131c80346736df31074d78",
+  "workingTree": true,
+  "results": [
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "AppRouter role routing resolves / to the admin dashboard for admins",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "AppRouter role routing resolves / to the creator dashboard for creators",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "AppRouter role routing resolves / to normal home for users",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "AppRouter role routing preserves the app-prefixed onboarding entry for CREATOR",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "AppRouter role routing preserves the app-prefixed onboarding entry for USER",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "AppRouter role routing preserves the app-prefixed onboarding entry for ADMIN",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "AppRouter role routing renders admin user management for admins",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "AppRouter role routing allows USER to reach the shared server-backed Library route",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "AppRouter role routing allows CREATOR to reach the shared server-backed Library route",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "AppRouter role routing allows ADMIN to reach the shared server-backed Library route",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "AppRouter role routing renders creator customer routes for creators",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "AppRouter role routing does not render Creator-only /customers route for admins",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "AppRouter role routing does not render Creator-only /customers/cust-1 route for admins",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "AppRouter role routing does not render Creator-only /sales route for admins",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "AppRouter role routing does not render Creator-only /analytics route for admins",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "AppRouter role routing does not render Creator-only /storefront route for admins",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "AppRouter role routing renders the Product Overview route without colliding with Product Workspace routes",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "AppRouter role routing renders the Creator Storefront route and redirects the legacy preview route",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "AppRouter role routing keeps the public Storefront route available to null",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "AppRouter role routing keeps the public Storefront route available to [ 'USER' ]",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "AppRouter role routing keeps the public Storefront route available to [ 'CREATOR' ]",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "AppRouter role routing keeps the public Storefront route available to [ 'ADMIN' ]",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "Management route authorization contracts NAV-004 CREATOR resolves permitted /products to Products list",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "Management route authorization contracts NAV-004 CREATOR resolves permitted /products/create to Product form",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "Management route authorization contracts NAV-004 CREATOR resolves permitted /products/edit/product-1 to Product form",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "Management route authorization contracts NAV-004 CREATOR resolves permitted /products/edit/COURSE/product-1 to Product form",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "Management route authorization contracts NAV-004 CREATOR resolves permitted /products/product-1 to Product overview",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "Management route authorization contracts NAV-004 CREATOR resolves permitted /products/product-1/landing-page to Product landing page builder",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "Management route authorization contracts NAV-004 CREATOR resolves permitted /products/product-1/preview to Product preview",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "Management route authorization contracts NAV-004 CREATOR resolves permitted /customers to Customers list",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "Management route authorization contracts NAV-004 CREATOR resolves permitted /customers/cust-1 to Customer detail",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "Management route authorization contracts NAV-004 CREATOR resolves permitted /sales to Sales",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "Management route authorization contracts NAV-004 CREATOR resolves permitted /analytics to Analytics",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "Management route authorization contracts NAV-004 CREATOR resolves permitted /storefront to Creator Storefront",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "Management route authorization contracts NAV-005 ADMIN resolves permitted /products to Products list",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "Management route authorization contracts NAV-005 ADMIN resolves permitted /products/create to Product form",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "Management route authorization contracts NAV-005 ADMIN resolves permitted /products/edit/product-1 to Product form",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "Management route authorization contracts NAV-005 ADMIN resolves permitted /products/edit/COURSE/product-1 to Product form",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "Management route authorization contracts NAV-005 ADMIN resolves permitted /products/product-1 to Product overview",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "Management route authorization contracts NAV-005 ADMIN resolves permitted /products/product-1/landing-page to Product landing page builder",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "Management route authorization contracts NAV-005 ADMIN resolves permitted /products/product-1/preview to Product preview",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "Management route authorization contracts NAV-005 ADMIN resolves permitted /admin to Admin dashboard",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "Management route authorization contracts NAV-005 ADMIN resolves permitted /admin/users to Admin users",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "Management route authorization contracts NAV-005 ADMIN resolves permitted /admin/products to Admin products",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "Management route authorization contracts NAV-005 ADMIN resolves permitted /admin/products/create to Product form",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/domains/app/routes/app-router.test.tsx",
+      "name": "Management route authorization contracts NAV-005 ADMIN resolves permitted /admin/audit to Admin audit",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    }
+  ]
+}

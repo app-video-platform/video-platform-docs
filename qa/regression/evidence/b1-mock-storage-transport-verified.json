@@ -1,0 +1,29 @@
+{
+  "tool": "Jest",
+  "results": [
+    {
+      "path": "src/core/api/services/uploads/upload-lifecycle.test.ts",
+      "name": "storage upload mock flag flag true and target mock-upload://download-section/file use request transport=false",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/uploads/upload-lifecycle.test.ts",
+      "name": "storage upload mock flag flag false and target mock-upload://download-section/file use request transport=true",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/uploads/upload-lifecycle.test.ts",
+      "name": "storage upload mock flag flag true and target https://storage.example.test/upload use request transport=true",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/core/api/services/uploads/upload-lifecycle.test.ts",
+      "name": "storage upload mock flag flag false and target https://storage.example.test/upload use request transport=true",
+      "environment": "local-frontend-simulation",
+      "outcome": "passed"
+    }
+  ]
+}

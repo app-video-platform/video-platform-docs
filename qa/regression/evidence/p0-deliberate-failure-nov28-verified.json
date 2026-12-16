@@ -1,0 +1,80 @@
+{
+  "runs": [
+    {
+      "run": {
+        "runId": "d9e8628a8abe",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "checkpoint": "runner",
+          "prove-failure": true
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1583,
+          "backendMs": 11132,
+          "frontendMs": 31973,
+          "setupMs": 33724,
+          "testsMs": 6419,
+          "cleanupMs": 805,
+          "wallMs": 40948
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": true,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "F0",
+          "variation": "identity-and-course",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 1101,
+          "path": "e2e/specs/runner.spec.ts",
+          "rerun": "npm run qa:local -- --fixture F0"
+        },
+        {
+          "caseId": "NAV-002",
+          "variation": "guest-products",
+          "environment": "local-full-stack-browser",
+          "outcome": "FAILED",
+          "durationMs": 511,
+          "failedStep": "P0 failure reporting probe",
+          "path": "e2e/specs/runner.spec.ts",
+          "assertionLine": 52,
+          "rerun": "npm run qa:local -- --case NAV-002"
+        },
+        {
+          "caseId": "SEC-004",
+          "variation": "valid-and-mismatched-csrf",
+          "environment": "local-postgresql-http",
+          "outcome": "PASS",
+          "durationMs": 213,
+          "path": "e2e/specs/runner.spec.ts",
+          "rerun": "npm run qa:local -- --case SEC-004"
+        },
+        {
+          "caseId": "PROD-008",
+          "variation": "creator-course-draft",
+          "environment": "local-full-stack-browser",
+          "outcome": "PASS",
+          "durationMs": 1205,
+          "path": "e2e/specs/runner.spec.ts",
+          "rerun": "npm run qa:local -- --case PROD-008"
+        }
+      ]
+    }
+  ]
+}

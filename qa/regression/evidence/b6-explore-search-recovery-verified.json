@@ -1,0 +1,320 @@
+{
+  "note": "Fresh corrected autocomplete failure/dismissal checks pass. Controlled Explore HTTP/network outage and reload controls pass; the exact successful-response cancellation schedule remains QA-005 KNOWN_FAIL. Empty catalogue is a controlled UI response, not a claim that the persisted global catalogue is empty.",
+  "runs": [
+    {
+      "run": {
+        "runId": "5a869f79593b",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "DISC-008"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 4729,
+          "backendMs": 34893,
+          "frontendMs": 109709,
+          "setupMs": 114914,
+          "testsMs": 53178,
+          "cleanupMs": 979,
+          "wallMs": 169073
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "DISC-008",
+          "variation": "guest-escape-outside-click-error-and-query-recovery",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 10603,
+          "path": "e2e/specs/search-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-008"
+        },
+        {
+          "caseId": "DISC-008",
+          "variation": "user-escape-outside-click-error-and-query-recovery",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 11643,
+          "path": "e2e/specs/search-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-008"
+        },
+        {
+          "caseId": "DISC-008",
+          "variation": "creator-escape-outside-click-error-and-query-recovery",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 11582,
+          "path": "e2e/specs/search-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-008"
+        },
+        {
+          "caseId": "DISC-008",
+          "variation": "admin-escape-outside-click-error-and-query-recovery",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 11508,
+          "path": "e2e/specs/search-browser.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-008"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "fde7f342b2c6",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "DISC-002"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 4202,
+          "backendMs": 27627,
+          "frontendMs": 81409,
+          "setupMs": 85990,
+          "testsMs": 13024,
+          "cleanupMs": 779,
+          "wallMs": 99794
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "DISC-002",
+          "variation": "guest-successful-public-catalogue-must-survive-session-bootstrap",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 626,
+          "failedStep": "Successful public catalogue remains visible after ordinary session bootstrap",
+          "observations": {
+            "explore-bootstrap-statuses": "200,1,1,0"
+          },
+          "issue": "QA-005",
+          "path": "e2e/specs/explore-bootstrap.spec.ts",
+          "assertionLine": 64,
+          "rerun": "npm run qa:local -- --case DISC-002"
+        },
+        {
+          "caseId": "DISC-002",
+          "variation": "user-successful-public-catalogue-must-survive-session-bootstrap",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 782,
+          "failedStep": "Successful public catalogue remains visible after ordinary session bootstrap",
+          "observations": {
+            "explore-bootstrap-statuses": "200,1,1,0"
+          },
+          "issue": "QA-005",
+          "path": "e2e/specs/explore-bootstrap.spec.ts",
+          "assertionLine": 64,
+          "rerun": "npm run qa:local -- --case DISC-002"
+        },
+        {
+          "caseId": "DISC-002",
+          "variation": "creator-successful-public-catalogue-must-survive-session-bootstrap",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 738,
+          "failedStep": "Successful public catalogue remains visible after ordinary session bootstrap",
+          "observations": {
+            "explore-bootstrap-statuses": "200,1,1,0"
+          },
+          "issue": "QA-005",
+          "path": "e2e/specs/explore-bootstrap.spec.ts",
+          "assertionLine": 64,
+          "rerun": "npm run qa:local -- --case DISC-002"
+        },
+        {
+          "caseId": "DISC-002",
+          "variation": "admin-successful-public-catalogue-must-survive-session-bootstrap",
+          "environment": "local-controlled-browser",
+          "outcome": "KNOWN_FAIL",
+          "durationMs": 729,
+          "failedStep": "Successful public catalogue remains visible after ordinary session bootstrap",
+          "observations": {
+            "explore-bootstrap-statuses": "200,1,1,0"
+          },
+          "issue": "QA-005",
+          "path": "e2e/specs/explore-bootstrap.spec.ts",
+          "assertionLine": 64,
+          "rerun": "npm run qa:local -- --case DISC-002"
+        },
+        {
+          "caseId": "DISC-002",
+          "variation": "guest-http-loading-error-and-reload-recovery-with-catalogue-first-schedule",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 577,
+          "path": "e2e/specs/explore-bootstrap.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-002"
+        },
+        {
+          "caseId": "DISC-002",
+          "variation": "guest-network-loading-error-and-reload-recovery-with-catalogue-first-schedule",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 637,
+          "path": "e2e/specs/explore-bootstrap.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-002"
+        },
+        {
+          "caseId": "DISC-002",
+          "variation": "user-http-loading-error-and-reload-recovery-with-catalogue-first-schedule",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 971,
+          "path": "e2e/specs/explore-bootstrap.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-002"
+        },
+        {
+          "caseId": "DISC-002",
+          "variation": "user-network-loading-error-and-reload-recovery-with-catalogue-first-schedule",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 924,
+          "path": "e2e/specs/explore-bootstrap.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-002"
+        },
+        {
+          "caseId": "DISC-002",
+          "variation": "creator-http-loading-error-and-reload-recovery-with-catalogue-first-schedule",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 939,
+          "path": "e2e/specs/explore-bootstrap.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-002"
+        },
+        {
+          "caseId": "DISC-002",
+          "variation": "creator-network-loading-error-and-reload-recovery-with-catalogue-first-schedule",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 935,
+          "path": "e2e/specs/explore-bootstrap.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-002"
+        },
+        {
+          "caseId": "DISC-002",
+          "variation": "admin-http-loading-error-and-reload-recovery-with-catalogue-first-schedule",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 911,
+          "path": "e2e/specs/explore-bootstrap.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-002"
+        },
+        {
+          "caseId": "DISC-002",
+          "variation": "admin-network-loading-error-and-reload-recovery-with-catalogue-first-schedule",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 925,
+          "path": "e2e/specs/explore-bootstrap.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-002"
+        }
+      ]
+    },
+    {
+      "run": {
+        "runId": "76da27491b84",
+        "revisions": {
+          "frontend": {
+            "sha": "4c381a86bfa1353dda131c80346736df31074d78",
+            "dirty": true
+          },
+          "backend": {
+            "sha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+            "dirty": true
+          }
+        },
+        "database": "native-postgresql-17",
+        "selection": {
+          "case": "DISC-003"
+        },
+        "commerce": "disabled",
+        "roleSwitch": "disabled",
+        "uiMode": "production",
+        "frontendStarted": true,
+        "stages": {
+          "databaseMs": 1221,
+          "backendMs": 26851,
+          "frontendMs": 72084,
+          "setupMs": 73442,
+          "testsMs": 17408,
+          "cleanupMs": 997,
+          "wallMs": 91850
+        },
+        "suiteStarted": true,
+        "expectedFailureProof": false,
+        "exitCode": 0
+      },
+      "results": [
+        {
+          "caseId": "DISC-003",
+          "variation": "guest-controlled-empty-catalogue-retains-intro-without-fabricated-cards",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 1886,
+          "path": "e2e/specs/explore-bootstrap.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-003"
+        },
+        {
+          "caseId": "DISC-003",
+          "variation": "user-controlled-empty-catalogue-retains-intro-without-fabricated-cards",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 2355,
+          "path": "e2e/specs/explore-bootstrap.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-003"
+        },
+        {
+          "caseId": "DISC-003",
+          "variation": "creator-controlled-empty-catalogue-retains-intro-without-fabricated-cards",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 2376,
+          "path": "e2e/specs/explore-bootstrap.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-003"
+        },
+        {
+          "caseId": "DISC-003",
+          "variation": "admin-controlled-empty-catalogue-retains-intro-without-fabricated-cards",
+          "environment": "local-controlled-browser",
+          "outcome": "PASS",
+          "durationMs": 2309,
+          "path": "e2e/specs/explore-bootstrap.spec.ts",
+          "rerun": "npm run qa:local -- --case DISC-003"
+        }
+      ]
+    }
+  ]
+}

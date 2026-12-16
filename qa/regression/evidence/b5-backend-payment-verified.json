@@ -1,0 +1,68 @@
+{
+  "tool": "Maven Surefire",
+  "backendSha": "9cb433d5d3f6540e6b5c32c120305b2d5f8c3599",
+  "dirty": true,
+  "command": "./mvnw -Dtest=CommerceCheckoutIntegrationTest,CommerceSimulationConfigurationTest test",
+  "results": [
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/commerce/CommerceCheckoutIntegrationTest.java",
+      "name": "verifiedEventsDeduplicateAndRejectMismatchedPaymentData",
+      "environment": "local-h2-mockmvc-service-integration",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/commerce/CommerceSimulationConfigurationTest.java",
+      "name": "simulatorRequiresSupportedProfileAndFlag(String, boolean, boolean)[1]",
+      "environment": "local-spring-context-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/commerce/CommerceSimulationConfigurationTest.java",
+      "name": "simulatorRequiresSupportedProfileAndFlag(String, boolean, boolean)[2]",
+      "environment": "local-spring-context-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/commerce/CommerceSimulationConfigurationTest.java",
+      "name": "simulatorRequiresSupportedProfileAndFlag(String, boolean, boolean)[3]",
+      "environment": "local-spring-context-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/commerce/CommerceSimulationConfigurationTest.java",
+      "name": "simulatorRequiresSupportedProfileAndFlag(String, boolean, boolean)[4]",
+      "environment": "local-spring-context-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/commerce/CommerceSimulationConfigurationTest.java",
+      "name": "simulatorRequiresSupportedProfileAndFlag(String, boolean, boolean)[5]",
+      "environment": "local-spring-context-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/commerce/CommerceSimulationConfigurationTest.java",
+      "name": "simulatorRequiresSupportedProfileAndFlag(String, boolean, boolean)[6]",
+      "environment": "local-spring-context-simulation",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/commerce/CommerceCheckoutIntegrationTest.java",
+      "name": "unsupportedPricesCannotCreateFinancialRecords(String, String, String)[1]",
+      "environment": "local-h2-mockmvc-controlled-product-prices",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/commerce/CommerceCheckoutIntegrationTest.java",
+      "name": "unsupportedPricesCannotCreateFinancialRecords(String, String, String)[2]",
+      "environment": "local-h2-mockmvc-controlled-product-prices",
+      "outcome": "passed"
+    },
+    {
+      "path": "src/test/java/com/myproject/video/video_platform/controller/commerce/CommerceCheckoutIntegrationTest.java",
+      "name": "unsupportedPricesCannotCreateFinancialRecords(String, String, String)[3]",
+      "environment": "local-h2-mockmvc-controlled-product-prices",
+      "outcome": "passed"
+    }
+  ]
+}

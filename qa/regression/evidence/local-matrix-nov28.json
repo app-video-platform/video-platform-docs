@@ -1,0 +1,184 @@
+{
+  "command": "npm run qa:local -- --batch all",
+  "outcomes": {
+    "PASS": 1804,
+    "KNOWN_FAIL": 83
+  },
+  "supersededAttempts": {
+    "a02b654bc50d": {
+      "batch": "B6",
+      "exitCode": 1,
+      "outcomes": {
+        "PASS": 245,
+        "KNOWN_FAIL": 27,
+        "FAILED": 8
+      }
+    }
+  },
+  "sumStackRuntimeMs": 3446013,
+  "distinctCatalogIds": 474,
+  "environmentOutcomes": {
+    "local-controlled-browser": {
+      "PASS": 304,
+      "KNOWN_FAIL": 41
+    },
+    "local-controlled-provider-integration": {
+      "PASS": 66
+    },
+    "local-frontend-simulation": {
+      "KNOWN_FAIL": 2
+    },
+    "local-full-stack-browser": {
+      "PASS": 946,
+      "KNOWN_FAIL": 39
+    },
+    "local-postgresql-http": {
+      "PASS": 488,
+      "KNOWN_FAIL": 1
+    }
+  },
+  "batches": {
+    "pilot": {
+      "runs": 1,
+      "expectedRuns": 1,
+      "wallMs": 69667,
+      "outcomes": {
+        "PASS": 43,
+        "KNOWN_FAIL": 5
+      },
+      "runIds": [
+        "22e2103c043e"
+      ],
+      "evidence": "pilot-clean-stack-nov28-verified.json"
+    },
+    "B1": {
+      "runs": 5,
+      "expectedRuns": 5,
+      "wallMs": 390537,
+      "outcomes": {
+        "PASS": 215,
+        "KNOWN_FAIL": 32
+      },
+      "runIds": [
+        "5209a2999f6f",
+        "6d034992d390",
+        "fa738c862fe2",
+        "fa1ca8f8d107",
+        "828a96bb9148"
+      ],
+      "evidence": "b1-isolated-matrix-nov28-verified.json"
+    },
+    "B2": {
+      "runs": 2,
+      "expectedRuns": 2,
+      "wallMs": 426445,
+      "outcomes": {
+        "PASS": 293,
+        "KNOWN_FAIL": 3
+      },
+      "runIds": [
+        "9ba0012877c3",
+        "d553a0cec5c8"
+      ],
+      "evidence": "b2-isolated-matrix-nov28-verified.json"
+    },
+    "B3": {
+      "runs": 3,
+      "expectedRuns": 3,
+      "wallMs": 247187,
+      "outcomes": {
+        "PASS": 134
+      },
+      "runIds": [
+        "cc59c515e19f",
+        "184f3dec90d5",
+        "2f7a788933bd"
+      ],
+      "evidence": "b3-isolated-matrix-nov28-verified.json"
+    },
+    "B4": {
+      "runs": 2,
+      "expectedRuns": 2,
+      "wallMs": 703474,
+      "outcomes": {
+        "PASS": 345,
+        "KNOWN_FAIL": 2
+      },
+      "runIds": [
+        "336e19744fb6",
+        "d532fa01115c"
+      ],
+      "evidence": "b4-isolated-matrix-nov28-verified.json"
+    },
+    "B5": {
+      "runs": 5,
+      "expectedRuns": 5,
+      "wallMs": 408433,
+      "outcomes": {
+        "PASS": 196,
+        "KNOWN_FAIL": 8
+      },
+      "runIds": [
+        "ca086adf7bcc",
+        "8a793296acff",
+        "2e5221cb0a19",
+        "427875bb808f",
+        "0bbc001ef076"
+      ],
+      "evidence": "b5-isolated-matrix-nov28-verified.json"
+    },
+    "B6": {
+      "runs": 1,
+      "expectedRuns": 1,
+      "wallMs": 462198,
+      "outcomes": {
+        "PASS": 253,
+        "KNOWN_FAIL": 27
+      },
+      "runIds": [
+        "af91c35eac45"
+      ],
+      "evidence": "b6-isolated-matrix-nov28-verified.json"
+    },
+    "B7": {
+      "runs": 2,
+      "expectedRuns": 2,
+      "wallMs": 196049,
+      "outcomes": {
+        "PASS": 87,
+        "KNOWN_FAIL": 1
+      },
+      "runIds": [
+        "8fa98adee4d9",
+        "0347f2366b8c"
+      ],
+      "evidence": "b7-isolated-matrix-nov28-verified.json"
+    },
+    "B8": {
+      "runs": 1,
+      "expectedRuns": 1,
+      "wallMs": 464116,
+      "outcomes": {
+        "PASS": 213,
+        "KNOWN_FAIL": 5
+      },
+      "runIds": [
+        "3e110c48c776"
+      ],
+      "evidence": "b8-isolated-matrix-nov28-verified.json"
+    },
+    "B9": {
+      "runs": 2,
+      "expectedRuns": 2,
+      "wallMs": 77907,
+      "outcomes": {
+        "PASS": 25
+      },
+      "runIds": [
+        "dc4a04e165fc",
+        "d30f49021a3f"
+      ],
+      "evidence": "b9-isolated-matrix-nov28-verified.json"
+    }
+  }
+}
